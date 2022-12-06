@@ -27,7 +27,7 @@ NOTE: at this time you can only search by a limit set of fields; the long and pu
 To search use the location catalog end point. Use the following to retrieve all locations starting with J for the SWF district. 
 (NOTE: office 3 letter codes can be retrieved from https://cwms-data.usace.army.mil/cwms-data/offices)
 
-[https://cwms-data.usace.army.mil/cwms-data/catalog/LOCATIONS?office=SWF&like=J.*]([https://cwms-data.usace.army.mil/cwms-data/catalog/LOCATIONS?office=SWF&like=J.*])
+[https://cwms-data.usace.army.mil/cwms-data/catalog/LOCATIONS?office=SWF&like=J.\*](https://cwms-data.usace.army.mil/cwms-data/catalog/LOCATIONS?office=SWF&like=J.*)
 
 While it is possible the abbreviation for a given location may not actually start with the letter of the common name it makes sense to start that way. Requests will generally be faster the more you can narrow things down.
 
@@ -102,11 +102,11 @@ Now let's search for the required data. For this exercise we will look for outfl
 
 Let's get all time series that start with JPLT2 that include "Flow". I've intentionally left out the office parameter to show it works; however, including it if known is recommended for performance.
 
-[https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow.*](https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow.*)
+[https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.\*Flow.\*](https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow.*)
 
 In this case we get a lot of timeseries with "Flow", but we can see this district is using "Flow-Out" for the outflow timeseries (some districts use Flow-Res Out) so let's narrow it down more.
 
-[https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow-Out.*]
+[https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.\*Flow-Out.\*](https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow-Out.*)
 
 There are still several options. However most of them are because of variations in interval or whether data is averaged.
 
