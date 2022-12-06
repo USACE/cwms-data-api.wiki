@@ -6,7 +6,16 @@ Additionally, we don't have a location/timeseries browsing GUI at this time, thi
 
 ## Basics
 
-The catalog end point https://cwms-data.usace.army.mil/cwms-data/catalog facilitates searching for data available. Currently there are two options "LOCATIONS" and "TIMESERIES". Locations will include additional public and long names that will help tracking down the name to use for a timeseries.
+The catalog end point `https://cwms-data.usace.army.mil/cwms-data/catalog` facilitates searching for data available. Currently there are two options "LOCATIONS" and "TIMESERIES". Locations will include additional public and long names that will help tracking down the name to use for a timeseries.
+
+To just get all of either would be:
+
+https://cwms-data.usace.army.mil/cwms-data/catalog/locations
+
+or
+
+https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries
+
 
 NOTE: at this time you can only search by a limit set of fields; the long and public names unfortunately are not among them, however in writing this document that was a clear short coming the will address as soon as we can.
 
@@ -18,7 +27,7 @@ NOTE: at this time you can only search by a limit set of fields; the long and pu
 To search use the location catalog end point. Use the following to retrieve all locations starting with J for the SWF district. 
 (NOTE: office 3 letter codes can be retrieved from https://cwms-data.usace.army.mil/cwms-data/offices)
 
-[https://cwms-data.usace.army.mil/cwms-data/catalog/LOCATIONS?office=SWF&like=J.*]
+[https://cwms-data.usace.army.mil/cwms-data/catalog/LOCATIONS?office=SWF&like=J.*]([https://cwms-data.usace.army.mil/cwms-data/catalog/LOCATIONS?office=SWF&like=J.*])
 
 While it is possible the abbreviation for a given location may not actually start with the letter of the common name it makes sense to start that way. Requests will generally be faster the more you can narrow things down.
 
@@ -87,13 +96,13 @@ You will have to scan through the list to find it. Here is the relevant section 
 
 As you can see the name we want to use for Joe Pool Lake is "JPLT2".
 
-### The timeseries. 
+### The time series. 
 
-Now let's search for the required data. For this excercise we will look for outflow.
+Now let's search for the required data. For this exercise we will look for outflow.
 
-Let's get all timeseries that start with JPLT2 that include "Flow". I've intentionally left out the office parameter to show it works; however, including it if known is recommended for performance.
+Let's get all time series that start with JPLT2 that include "Flow". I've intentionally left out the office parameter to show it works; however, including it if known is recommended for performance.
 
-[https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow.*]
+[https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow.*](https://cwms-data.usace.army.mil/cwms-data/catalog/timeseries?like=JPLT2.*Flow.*)
 
 In this case we get a lot of timeseries with "Flow", but we can see this district is using "Flow-Out" for the outflow timeseries (some districts use Flow-Res Out) so let's narrow it down more.
 
@@ -105,7 +114,7 @@ For this excercise we will assume 1 Hour instantaneous outflow is desired.
 
 We will use `JPLT2.Flow-Out.Inst.1Hour.0.Rev-SWF-REGI` for our timeseries retrieval.
 
-[https://cwms-public.usace.army.mil/cwms-data/timeseries?office=SWF&name=JPLT2.Flow-Out.Inst.1Hour.0.Rev-SWF-REGI&begin=PT-6h&format=xml]
+[https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SWF&name=JPLT2.Flow-Out.Inst.1Hour.0.Rev-SWF-REGI&begin=PT-6h&format=xml](https://cwms-data.usace.army.mil/cwms-data/timeseries?office=SWF&name=JPLT2.Flow-Out.Inst.1Hour.0.Rev-SWF-REGI&begin=PT-6h&format=xml)
 
 will provide the following:
 
