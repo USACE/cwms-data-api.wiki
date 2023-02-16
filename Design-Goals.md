@@ -5,7 +5,7 @@
   *  "Feature X is no longer supported."
   *  "Unable to parse query because . . . " 
   *  "Query is legit and everything working great but just no data for that time window."
-  *  "Something with database/webserver/RADAR broke right now - notify the admin."
+  *  "Something with database/webserver/CWMS Data API (CDA) broke right now - notify the admin."
 * Provide metrics to show
   * who has been submitting queries
   * what they asking to see
@@ -14,7 +14,7 @@
   * report some of this data to a real-time dashboard of some kind
 * Provide data in easy to understand and well defined formats that users can translate into their particular needs
 * Provide a denormalized view of data from the CWMS Database
-  * E.G. that data returned by RADAR does NOT have to match the table structure.
+  * E.G. that data returned by CDA does NOT have to match the table structure.
 * Allow district personnel to move away from direct database access for custom scripts.
 * Be able to run within Tomcat environment provided by the following:
   * T7 installs
@@ -32,16 +32,16 @@
 
 # Design Philosophy
 
-* Current we are using a mechanism of read-only data transfer objects (DTO) specific to RADAR when extracting data out of the database.
+* Current we are using a mechanism of read-only data transfer objects (DTO) specific to CDA when extracting data out of the database.
   *  This allows us to set the appropriate annotations for naming in JSON and XML as well as what grouping we expected for data derived from multiple 
 * Names for fields should be sensible. Database column names are not always sensible.
   * e.g. in a location DTO, uses of **name** instead of **location_id**
 * Do not expose surrogate keys.
 tables.
 * Favor JSON, XML, other. In that order.
-* RADAR code is allowed direct read access to tables, views, etc.
+* CDA code is allowed direct read access to tables, views, etc.
   * E.G. using existing data access APIs, while favored, is not a hard requirement if the logic is either in another way.
-* While RADAR has a version to indicate what release it is, we version data types instead of the API.
+* While CDA has a version to indicate what release it is, we version data types instead of the API.
   * This versioning happens within the Content-Type and Accept headers
   * Formats determined to be deprecated will be kept 1 year after they are replaced or determined to be not required.
   * New formats can go in immediately, but to avoid too many versions running around will be labelled at "BETA" until a vote is taken among developers that it is final.
