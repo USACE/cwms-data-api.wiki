@@ -24,16 +24,16 @@
 <details>
 <summary>4. Build and Review</summary>
 <br>
-    Build your project with `./gradlew build`, check for errors with `./gradlew checkstyleMain`
+
+Build your project with `./gradlew build`, check for errors with `./gradlew checkstyleMain`
 </details>
 
 ***
 <details>
 <summary>5. Deploy and Test your Build</summary>
 <br>
-    Migrate the .war file generated in `.\cwms-radar-api\cwms_radar_api\build\libs\cwms_radar_api-_version_-SNAPSHOT.war` to `district-data.war` and 
-    deploy it 
-    Confirm and Test
+
+Migrate the .war file generated in `.\cwms-radar-api\cwms_radar_api\build\libs\cwms_radar_api-_version_-SNAPSHOT.war` to `district-data.war` and deploy it Confirm and Test
 </details>
 
 ***
