@@ -1,9 +1,14 @@
-Welcome to the cwms-radar-api wiki!
+# Welcome to the cwms-radar-api wiki!
 
-The Corps Water Management System (CWMS) Restful Api for Data Retrieval (RADAR) is a tool for anyone to gather data about current operations status and historical events.
+The Corps Water Management System (CWMS) Data API (CDA) is a tool for anyone to gather data about current operations status and historical events from US Army Corps of Engineers districts across the United States.
 
 We are striving to use well defined standards for any requests. Below are a few guides to help begin gathering data about various USACE Systems.
 
-A Swagger UI and docs can be found at https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html and https://cwms-data.usace.army.mil/cwms-data/swagger-docs respectively. 
+A useful web interface for manipulating the [REST-API](https://en.wikipedia.org/wiki/Representational_state_transfer) queries CDA has to offer can be found here:  
+* Swagger UI: https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html  
+API Documentation:
+* https://cwms-data.usace.army.mil/cwms-data/swagger-docs  
 
-Some quick notes. Time is always passed into the system using the ISO8601 formats for time, durations, and intervals. Examples will be provided in following sections.
+Some quick notes:
+* Time is always passed into the system using the ISO8601 formats for time, durations, and intervals. 
+* See the sidebar for help and other important topics
