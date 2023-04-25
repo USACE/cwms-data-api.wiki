@@ -25,10 +25,23 @@
 <summary>4. Build and Review</summary>
 <br>
 
-Build your project with `./gradlew build`, check for styling errors with `./gradlew checkstyleMain`  
+## Setup VSCode to use the checkstyle.xml file
+  1. Enter the command palette in VSCode with F1 or Ctrl + Shift + P  
+  2. Right click your checkstyle.xml file and click "Copy Relative Path" (i.e. `config\checkstyle\checkstyle.xml`)
+  3. Type `Java: Open Java Formatter Settings` 
+      _Note: Command Palette should start with >_
+  3. Press enter
+  4. If your formatter is not already set, you should now be able to type/paste the relative path you copied above
+  5. Press Enter  
+ **You should now be able to Format Document using the agreed upon checkstyles!**
 
-HINT: When checking style errors when looking for specific classes you are working on:  
-Windows - `gradlew clean; gradlew checkstyleMain 2>&1 | findstr Office` -> Would show lines containing "Office"
+## Build your project 
+Enter `./gradlew build` into your terminal from the root of the project
+
+## Check for styling errors with `./gradlew checkstyleMain`  
+
+* HINT: When checking style errors when looking for specific classes you are working on:  
+    Windows - `gradlew clean; gradlew checkstyleMain 2>&1 | findstr Office` -> Would show lines containing "Office"
 
 </details>
 
