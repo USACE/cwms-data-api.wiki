@@ -25,7 +25,11 @@
 <summary>4. Build and Review</summary>
 <br>
 
-Build your project with `./gradlew build`, check for errors with `./gradlew checkstyleMain`
+Build your project with `./gradlew build`, check for styling errors with `./gradlew checkstyleMain`  
+
+HINT: When checking style errors when looking for specific classes you are working on:  
+Windows - `gradlew clean; gradlew checkstyleMain 2>&1 | findstr Office` -> Would show lines containing "Office"
+
 </details>
 
 ***
