@@ -39,10 +39,11 @@
 * Do not expose surrogate keys.
 tables.
 * Favor JSON, XML, other. In that order.
+  * If an already well defined, and easy to use, JSON or XML standard exists, we should use it.
 * CDA code is allowed direct read access to tables, views, etc.
   * E.G. using existing data access APIs, while favored, is not a hard requirement if the logic is easier or better with another way.
 * While CDA has a version to indicate what release it is, we version data types instead of the API.
-  * This versioning happens within the Content-Type and Accept headers
+  * This versioning happens within the `Content-Type` and `Accept` headers
   * Formats determined to be deprecated will be kept 1 year after they are replaced or determined to be not required.
   * New formats can go in immediately, but to avoid too many versions running around will be labelled at "BETA" until a vote is taken among developers that it is final.
 * Provide pagination of large amounts of data instead of continuing to hang up systems and interfaces.
