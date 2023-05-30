@@ -1,6 +1,6 @@
 # Primary Design Goals
 
-* Provide a friendly user interface
+* Provide a friendly user interface (NOTE: users here a generally other machines and developers.)
 * Please think about error messages and useful feedback so that scripters/programmers can react to scenarios such as
   *  "Feature X is no longer supported."
   *  "Unable to parse query because . . . " 
