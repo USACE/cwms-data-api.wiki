@@ -1,4 +1,4 @@
-# Welcome to the cwms-radar-api wiki!
+# Welcome to the cwms-data-api wiki!
 
 The Corps Water Management System (CWMS) Data API (CDA) is a tool for anyone to gather data about current operations status and historical events from US Army Corps of Engineers districts across the United States.
 
