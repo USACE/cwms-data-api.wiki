@@ -65,7 +65,7 @@ sudo netplan apply
 
 Add the following entry to /etc/hosts
 ```
-92.168.206.100 cwms-data.test auth.test traefik.test
+192.168.206.100 cwms-data.test auth.test traefik.test
 ```
 
 That entry above is needed for networking between different CDA services.
@@ -116,11 +116,7 @@ sudo apt-get install openjdk-8-jdk   (needed for keytool)
 cd compose_files/pki && ./genall.sh
 ```
 
-Add this line to the /etc/hosts file in ubuntu.
 
-```
-92.168.206.100 cwms-data.test auth.test traefik.test
-```
 
 
 
