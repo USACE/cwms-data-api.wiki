@@ -231,7 +231,7 @@ Items of interest in CWMS
 |cwms_20.cwms_db_change_log|CWMS schema version table|
 |cwms_20.at_sec_cwms_users|table|
 |cwms_20.at_sec_session|table|
-|cwms_20.at_sec_session|table|
+|CWMS_20.AT_api_keys|table|
 |exec cwms_20.cwms_msg.create_queues('SAS'); | create queue|
 |exec cwms_20.cwms_loc.create_location('MyLocation-Sub1',p_db_office_id=>'SAS');|create a location|
 |exec cwms_sec.add_user_to_group('L2HECTEST','CWMS Users', 'SAS');| add user to group/office|
