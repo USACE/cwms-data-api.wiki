@@ -224,8 +224,18 @@ Sure, here's the information presented in a GitHub Markdown table:
 | Cwms Database table: AT_LOG_Message | ```STORE_TS ERROR on Mount Morris.Elev.Inst.30Minutes.0.GOES-NGVD29-Rev-test ORA-20019: INVALID_ITEM: "SPK_ts_stored" is not a valid message queue name. ORA-06512: at "CWMS_20.CWMS_MSG", line 143 ORA-06512: at "CWMS_20.CWMS_ERR", line 59 ORA-06512: at "CWMS_20.CWMS_MSG", line 117 ORA-06512: at "CWMS_20.CWMS_TS", line 2267 ORA-06512: at "CWMS_20.CWMS_TS", line 2052 ORA-06512: at "CWMS_20.CWMS_TS", line 5294``` |
 
 
-You can see the CWMS schema version in the table:  cwms_20.cwms_db_change_log
-Other tables of interest: cwms_20.at_sec_cwms_users;   cwms_20.at_sec_session
+Items of interest in CWMS
+
+| Item | Notes |
+| --- | --- |
+|cwms_20.cwms_db_change_log|CWMS schema version table|
+|cwms_20.at_sec_cwms_users||
+|cwms_20.at_sec_session||
+|cwms_20.at_sec_session||
+|exec cwms_20.cwms_msg.create_queues('SAS'); | create queue|
+|exec cwms_20.cwms_loc.create_location('MyLocation-Sub1',p_db_office_id=>'SAS');|create a location|
+|exec cwms_sec.add_user_to_group('L2HECTEST','CWMS Users', 'SAS');| add user to group/office|
+
 
 
 
