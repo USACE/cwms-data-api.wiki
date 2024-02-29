@@ -1,6 +1,8 @@
 # Explanations for the Users
 
-## Why should you use \<Country-Full Letter\>/\<City\> instead of \<Country-2 Letter\>/\<Timezone\>?
+## Why should you use America/Chicago instead of US/Central?  
+
+I.e. \<Country-Full Letter\>/\<City\> instead of \<Country-2 Letter\>/\<Timezone\>
 *Using Central as an example:*  
 If you need to access data before 1966, US/Central will not correctly return times that were under daylight saving time at the time. You need to use America/Chicago for that (or the relevant city for your site, if DST isn't observed normally).  
 
