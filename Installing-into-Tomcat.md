@@ -12,7 +12,7 @@ It assumes there is a JNDI resource available called jdbc/CWMS3, and that the ac
 
 For the USACE T7 systems follow *these* steps:
 
-1. Copy the war from the releases you want to use with an SFTP client and place it on the filesystem with the deploy_war.sh script, making sure it has the right name. (This is in `/wm/DISTRICT/wm_web/deploy_war` )  
+1. Copy the war from the [releases](https://github.com/USACE/cwms-data-api/releases) you want to use with an SFTP client and place it on the filesystem with the deploy_war.sh script, making sure it has the right name. (This is in `/wm/DISTRICT/wm_web/deploy_war` )  
 2. Navigate to the deploy directory with `cd /wm/DISTRICT/wm_web/deploy_war`  
 2. In the terminal run `./deploy_war.sh <district>-data.war  
 
