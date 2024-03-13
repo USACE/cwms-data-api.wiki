@@ -12,8 +12,8 @@ It assumes there is a JNDI resource available called jdbc/CWMS3, and that the ac
 
 For the USACE T7 systems.
 
-1. copy the war to the place on the filesystem with the deploy_war.sh script, making sure it has the right name.
-2. `./deploy_war.sh <name>.war
+1. Copy the war from the releases you want to use and place it on the filesystem with the deploy_war.sh script, making sure it has the right name. (This is in `/wm/DISTRICT/wm_web/deploy_war` 
+2. In the terminal run `./deploy_war.sh <district>-data.war
 
 That's it. NOTE: there are no CORS headers set, if you don't have Tomcat itself or another fronting proxy you can add the appropriate config to the web.xml inside the .war file. Don't extract, just open in 7ZIP.
 
