@@ -1,4 +1,4 @@
-Requests or Responses from the API may include headers with additional information. The following will exist soon.
+Requests or Responses from the API may include headers with additional information. This includes any planned headers.
 
 # Response Headers
 
