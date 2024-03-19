@@ -13,6 +13,7 @@ Requests or Responses from the API may include headers with additional informati
 | Header | Can multiple occur | Purpose | Additional information expected |
 | ------ | -----------------  | ------- | --------------------------------|
 | Accept | One per request | Tells the MIME type of the data *and* the version of the given endpoint to use | For some endpoints (/timeseries) you can specify in the Accept header to use version 2 of the API. We highly recommend migrating and/or doing this as it greatly simplifies working with the data in your client application. V1 will be depreciated by End of Year 2024 (or sooner) |  
+
 i.e. `{"accept": "application/json;version=2"}`  
 You will see this in the [SwaggerUI](https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html) for any endpoints that can use it.  
 Consider running a request with and without this to compare the response JSON for each.  
