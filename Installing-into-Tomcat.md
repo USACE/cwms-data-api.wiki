@@ -10,11 +10,18 @@
 
 It assumes there is a JNDI resource available called jdbc/CWMS3, and that the account presented has appropriate permissions for the office at hand. One of the above or "HQ" in the case of cwms-data.
 
-For the USACE T7 systems follow *these* steps:
+## For the USACE T7 systems follow *these* steps:
 
-1. Copy the war from the [releases](https://github.com/USACE/cwms-data-api/releases) you want to use with an SFTP client and place it on the filesystem with the deploy_war.sh script, making sure it has the right name. (This is in `/wm/DISTRICT/wm_web/deploy_war` )  
-2. Navigate to the deploy directory with `cd /wm/DISTRICT/wm_web/deploy_war`  
-2. In the terminal run `./deploy_war.sh <district>-data.war  
+1. Download the war from the [releases](https://github.com/USACE/cwms-data-api/releases)
+2. Rename the war to `<DISTRICT>-data.war` (i.e. `swf-data.war`, this is important to keep it consistent across enterprise)
+3. Using an SFTP client (WinSCP) copy the war to this directory `/wm/DISTRICT/wm_web/deploy_war` on your T7.
+4. Open a putty/SSH client and navigate to the deploy directory with `cd /wm/DISTRICT/wm_web/deploy_war`  
+5. In the terminal run `./deploy_war.sh <district>-data.war`
+6. Wait 5-10 minutes
+7. Navigate to your internal T7 cwms instance it would be something like `https://hostname:tomcatport/<DISTRICT>-data`
+8. You should see a swagger page like [this national public page](https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html), only, it's your internal instance!
+
+If you would like to learn some quick tips here is a [10 minute video](https://youtu.be/ldiWDbewFSY?t=87) on how to use the Swagger UI.
 
 That's it! 
 
