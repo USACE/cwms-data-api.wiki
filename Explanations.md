@@ -22,4 +22,4 @@ Daniel - SPK
 * USGS - United States Geological Survey
 * JOOQ - [jOOQ Object Oriented Querying](https://en.wikipedia.org/wiki/JOOQ_Object_Oriented_Querying)
 * SQL - [Structured Query Language](https://en.wikipedia.org/wiki/SQL)
-* JDBC - [Java Database Connectivity[(https://en.wikipedia.org/wiki/Java_Database_Connectivity)
+* JDBC - [Java Database Connectivity](https://en.wikipedia.org/wiki/Java_Database_Connectivity)
