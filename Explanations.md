@@ -15,3 +15,11 @@ Post-1966 US/Central = America/Chicago, but pre-1966, they are not.
 It's also an issue if you live somewhere like in Arizona, or part of Idaho, maybe Iowa? Where half the state observes DST and half does not. There are specific city names for the affected regions so times in that area will properly follow DST (or not) whereas a generic US/Mountain, for example, will not.  
 
 Daniel - SPK
+
+## Common Jargon / Acronyms  
+* CWMS - Corps Water Management System
+* CDA - CMWS Data API  
+* USGS - United States Geological Survey
+* JOOQ - [jOOQ Object Oriented Querying](https://en.wikipedia.org/wiki/JOOQ_Object_Oriented_Querying)
+* SQL - [Structured Query Language](https://en.wikipedia.org/wiki/SQL)
+* JDBC - [Java Database Connectivity[(https://en.wikipedia.org/wiki/Java_Database_Connectivity)
