@@ -13,4 +13,4 @@ Some quick notes:
 * See the sidebar for help and other important topics
 
 ## Client-side Libraries
-[JavaScript](https://github.com/hydrologicengineeringcenter/cwms-data-api-client-javascript) - [Docs Here](https://hydrologicengineeringcenter.github.io/cwms-data-api-client-javascript/)
+ * CWMSjs -> [JavaScript](https://github.com/hydrologicengineeringcenter/cwms-data-api-client-javascript) - [Docs Here](https://hydrologicengineeringcenter.github.io/cwms-data-api-client-javascript/)
