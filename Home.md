@@ -11,3 +11,6 @@ A useful web interface for manipulating the [REST-API](https://en.wikipedia.org/
 Some quick notes:
 * Time is always passed into the system using the ISO8601 formats for time, durations, and intervals. 
 * See the sidebar for help and other important topics
+
+## Client-side Libraries
+[JavaScript](https://github.com/hydrologicengineeringcenter/cwms-data-api-client-javascript) - [Docs Here](https://hydrologicengineeringcenter.github.io/cwms-data-api-client-javascript/)
