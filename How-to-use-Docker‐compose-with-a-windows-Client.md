@@ -111,7 +111,9 @@ CWMS_SCHEMA_INSTALLER_IMAGE=registry.your-docker-registry/cwms/schema_installer:
 ```
 
 ### Download and configure CDA Source Code
+```bash
 git clone https://github.com/USACE/cwms-data-api.git
+```
 
 Follow pre-steps in https://github.com/USACE/cwms-data-api/blob/develop/docker-compose.README.md
 
