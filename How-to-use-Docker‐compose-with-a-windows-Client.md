@@ -80,6 +80,10 @@ In your Windows Host modify your c:\windows\system32\drivers\etc\hosts file so i
 192.168.206.100 traefik.test
 ```
 
+**** WARNING ****
+
+Some IT Departments are strongly opposed to users editing the windows hosts file. If you are unsure if this is the case DO NOT do this, and instead just 
+create a Windows Virtual Machine that operates on the same VMware network that can talk to the VM running CDA.
 
 ### Test your Ubuntu Server
 
