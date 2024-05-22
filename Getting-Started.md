@@ -51,7 +51,7 @@ Enter `./gradlew build` into your terminal from the root of the project
 <summary>5. Deploy and Test your Build</summary>
 <br>
 
-Migrate the .war file generated in `.\cwms-radar-api\cwms_radar_api\build\libs\cwms_radar_api-_version_-SNAPSHOT.war` to `district-data.war` and deploy it Confirm and Test
+Migrate the .war file generated in `.\cwms-radar-api\cwms_radar_api\build\libs\cwms_radar_api-_version_-SNAPSHOT.war` to `district-data.war` and deploy it Confirm and Test. [Details Steps Here](https://github.com/USACE/cwms-data-api/wiki/Installing-into-Tomcat)
 </details>
 
 ***
