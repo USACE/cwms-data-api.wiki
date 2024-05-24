@@ -131,7 +131,7 @@ cd compose_files/pki && ./genall.sh
 Build the docker images using this command: 
 
 ```
-docker compose –env-file ../cda.env build
+docker compose –env-file ~/cda.env build
 ```
 
 This command Downloads and installs Oracle, downloads, and installs the CWMS schema, and compiles the CDA source code.
