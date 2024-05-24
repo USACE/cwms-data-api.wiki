@@ -156,6 +156,11 @@ docker run -d --name cwms-rest-api cwms-rest-api:3.0-compose
 ```  
 _*Note*, this also gives it the name "cwms-rest-api"_  
 
+*To STOP* a docker image run:
+```bash
+docker stop cwms-rest-api
+```
+Where "cwms-rest-api" is the name of the image we gave it above. Otherwise you can enter the container ID from `docker ps`  
 ## Oracle Configuration
 
 ### Setup SESSION_KEY
