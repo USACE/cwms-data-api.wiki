@@ -187,14 +187,20 @@ ca9eac82bf84   cwms-rest-api:3.0-compose                       Up 16 minutes (he
 0947fd555bf3   quay.io/keycloak/keycloak:19.0.1                Up 17 minutes
 **d95f086cca11**   registry.your-docker-registry/oracle/database:19.3.0-ee   Up 18 minutes (healthy)
 7e92d188c379   traefik:v2.9                                    Up 18 minutes (healthy)
-Using the first few characters of the ID, ‘d95’ -- connect to a command prompt inside the oracle container like this:
-hec@cda:~/cwms-data-api$ docker exec -it d95 /bin/bash
-bash-4.2$
+```
+
+
+Using the first few characters of the ID, ‘d95’ -- connect to a command prompt inside the *oracle container* like this:
+```bash
+docker exec -it d95 /bin/bash
 ```
 start the sqlplus command line tool like this:
 
 ```bash
-bash-4.2$ sqlplus CWMS_20/simplecwmspasswD1@db:1521/CWMS
+sqlplus CWMS_20/simplecwmspasswD1@db:1521/CWMS
+```  
+Which yields:
+```bash
 SQL*Plus: Release 19.0.0.0.0 - Production on Wed Jan 3 21:22:56 2024
 Version 19.3.0.0.0
 Copyright (c) 1982, 2019, Oracle.  All rights reserved.
