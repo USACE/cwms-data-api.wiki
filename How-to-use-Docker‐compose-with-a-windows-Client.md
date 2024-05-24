@@ -115,7 +115,7 @@ CWMS_SCHEMA_INSTALLER_IMAGE=registry.your-docker-registry/cwms/schema_installer:
 git clone https://github.com/USACE/cwms-data-api.git
 ```
 
-Follow pre-steps in https://github.com/USACE/cwms-data-api/blob/develop/docker-compose.README.md
+Follow pre-steps in https://github.com/USACE/cwms-data-api/wiki/Docker-Compose
 
 ```bash
 sudo apt-get install openjdk-8-jdk   (needed for keytool)
