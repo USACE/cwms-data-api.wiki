@@ -128,6 +128,7 @@ cd compose_files/pki && ./genall.sh
 
 ## Initial Startup of CDA
 
+_From the root of the `cwms-data-api` project you `git clone` earlier_
 Build the docker images using this command: 
 
 ```
@@ -136,31 +137,6 @@ docker compose --env-file ~/cda.env build
 
 This command Downloads and installs Oracle, downloads, and installs the CWMS schema, and compiles the CDA source code.
 
-### Running Docker
-Once you have the image built above with docker compose you can view it with:  
-```bash
-docker image list
-```   
-Which should yield something like:
-```bash
-REPOSITORY      TAG           IMAGE ID       CREATED          SIZE
-cwms-rest-api   3.0-compose   717533323449   12 minutes ago   221MB
-```
-Confirming the above you can now start your docker image with:
-```bash
-docker run cwms-rest-api:3.0-compose
-```
-*IF* you would like to run this in detached mode / the background, run:  
-```bash
-docker run -d --name cwms-rest-api cwms-rest-api:3.0-compose
-```  
-_*Note*, this also gives it the name "cwms-rest-api"_  
-
-*To STOP* a docker image run:
-```bash
-docker stop cwms-rest-api
-```
-Where "cwms-rest-api" is the name of the image we gave it above. Otherwise you can enter the container ID from `docker ps`  
 ## Oracle Configuration
 
 ### Setup SESSION_KEY
