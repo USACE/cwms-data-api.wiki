@@ -97,6 +97,7 @@ hec@cwms-data.test's password:hec
 ### Configure Docker to find Oracle and the CWMS database
 Replace your-docker-registry with your actual registry server.
 
+**NOTE** If you are a USACE employee search discourse for:  "Using docker and HEC Nexus" to retrieve the registry domain you should use here. You will also need a login. 
 ```bash
 docker login https://registry.your-docker-registry
 Username: username
