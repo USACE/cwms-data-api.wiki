@@ -132,6 +132,10 @@ However if you are doing mathematic operations *IT IS NOT REGULAR INTERVAL DATA*
 
 Example: Not yet available from RADAR API.
 
+### Duration
+
+For time series values that are composites of data over time, like an average or sum, the duration is the window time from the source data that was used to generate a given value.
+
 ### Versioned
 
 Sometimes data must be editted, sometimes something like a new forecast comes in. Either way it is prefered not to loose the orginal contents.
