@@ -13,4 +13,5 @@ Some quick notes:
 * See the sidebar for help and other important topics
 
 ## Client-side Libraries
+ * cwms-python -> [Python](https://github.com/HydrologicEngineeringCenter/cwms-python) - Python Wrapper for CDA + Pandas/Numpy
  * CWMSjs -> [JavaScript](https://github.com/hydrologicengineeringcenter/cwms-data-api-client-javascript) - [Docs Here](https://hydrologicengineeringcenter.github.io/cwms-data-api-client-javascript/)
