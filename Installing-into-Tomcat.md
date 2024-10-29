@@ -21,6 +21,46 @@ It assumes there is a JNDI resource available called jdbc/CWMS3, and that the ac
 7. Navigate to your internal T7 cwms instance it would be something like `https://hostname:tomcatport/<DISTRICT>-data`
 8. You should see a swagger page like [this national public page](https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html), only, it's your internal instance!
 
+## Setting up a script to update CDA to the latest 
+1. Create a script in `/wm/<district>/wm_web/deploy_war` called `update_cda.sh`
+2. Give the script execute permissions  as the cwp user with `chmod +x /wm/<district>/wm_web/deploy_war/update_cda.sh`
+3. Paste the following into the script and save
+```bash
+#!/bin/bash
+
+# Must be ran from /wm/<district>/wm_web/deploy_war/
+
+REPO_API_URL="https://api.github.com/repos/USACE/cwms-data-api/releases/latest"
+DEPLOY_SCRIPT="./deploy_war.sh"
+
+directory_name=$(echo "$(pwd)" | awk -F'/' '{print $3}')
+war_file_name="${directory_name}-data.war"
+temp_war_file="temp_release.war"
+
+echo "Fetching latest release information..."
+war_download_url=$(curl -s "$REPO_API_URL" | grep -i "browser_download_url" | sed -n 's/.*"browser_download_url": "\(.*\)".*/\1/p')
+
+# Check if the .war file URL was found
+if [[ -z $war_download_url ]]; then
+    echo "Error: Could not find the .war file in the latest release."
+    exit 1
+fi
+
+echo "Downloading .war file from: $war_download_url"
+wget -O "$temp_war_file" "$war_download_url"
+
+mv "$temp_war_file" "$war_file_name"
+echo "Renamed .war file to $war_file_name"
+
+if [[ -x $DEPLOY_SCRIPT ]]; then
+    echo "Executing deployment script..."
+    $DEPLOY_SCRIPT "$war_file_name"
+else
+    echo "Error: Deployment script $DEPLOY_SCRIPT is not executable."
+    exit 1
+fi
+```  
+
 If you would like to learn some quick tips here is a [10 minute video](https://youtu.be/ldiWDbewFSY?t=87) on how to use the Swagger UI.
 
 That's it! 
