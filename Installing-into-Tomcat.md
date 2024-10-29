@@ -67,7 +67,7 @@ That's it!
 
 NOTES: 
 * There are no CORS headers set
-    * if you don't have Tomcat itself or another fronting proxy you can add the appropriate config to the [WEB-INF/web.xml](../../blob/develop/cwms-data-api/src/main/webapp/WEB-INF/web.xml) inside the .war file. Don't extract, just open in 7ZIP.
+    * if you don't have Tomcat itself or another fronting proxy you can add the appropriate config to the [WEB-INF/web.xml](../blob/develop/cwms-data-api/src/main/webapp/WEB-INF/web.xml) inside the .war file. Don't extract, just open in 7ZIP.
 
 The minimum you need for CORS support is the following, but it's _highly_ recommended to change the asterisk (*) to a comma-delimited list of the appropriate origins your site requires.
 ```xml
