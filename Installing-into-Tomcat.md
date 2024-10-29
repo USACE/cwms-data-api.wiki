@@ -69,5 +69,20 @@ NOTES:
 * There are no CORS headers set
     * if you don't have Tomcat itself or another fronting proxy you can add the appropriate config to the web.xml inside the .war file. Don't extract, just open in 7ZIP.
 
+The minimum you need for CORS support is the following, but it's _highly_ recommended to change the asterisk (*) to the appropriate origins your site requires.
+```xml
+    <filter>
+        <filter-name>CorsFilter</filter-name>
+        <filter-class>org.apache.catalina.filters.CorsFilter</filter-class>
+        <init-param>
+            <param-name>cors.allowed.origins</param-name>
+            <param-value>*</param-value>
+        </init-param>
+        <init-param>
+            <param-name>cors.support.credentials</param-name>
+            <param-value>true</param-value>
+        </init-param>
+    </filter>
+```
 
 For systems with write access you will also need the CAC auth module and several configuration changes. Contact HEC.
