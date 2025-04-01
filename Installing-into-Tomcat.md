@@ -61,6 +61,7 @@ else
 fi
 ```  
 4. Run the script with `./update_cda.sh`
+5. Navigate to your internal CDA swagger page and confirm the version has updated. A gray box at the very top of the screen shows the version.
 
 That's it! 
 
