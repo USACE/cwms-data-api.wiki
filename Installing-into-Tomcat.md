@@ -60,12 +60,12 @@ else
     exit 1
 fi
 ```  
-
-If you would like to learn some quick tips here is a [10 minute video](https://youtu.be/ldiWDbewFSY?t=87) on how to use the Swagger UI.
+4. Run the script with `./update_cda.sh`
 
 That's it! 
 
-NOTES: 
+## NOTES: 
+* If you would like to learn some quick tips here is a [10 minute video](https://youtu.be/ldiWDbewFSY?t=87) on how to use the Swagger UI.
 * There are no CORS headers set
     * if you don't have Tomcat itself or another fronting proxy you can add the appropriate config to the [WEB-INF/web.xml](../blob/develop/cwms-data-api/src/main/webapp/WEB-INF/web.xml) inside the .war file. Don't extract, just open in 7ZIP.
 * If you are NWO, this would be `nwdm-data.war` 
