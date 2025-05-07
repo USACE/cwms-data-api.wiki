@@ -23,3 +23,10 @@ Daniel - SPK
 * JOOQ - [jOOQ Object Oriented Querying](https://en.wikipedia.org/wiki/JOOQ_Object_Oriented_Querying)
 * SQL - [Structured Query Language](https://en.wikipedia.org/wiki/SQL)
 * JDBC - [Java Database Connectivity](https://en.wikipedia.org/wiki/Java_Database_Connectivity)
+
+## Endpoint Explanations
+* "Forecast", in this case, is a Set of timeseries. E.g. like the members of an ensemble forecast.
+* Mostly for storing RFC forecasts and maintaining certain metadata. But we're also going to have CAVI write forecasts so we can trigger events (like posting SHEF to LDM) from model runs. Some districts do this one without the save in the database step.
+* Endpoint returns appropriate information to actually retrieve the data instead of the data. Ensembles can get rather large.
+* If you had two outlets from a dam you can write them at the same time as part of "The Forecast."
+### Forecasts
