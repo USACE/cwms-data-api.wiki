@@ -2,30 +2,22 @@
 *Moved here via [PR #649](https://github.com/USACE/cwms-data-api/pull/649)*  
 
 
-Due to the nature of the needs of this system it is not possible to just up and run `docker-compose up`, some manual setup will be required.
-
-## Here are the following pre-steps
-1. Add `<real host ip> cwms-data.test auth.test traefik.test` to the /etc/hosts file  (**Warning: 127.0.0.1 doesn't work!**)
-2. Install java.  It is needed for the keytool command used in the next step.
-3. In the compose_files/pki directory run `./genall.sh`. This will create the initial PKI infrastructure
-4. Create an environment file with appropriate references for your environment and testing.
 
 
 ## Starting the system
 
-run `docker-compose --env-file <env file> up -d --force-recreate`
+By default port 8081 is used to expose the required services. The database is directly exposed on port 1525 to aid in diagnostics.
+environment variable `APP_PORT` can be set to override the default 8081 port. The database port will need to be manually changed in the docker compose yaml file.
 
-on newer docker you may need to use 'docker compose' (without the dash -).
-
-`docker compose --env-file ../cda.env up --force-recreate`
-
-The first time this is run it will take ~40 minutes while Oracle Initializes and the schema is installed. Subsequent runs will be faster.
-The force recreate is required as we are dumping our local rootca into the java keystore of the data-api image so the query to keycloak 
-can be verified correctly.
+```bash
+docker-compose up -d
+# or
+docker compose up -d
+```
 
 ## What is provided.
 
-1. A CWMS Oracle Database
+1. A CWMS Oracle Database - By default a non-permanent "ready" database.
 2. An instance of the CWMS Data API
 3. An instance of keycloak that can be used to login. (The swagger-ui will allow entering a username and password and set the appropriate variables.)
 
@@ -47,5 +39,5 @@ The following users and permissions are available:
 |db||1521|oracle database|
 |[api](./cwms-data-api/src/docker/Dockerfile)||7000|tomcat CWMS Data API |
 |[auth](./compose_files/keycloak/Dockerfile)||8080|authentication-token service (keycloak)|
-|db_install|||connects to db and installs CWMS schema|
+|db_install|||connects to db and installs CWMS schema if establishing a long lived database|
 |db_webuser_ permissions|||connects to db and sets permissions |
