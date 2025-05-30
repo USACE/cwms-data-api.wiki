@@ -9,6 +9,8 @@ The information is being stored here given a need to have a record of it, and in
 
 # Meeting Minutes
 
+***
+
 # Project Kickoff 5/19/25
 ## Core Meeting Metadata
 
@@ -41,6 +43,10 @@ Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
 
 ## Meeting Detailed notes
+
+Note: a Powerpoint deck was used to drive the meeting: see here: 
+[USACE CWMS Kickoff Meeting Presentation 2025.05.19.pdf](https://github.com/user-attachments/files/20521035/USACE.CWMS.Kickoff.Meeting.Presentation.2025.05.19.pdf)
+
 
 ### Agenda Item #1: Introduction of the teams
 
@@ -117,5 +123,106 @@ Mike to provide list of stakeholders for interviews. | Mike Neilsen
 Solid Logix to try Docker Compose setup and report issues | SolidLogix Dev Team
 Define repo structure (sub-project vs separate repo) by end of week | Team
 
+
+***
+
+
+# CWMS Database Authorization Bi-Weekly Status Meeting 5/27/25
+## Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 5/27/25
+Date/Time | 5/27/25 11am EST/8am PST (note; this is off one day from normal cadence due to Federal Holiday on 5/26/25) 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+## Meeting Agenda
+1.	Review Open Action Items for Status and Completion
+2.	Review Kanban Board Structure
+3.	Discuss Overall plan of attack for Project
+4.	Discuss Status of current Deliverables being worked
+5.	General Discussion, Questions 
+
+## Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| Y | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham| Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+## Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+HEC will share a ready database image, schema repo, and setup guides | HEC Team | Docker image provided in kickoff, complete | Done with 5/19/25 kickoff.  
+HEC to grant GitHub repo access | HEC Team/Mike | We can clone repo, fork USACE repo.  One was private, now granted access to Ryan. Jorge and Vairav still need access. Mike sent emails to get things set up.  Anyone should be able to edit wiki on the CDA project. Todd specifically invited by Mike to  edit during Meeting; done | Done during 5/27/25 Meeting
+Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mike has informed internal Admin, not yet done.  When done, we’ll get emails to indicate as such. | <pending>
+Solid Logix to send GitHub usernames and team email list to HEC | Todd Boss | Done, sent list of git usernames and emails to USACE team.  Jorge to re-send today to add one more developer during meeting | 5/20/25, 5/27/25 follow up done.
+Schedule recurring Monday every two week meetings | Todd Boss | Done; scheduled one-off 5/27 meeting then every two-weeks cycle | 5/20/25
+Mike to provide list of stakeholders for interviews. | Mike Neilsen | Mike sending email imminently during meeting | Sent 5/27/25.
+Solid Logix to try Docker Compose setup and report issues | Solid Logix team | Ryan: done.  We have Docker compose done, now testing | 5/23/25
+Define repo structure (sub-project vs separate repo) by end of week | Team | Mike suggests starting as a subproject of the data api.  Add it as a new directory in the existing repo.   | Decision made 5/27/25
+
+
+
+
+
+
+
+
+## Meeting Detailed notes
+
+
+Highlights:
+
+* The meeting centered on establishing the technical environment, onboarding procedures, and outlining collaboration methods.
+* The technical team confirmed the successful setup of initial development tools, including a containerized local environment and access to foundational schema resources.
+* Repositories and documentation relevant to the data API project were reviewed.
+* A Kanban-based tracking model will be used for task management and milestone tracking.
+* Early priorities include familiarization with the data API and associated UI planning.
+* Billing practices were aligned to tracked deliverables and development progress.
+
+Key Technical Notes:
+* The system under development is a data-centric API supporting time series management and related operations.
+* A pre-configured container image was made publicly available for bootstrapping local development.
+* Development contributions will be managed within a shared repository, using GitHub Projects for coordination.
+* A Swagger-based interface is available for exploring API functionality.
+* Role-based access control (RBAC) and identity features are in progress but not mandatory for initial development.
+* Versioning is managed at the data layer; endpoint URLs do not include version tokens.
+* Time series endpoints are the first area of focus, followed by UI mockups aligned with planned access controls.
+
+Action Items Discussion and Disposition
+* Local environment and schema access confirmed by both teams.
+* GitHub access permissions under review and being updated.
+* Access to internal collaboration tools (e.g., chat, wiki) is being provisioned.
+* Discussion underway on whether additional access to private repositories is needed.
+* A shared Kanban board is being built to reflect active and upcoming tasks.
+* A stakeholder list has been distributed via secure channel.
+* Initial invoice to be drafted based on progress indicators tied to Kanban status.
+* Project tooling permissions and access to be validated by developers.
+* Local development is preferred for now; potential cloud environment needs will be reassessed.
+* Contributors are encouraged to review shared documentation and example notebooks.
+
+
+## Action Items: New from this meeting
+
+Action   item | Assignee
+-- | --
+Get Kanban fully populated with PWS tasks and subtasks | Todd Boss
+Get billing process defined and ready to go | Milver, Todd
+Confirm wiki/project edit capabilities just provided | Todd, Milver
+Begin setting up Stakeholder interviews | Todd, Christina
 
 ***
