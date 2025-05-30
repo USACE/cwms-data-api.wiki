@@ -100,7 +100,7 @@ The team discussed meeting cadence, plus discussed documentation initiatives and
 *	Formal MFRs (Memos for Record) will be used when decisions are finalized.
 *	Both sides are on the same page w/r/t transparency and documentation, and we’ll do our best to use the tools and to document as much as possible.
 
-### Agenda Item #4:   General questions and Next Steps.
+Agenda Item #4:   General questions and Next Steps.
 General Questions as documented in the Kickoff deck; the five major subject areas to cover were:
 1.	Source code & Collaboration
 2.	Environment & Infrastructure
@@ -129,7 +129,10 @@ Define repo structure (sub-project vs separate repo) by end of week | Team
 ***
 
 
-## CWMS Database Authorization Bi-Weekly Status Meeting 5/27/25
+## Bi-Weekly Status Meeting 5/27/25
+
+CWMS Database Authorization Bi-Weekly Status Meeting 5/27/25
+
 Core Meeting Metadata
 
 topic | detail
