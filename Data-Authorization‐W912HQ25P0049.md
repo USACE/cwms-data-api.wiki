@@ -276,7 +276,7 @@ Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mi
 Get Kanban fully populated with PWS tasks and subtasks | Todd Boss | Status needed | Open
 Get billing process defined and ready to go | Milver, Todd | Status needed | Open
 Confirm wiki/project edit capabilities just provided | Todd, Milver | Status needed | Open
-Begin setting up Stakeholder interviews | Todd, Christina | Christina created  | Open
+Begin setting up Stakeholder interviews | Todd, Christina | Christina created Skeleton Stakeholder Interview document to review.  | Open
 
 
 
