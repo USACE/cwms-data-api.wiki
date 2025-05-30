@@ -11,8 +11,8 @@ The information is being stored here given a need to have a record of it, and in
 
 ***
 
-# Project Kickoff 5/19/25
-## Core Meeting Metadata
+## Project Kickoff 5/19/25
+Core Meeting Metadata
 
 topic | detail
 -- | --
@@ -22,13 +22,13 @@ Meeting Location | Virtual (MS Teams)
 Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Kickoff meeting for CWMS Authorization Improvements contract
 
-## Meeting Agenda
+Meeting Agenda
 1. Introductions
   2. Verify current source code locations methods of contribution
   3. Scheduling the regularly occurring meetings
   4. General questions
 
-## Meeting Invitees and Attendees
+Meeting Invitees and Attendees
 Invitee | Present? | Org
 -- | -- | --
 Michael Neilson (host) | Y | USACE - HEC
@@ -42,13 +42,13 @@ Ryan Cunningham| Y | SolidLogix
 Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
 
-## Meeting Detailed notes
+Meeting Detailed notes
 
 Note: a Powerpoint deck was used to drive the meeting: see here: 
 [USACE CWMS Kickoff Meeting Presentation 2025.05.19.pdf](https://github.com/user-attachments/files/20521035/USACE.CWMS.Kickoff.Meeting.Presentation.2025.05.19.pdf)
 
 
-### Agenda Item #1: Introduction of the teams
+Agenda Item #1: Introduction of the teams
 
 All team members from both sides were introduced, with tiles and job roles described.  The project team for both the Government and the Contractor are as follows: 
 
@@ -67,7 +67,7 @@ From USACE HEC:
 *	Fauwaz Hanbali - senior hydraulic engineer
 During the team introductions, the HEC team described the technical scope: CWMS Data API, time series authorization, cloud migration context, and stakeholder access goals.
 
-### Agenda Item #2: Verify current source code locations methods of contribution
+Agenda Item #2: Verify current source code locations methods of contribution
 
 The team discussed the current technical makeup of the project, discussed communication, tooling, and other development topics.  
 
@@ -87,7 +87,7 @@ The team discussed the current technical makeup of the project, discussed commun
 *	Mike to provide list of stakeholders for interviews.
 *	HEC emphasized “open, opinionated, and collaborative” community culture.
 
-### Agenda Item #3. Scheduling the regularly occurring meetings
+Agenda Item #3. Scheduling the regularly occurring meetings
 The team discussed meeting cadence, plus discussed documentation initiatives and talked about other Project Management issues.
 *	Bi-weekly meetings to be scheduled starting Monday, 5/27 @ 11AM EST / 8AM PST
 *	Next Monday is a Federal  Holiday: we’ll do a one-off Tuesday 5/28 meeting, then return to every other Monday cadence.
@@ -110,7 +110,7 @@ Questions or blockers? Reach out via email or rocket.chat once available.  The U
 
 All Next Steps are captured as Action Items with assignees.
 
-## Action Items
+Action Items
 
 Action   item | Assignee
 -- | --
@@ -127,8 +127,8 @@ Define repo structure (sub-project vs separate repo) by end of week | Team
 ***
 
 
-# CWMS Database Authorization Bi-Weekly Status Meeting 5/27/25
-## Core Meeting Metadata
+## CWMS Database Authorization Bi-Weekly Status Meeting 5/27/25
+Core Meeting Metadata
 
 topic | detail
 -- | --
@@ -138,14 +138,14 @@ Meeting Location | Virtual (Google Meet)
 Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
 
-## Meeting Agenda
+Meeting Agenda
 1.	Review Open Action Items for Status and Completion
 2.	Review Kanban Board Structure
 3.	Discuss Overall plan of attack for Project
 4.	Discuss Status of current Deliverables being worked
 5.	General Discussion, Questions 
 
-## Meeting Invitees and Attendees
+Meeting Invitees and Attendees
 Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
@@ -162,7 +162,7 @@ Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
 Raul Proenza| N | SolidLogix
 
-## Open Action Item discussion
+Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
@@ -182,7 +182,7 @@ Define repo structure (sub-project vs separate repo) by end of week | Team | Mik
 
 
 
-## Meeting Detailed notes
+Meeting Detailed notes
 
 
 Highlights:
@@ -216,7 +216,7 @@ Action Items Discussion and Disposition
 * Contributors are encouraged to review shared documentation and example notebooks.
 
 
-## Action Items: New from this meeting
+Action Items: New from this meeting
 
 Action   item | Assignee
 -- | --
