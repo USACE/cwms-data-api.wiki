@@ -231,3 +231,66 @@ Confirm wiki/project edit capabilities just provided | Todd, Milver
 Begin setting up Stakeholder interviews | Todd, Christina
 
 ***
+
+## Bi-Weekly Status Meeting 6/9/25
+
+CWMS Database Authorization Bi-Weekly Status Meeting 6/9/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 6/9/25
+Date/Time | 6/9/25 11am EST/8am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1.	Review Open Action Items for Status and Completion
+2.	Review Kanban Board And Provide Updates on Epics and Tasks
+3.	General Discussion, Questions 
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| Y | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham| Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mike has informed internal Admin, not yet done.  When done, we’ll get emails to indicate as such. | Open
+Get Kanban fully populated with PWS tasks and subtasks | Todd Boss | Status needed | Open
+Get billing process defined and ready to go | Milver, Todd | Status needed | Open
+Confirm wiki/project edit capabilities just provided | Todd, Milver | Status needed | Open
+Begin setting up Stakeholder interviews | Todd, Christina | Christina created  | Open
+
+
+
+Meeting Detailed notes
+
+
+Action Items: New from this meeting
+
+Action   item | Assignee
+-- | --
+Get Kanban fully populated with PWS tasks and subtasks | Todd Boss
+Get billing process defined and ready to go | Milver, Todd
+Confirm wiki/project edit capabilities just provided | Todd, Milver
+Begin setting up Stakeholder interviews | Todd, Christina
+
+***
+
