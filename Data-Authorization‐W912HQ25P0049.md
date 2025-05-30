@@ -8,7 +8,7 @@ The information is being stored here given a need to have a record of it, and in
 ***
 
 # Meeting Minutes
-[Meeting Minutes Page](/MeetingMinutes)
+[Meeting Minutes Page](https://github.com/USACE/cwms-data-api/wiki/Data-Authorization%E2%80%90W912HQ25P0049/MeetingMinutes)
 
 # Project Kickoff 5/19/25
 ## Core Meeting Metadata
