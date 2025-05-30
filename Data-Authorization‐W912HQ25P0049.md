@@ -18,7 +18,8 @@ Kanban board | https://github.com/orgs/USACE/projects/49/views/1
 CDA Wiki | https://github.com/USACE/cwms-data-api/wiki/Data-Authorization%E2%80%90W912HQ25P0049
 Bitbucket Repo | https://bitbucket.hecdev.net/projects/CWMS/repos/cwms_database
 Data API Repo | https://github.com/USACE/cwms-data-api/
-Python Wrapper | https://github.com/HydrologicEngineeringCenter/cwms-python
+CWMS Python Wrapper Repo | https://github.com/HydrologicEngineeringCenter/cwms-python
+CWMS Database Repo | https://github.com/HydrologicEngineeringCenter/cwms-database
 
 ***
 
