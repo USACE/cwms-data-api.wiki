@@ -8,7 +8,7 @@ The information is being stored here given a need to have a record of it, and in
 ***
 
 # Meeting Minutes
-
+[Meeting Minutes Page](/MeetingMinutes)
 
 # Project Kickoff 5/19/25
 ## Core Meeting Metadata
