@@ -283,6 +283,123 @@ Invitee | Present? | Org
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
 Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham| Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mike has informed internal Admin, not yet done.  When done, we’ll get emails to indicate as such.  6/9: Mike Escalating | Open
+Confirm wiki edit capabilities  | Todd, Milver | Confirmed wiki editing going forward | Closed 5/28/25
+Confirm project edit capabilities  | Todd, Milver |  Project config issues remain, resulting in use of outside Project for now.  Mike found issue, functionality restored, closing | Resolved 6/9/25
+Get Kanban fully populated with PWS tasks and subtasks | Todd Boss | Kanban setup in SL project, moving forward | Done 6/4/25
+Get billing process defined and ready to go | Milver, Todd | Done, first invoice generated | done 6/1/25
+Begin setting up Stakeholder interviews | Todd, Christina | Christina created pre-survey and Skeleton, ready to schedule | Open
+
+
+
+Meeting Detailed notes
+
+Meeting Summary: Project Stakeholder Sync
+Participants:
+ USACE Representatives and Solid Logix Team
+Highlights
+Interview Preparation:
+ Solid Logix team developed a pre-interview survey and a structured interview guide to support upcoming stakeholder engagements. Approval from the agency is pending before scheduling begins.
+Stakeholder Engagement Strategy:
+One-on-one interviews are preferred to maximize feedback.
+USACE will notify internal stakeholders; Solid Logix team will coordinate logistics and scheduling.
+An additional stakeholder was identified for inclusion.
+Local Development Environment:
+Solid Logix team completed local environment setup using containerized deployment.
+A key gap identified: lack of seeded data for validating access control configurations.
+USACE agreed to provide example data in standard formats to support testing.
+Technical Updates:
+Recent changes improved how access control is managed in the codebase.
+Test data injection via configuration files was recommended for local testing.
+Current logging mechanisms do not expose all session context details; enhancements are planned.
+Existing role enforcement is simplified, based on office-level permissions.
+Security Model Planning:
+The team plans to use data from interviews and system analysis to inform design of candidate access models.
+Future tasks will include analyzing permissions and building hybrid RBAC/ABAC models.
+Project and Repository Coordination:
+Issues related to project board alignment and permissions on the version control platform were resolved.
+Solid Logix team now has full access to submit and track issues.
+Communication Logistics:
+Some email delivery issues were reported between the two organizations, potentially due to attachments or server configurations.
+Multiple recipients will now be CC’d to ensure communications are received.
+Action Items
+Resolve Communication Issues:
+Solid Logix team to resend key emails and include additional recipients.
+USACE team to investigate possible mail server filtering or quarantining.
+Initiate Stakeholder Interviews:
+Solid Logix team to send interview requests and begin scheduling.
+Survey form will be updated to capture respondent identity for correlation.
+Each interview will be scheduled as a one-on-one session (approx. 1 hour).
+Seed Test Data:
+USACE to prepare and share a limited dataset for local testing of security and access control logic.
+Possible use of container-based utilities to automate loading of test data.
+Repository and Task Tracking:
+Project issues and Kanban tasks will now be tracked under the correct repository.
+Access rights have been updated to allow task ownership and triage.
+Next Phase Planning:
+Solid Logix team to begin dependency and use-case gathering immediately after interviews.
+Permission analysis and model design will follow based on insights gathered.
+
+
+
+
+Action Items: New from this meeting
+
+Action   item | Assignee
+USACE Seed Test Data | USACE Staff/Eric
+
+
+
+
+
+
+
+
+***
+
+## Bi-Weekly Status Meeting 6/23/25
+
+CWMS Database Authorization Bi-Weekly Status Meeting 6/9/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 6/9/25
+Date/Time | 6/23/25 11am EST/8am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1.	Review Open Action Items for Status and Completion
+2.	Review Kanban Board And Provide Updates on Epics and Tasks
+3.	General Discussion, Questions 
+
+Discussion to include:
+- tbd
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| Y | USACE - HEC
 Fauwaz Hanbali| Y | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
@@ -298,14 +415,9 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mike has informed internal Admin, not yet done.  When done, we’ll get emails to indicate as such. | Open
-Confirm wiki edit capabilities  | Todd, Milver | Confirmed wiki editing going forward | Closed 5/28/25
-Confirm project edit capabilities  | Todd, Milver |  Project config issues remain, resulting in use of outside Project for now | Open or Moot?
-Get Kanban fully populated with PWS tasks and subtasks | Todd Boss | Kanban setup in SL project, moving forward | Done 6/4/25
-Get billing process defined and ready to go | Milver, Todd | Done, first invoice generated | done 6/1/25
+Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mike has informed internal Admin, not yet done.  When done, we’ll get emails to indicate as such.  6/9: Mike Escalating | Open
 Begin setting up Stakeholder interviews | Todd, Christina | Christina created pre-survey and Skeleton, ready to schedule | Open
-
-
+USACE Seed Test Data | USACE Staff/Eric | |
 
 Meeting Detailed notes
 
