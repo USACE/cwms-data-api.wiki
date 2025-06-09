@@ -310,52 +310,63 @@ Begin setting up Stakeholder interviews | Todd, Christina | Christina created pr
 Meeting Detailed notes
 
 Meeting Summary: Project Stakeholder Sync
-Participants:
- USACE Representatives and Solid Logix Team
+Participants: USACE Representatives and Solid Logix Team
+
 Highlights
-Interview Preparation:
- Solid Logix team developed a pre-interview survey and a structured interview guide to support upcoming stakeholder engagements. Approval from the agency is pending before scheduling begins.
+Interview Preparation: 
+- Solid Logix team developed a pre-interview survey and a structured interview guide to support upcoming stakeholder engagements. Approval from the agency is pending before scheduling begins.
+
 Stakeholder Engagement Strategy:
-One-on-one interviews are preferred to maximize feedback.
-USACE will notify internal stakeholders; Solid Logix team will coordinate logistics and scheduling.
-An additional stakeholder was identified for inclusion.
+- One-on-one interviews are preferred to maximize feedback.
+- USACE will notify internal stakeholders; Solid Logix team will coordinate logistics and scheduling.
+- An additional stakeholder was identified for inclusion.
+
 Local Development Environment:
-Solid Logix team completed local environment setup using containerized deployment.
-A key gap identified: lack of seeded data for validating access control configurations.
-USACE agreed to provide example data in standard formats to support testing.
+- Solid Logix team completed local environment setup using containerized deployment.
+- A key gap identified: lack of seeded data for validating access control configurations.
+- USACE agreed to provide example data in standard formats to support testing.
+
 Technical Updates:
-Recent changes improved how access control is managed in the codebase.
-Test data injection via configuration files was recommended for local testing.
-Current logging mechanisms do not expose all session context details; enhancements are planned.
-Existing role enforcement is simplified, based on office-level permissions.
+- Recent changes improved how access control is managed in the codebase.
+- Test data injection via configuration files was recommended for local testing.
+- Current logging mechanisms do not expose all session context details; enhancements are planned.
+- Existing role enforcement is simplified, based on office-level permissions.
+
 Security Model Planning:
-The team plans to use data from interviews and system analysis to inform design of candidate access models.
-Future tasks will include analyzing permissions and building hybrid RBAC/ABAC models.
+- The team plans to use data from interviews and system analysis to inform design of candidate access models.
+- Future tasks will include analyzing permissions and building hybrid RBAC/ABAC models.
+
 Project and Repository Coordination:
-Issues related to project board alignment and permissions on the version control platform were resolved.
-Solid Logix team now has full access to submit and track issues.
+- Issues related to project board alignment and permissions on the version control platform were resolved.
+- Solid Logix team now has full access to submit and track issues.
+
 Communication Logistics:
-Some email delivery issues were reported between the two organizations, potentially due to attachments or server configurations.
-Multiple recipients will now be CC’d to ensure communications are received.
+- Some email delivery issues were reported between the two organizations, potentially due to attachments or server configurations.
+- Multiple recipients will now be CC’d to ensure communications are received.
+
 Action Items
-Resolve Communication Issues:
-Solid Logix team to resend key emails and include additional recipients.
-USACE team to investigate possible mail server filtering or quarantining.
-Initiate Stakeholder Interviews:
-Solid Logix team to send interview requests and begin scheduling.
-Survey form will be updated to capture respondent identity for correlation.
-Each interview will be scheduled as a one-on-one session (approx. 1 hour).
-Seed Test Data:
-USACE to prepare and share a limited dataset for local testing of security and access control logic.
-Possible use of container-based utilities to automate loading of test data.
-Repository and Task Tracking:
-Project issues and Kanban tasks will now be tracked under the correct repository.
-Access rights have been updated to allow task ownership and triage.
-Next Phase Planning:
-Solid Logix team to begin dependency and use-case gathering immediately after interviews.
-Permission analysis and model design will follow based on insights gathered.
 
+1. Resolve Communication Issues:
+- Solid Logix team to resend key emails and include additional recipients.
+- USACE team to investigate possible mail server filtering or quarantining.
+- See open action item for Rocket accounts escalation
 
+2. Initiate Stakeholder Interviews:
+- Solid Logix team to send interview requests and begin scheduling.
+- Survey form will be updated to capture respondent identity for correlation.
+- Each interview will be scheduled as a one-on-one session (approx. 1 hour).
+
+3. Seed Test Data:
+- USACE to prepare and share a limited dataset for local testing of security and access control logic.
+- Possible use of container-based utilities to automate loading of test data.
+
+4. Repository and Task Tracking:
+- Project issues and Kanban tasks will now be tracked under the correct repository.
+- Access rights have been updated to allow task ownership and triage.
+
+5. Next Phase Planning:
+- Solid Logix team to begin dependency and use-case gathering immediately after interviews.
+- Permission analysis and model design will follow based on insights gathered.
 
 
 Action Items: New from this meeting
