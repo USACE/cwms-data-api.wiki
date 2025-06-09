@@ -299,10 +299,11 @@ Open Action Item discussion
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mike has informed internal Admin, not yet done.  When done, we’ll get emails to indicate as such. | Open
-Get Kanban fully populated with PWS tasks and subtasks | Todd Boss | Status needed | Open
-Get billing process defined and ready to go | Milver, Todd | Status needed | Open
-Confirm wiki/project edit capabilities just provided | Todd, Milver | Status needed | Open
-Begin setting up Stakeholder interviews | Todd, Christina | Christina created Skeleton Stakeholder Interview document to review.  | Open
+Confirm wiki edit capabilities  | Todd, Milver | Confirmed wiki editing going forward | Closed 5/28/25
+Confirm project edit capabilities  | Todd, Milver |  Project config issues remain, resulting in use of outside Project for now | Open or Moot?
+Get Kanban fully populated with PWS tasks and subtasks | Todd Boss | Kanban setup in SL project, moving forward | Done 6/4/25
+Get billing process defined and ready to go | Milver, Todd | Done, first invoice generated | done 6/1/25
+Begin setting up Stakeholder interviews | Todd, Christina | Christina created pre-survey and Skeleton, ready to schedule | Open
 
 
 
@@ -313,10 +314,7 @@ Action Items: New from this meeting
 
 Action   item | Assignee
 -- | --
-Get Kanban fully populated with PWS tasks and subtasks | Todd Boss
-Get billing process defined and ready to go | Milver, Todd
-Confirm wiki/project edit capabilities just provided | Todd, Milver
-Begin setting up Stakeholder interviews | Todd, Christina
+
 
 ***
 
