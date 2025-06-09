@@ -270,6 +270,12 @@ Meeting Agenda
 2.	Review Kanban Board And Provide Updates on Epics and Tasks
 3.	General Discussion, Questions 
 
+* Local setup of API and DB working
+* We are using Docker to run things locally
+* We see the skeletal tables in the CWMS schemas
+* We begun analysis of the API code base and are exploring solutions
+* Current plan is to focus on RBAC + ABAC approach options; in a spike we need more down time to do research
+
 Meeting Invitees and Attendees
 Invitee | Present? | Org
 -- | -- | --
