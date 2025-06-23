@@ -408,14 +408,14 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| Y | USACE - HEC
-Fauwaz Hanbali| Y | USACE - HEC
+Eric Novotny| N-OOO | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
-Jorge Hassan | Y | SolidLogix
+Jorge Hassan | N-conflict | SolidLogix
 Milver Valenzuela | Y | SolidLogix
 Todd Boss (host) | Y | SolidLogix
-Ryan Cunningham| Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
 Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
 Raul Proenza| N | SolidLogix
@@ -439,7 +439,8 @@ Meeting Detailed notes
 Action Items: New from this meeting
 
 Action   item | Assignee
--- | --
+Mike Curious to see RFC idea | Jorge/SL dev team
+Invoicing process changed | Mike & Milver
 
 
 ***
