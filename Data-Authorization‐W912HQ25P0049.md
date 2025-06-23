@@ -386,13 +386,13 @@ USACE Seed Test Data | USACE Staff/Eric
 
 ## Bi-Weekly Status Meeting 6/23/25
 
-CWMS Database Authorization Bi-Weekly Status Meeting 6/9/25
+CWMS Database Authorization Bi-Weekly Status Meeting 6/23/25
 
 Core Meeting Metadata
 
 topic | detail
 -- | --
-Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 6/9/25
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 6/23/25
 Date/Time | 6/23/25 11am EST/8am PST 
 Meeting Location | Virtual (Google Meet)
 Meeting Remote Link information | See meeting Invite
@@ -439,9 +439,69 @@ Meeting Detailed notes
 Action Items: New from this meeting
 
 Action   item | Assignee
-Mike Curious to see RFC idea | Jorge/SL dev team
+-- | --
+Mike Would like to see RFC progress | Jorge/SL dev team
 Invoicing process changed | Mike & Milver
 
 
 ***
+
+## Bi-Weekly Status Meeting 7/7/25
+
+CWMS Database Authorization Bi-Weekly Status Meeting 7/7/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 7/7/25
+Date/Time | 7/7/25 11am EST/8am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1.	Review Open Action Items for Status and Completion
+2.	Review Kanban Board And Provide Updates on Epics and Tasks
+3.	General Discussion, Questions 
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| -- | USACE - HEC
+Fauwaz Hanbali| -- | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Mike Would like to see RFC progress | Jorge/SL dev team | Open | --
+Invoicing process changed | Mike & Milver | Open | --
+
+
+Meeting Detailed notes
+- tbd
+- tbd
+
+
+Action Items: New from this meeting
+
+Action   item | Assignee
+-- | --
+
+
+
+***
+
 
