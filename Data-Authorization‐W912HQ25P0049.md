@@ -432,8 +432,67 @@ Resolve Email connectivity issues | Team | Emails not going through, SL diagnose
 
 
 Meeting Detailed notes
-- tbd
-- tbd
+
+Summary
+
+The team reviewed progress on test data implementation, stakeholder interviews, logging infrastructure, and auditing controls. Solid Logix provided updates on data loading and container compatibility. USACE participants discussed database auditing design choices, API access limitations, and evolving stakeholder interview strategies. Logging framework gaps and the need for structured telemetry were acknowledged. Invoicing processes were clarified. The meeting was collaborative and forward-looking, with early technical validation supporting downstream access control analysis.
+
+Technical Insights
+Test Data Branch & Execution (Solid Logix):
+Seed data is being loaded from the feature/data-initialization branch, which builds on develop.
+Jupyter Notebooks are present in the branch but have not yet been reviewed.
+Execution is being validated through docker compose up against a clean environment.
+
+Docker/Podman Compatibility (Solid Logix):
+Docker Compose files are confirmed to run equivalently in Podman Compose.
+This ensures interoperability across environments used by different developers (e.g., Docker vs. Podman).
+Stack Initialization Quirk (Solid Logix):
+The data-api occasionally starts too early in the stack, requiring a manual restart.
+While not currently observed in Vairavan's setup, additional testing (e.g., hot reload scenarios) is underway.
+DB Schema and VPD Integration (Solid Logix + USACE):
+Seed data integration is essential to support upcoming VPD policy testing.
+Visibility of role-based restrictions and schema alignment depend on successful test data deployment.
+Logging Infrastructure (USACE):
+Google Flogger and Tomcat backend are used but do not support structured logging effectively.
+A future upgrade to a more robust logging system is under consideration but currently low priority.
+Access Control & Embargo Considerations
+API Usage Observability (USACE):
+Access logs often lack originating IP addresses due to multiple proxy layers.
+Some API usage occurs in district-local instances outside central observability.
+Prometheus logging is being piloted in dev environments, with plans to capture office-level data context.
+Oracle Auditing Policy (USACE):
+SELECT auditing is disabled to prevent performance degradation.
+Destructive operations (INSERT/UPDATE/DELETE) are typically logged.
+Some districts may not have full audit enablement despite policy assumptions.
+Data Embargo Enforcement (USACE):
+A 10-day embargo is in place for certain operational data (e.g., power plant flows).
+Embargoes are policy-driven and enforced through memorandums of understanding, not technical restrictions.
+Some district-specific datasets may be withheld for commercial purposes.
+Stakeholder Interviews
+Current Status (Solid Logix):
+One interview completed. Two more scheduled.
+Survey resends are planned to boost participation.
+Persona Mapping & Permission Gap Analysis (Solid Logix):
+Interview insights will inform future persona documentation and permission role design.
+Participant Suggestions (USACE):
+Emphasis placed on including non-technical and power users to balance perspectives.
+External heavy API users such as NOAA were recommended for interview outreach.
+GitHub commit metadata (e.g., TVA contributors) may help identify further stakeholders.
+Action Items
+Assigned to Solid Logix:
+Load and validate feature/data-initialization branch with seed data.
+Continue testing compatibility across Podman and Docker environments.
+Execute VPD and schema analysis after data load confirmation.
+Develop early persona maps and initiate permission gap analysis.
+Continue conducting stakeholder interviews and update wiki personas accordingly.
+Assigned to USACE:
+Follow up on invoice payment chain and confirm Solid Logix can submit future invoices per PWS.
+Consider enabling structured logging or modern telemetry (e.g., Prometheus) in future environments.
+Provide additional candidate names for stakeholder interviews, including non-technical users.
+Contact NOAA and explore GitHub contributor list (e.g., TVA) for potential interviewees.
+Monitor logging policy and auditing configuration across districts to confirm alignment.
+
+
 
 
 Action Items: New from this meeting
