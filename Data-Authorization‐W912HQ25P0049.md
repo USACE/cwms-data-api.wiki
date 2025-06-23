@@ -428,8 +428,8 @@ Open Action Item discussion
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Create DevNet SSO/rocket.chat accounts and Discourse action | HEC Team/Mike | Mike has informed internal Admin, not yet done.  When done, we’ll get emails to indicate as such.  6/9: Mike Escalating.  done 6/11, team confirming. | Done 6/11/25
-Begin setting up Stakeholder interviews | Todd, Christina | Christina created pre-survey and Skeleton, ready to schedule, email config issue blocker resolved 6/11/25, emails sent and scheduling started | In progress 6/11/25
-USACE Seed Test Data | USACE Staff/Eric | Discussed 6/10/25, USACE actively working.  goal is something by 6/13/25 | open
+Begin setting up Stakeholder interviews | Todd, Christina | Christina created pre-survey and Skeleton, ready to schedule, email config issue blocker resolved 6/11/25, emails sent and scheduling started | In progress 6/11/25; 1 done, 2 scheduled as of 6/23/25
+USACE Seed Test Data | USACE Staff/Eric | Discussed 6/10/25, USACE actively working.  goal is something by 6/13/25 | Eric delivered 6/17
 Resolve Email connectivity issues | Team | Emails not going through, SL diagnosed with USACE IT, discovered email MX/SPF record issue | resolved 6/11/25
 
 
