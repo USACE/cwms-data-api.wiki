@@ -403,9 +403,6 @@ Meeting Agenda
 2.	Review Kanban Board And Provide Updates on Epics and Tasks
 3.	General Discussion, Questions 
 
-Discussion to include:
-- tbd
-
 Meeting Invitees and Attendees
 Invitee | Present? | Org
 -- | -- | --
@@ -435,6 +432,8 @@ Resolve Email connectivity issues | Team | Emails not going through, SL diagnose
 
 
 Meeting Detailed notes
+- tbd
+- tbd
 
 
 Action Items: New from this meeting
