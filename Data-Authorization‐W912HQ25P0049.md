@@ -521,6 +521,66 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
+Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Mike Would like to see RFC progress | Jorge/SL dev team | Reviewed during 7/7 status meeting | 7/7/25
+Invoicing process changed | Mike & Milver | Resolved with invoice pmt success | 7/1/25
+
+
+Meeting Detailed notes
+- tbd
+- tbd
+
+
+Action Items: New from this meeting
+
+Action   item | Assignee
+-- | --
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team
+
+
+
+***
+
+
+## Bi-Weekly Status Meeting 7/21/25
+
+CWMS Database Authorization Bi-Weekly Status Meeting 7/21/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 7/21/25
+Date/Time | 7/21/25 11am EST/8am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1.	Review Open Action Items for Status and Completion
+2.	Review Kanban Board And Provide Updates on Epics and Tasks
+3.	General Discussion, Questions 
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
 Eric Novotny| -- | USACE - HEC
 Fauwaz Hanbali| -- | USACE - HEC
 Dave Kaplan | N | USACE - HEC
@@ -537,8 +597,8 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Mike Would like to see RFC progress | Jorge/SL dev team | Open | --
-Invoicing process changed | Mike & Milver | Open | --
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open | --
+
 
 
 Meeting Detailed notes
@@ -554,5 +614,6 @@ Action   item | Assignee
 
 
 ***
+
 
 
