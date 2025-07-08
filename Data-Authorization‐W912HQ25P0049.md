@@ -593,7 +593,10 @@ Action Items: New from this meeting
 
 Action   item | Assignee
 -- | --
-Set up 1st Dev Meeting to review RFC | Todd Boss & Team
+Iterate internally on RFC | SolidLogix Team
+Set up 1st Dev Meeting to review RFC | Todd Boss
+Create ADR from RFC content and discussions| Vaira
+Setup internal meeting to combine role findings from interviews and analysis| Todd Boss
 
 
 
