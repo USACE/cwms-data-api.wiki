@@ -542,8 +542,51 @@ Invoicing process changed | Mike & Milver | Resolved with invoice pmt success | 
 
 
 Meeting Detailed notes
-- tbd
-- tbd
+
+Administrative Updates/Action Item resolution:
+- Invoicing issues have been resolved successfully; the first payment was confirmed received.
+- Discussed potential updates to the Request for Comment (RFC) process.
+
+Technical Progress:
+- The database and schema analysis, including Virtual Private Database (VPD), is progressing well with successful installation and initial data analysis.
+- The team requested clarification on VPD behavior and received guidance regarding office-based data segregation.
+
+Stakeholder Interviews:
+- Completed five stakeholder interviews covering technical and end-user perspectives, gaining substantial insights.
+- Plans to follow up with additional stakeholders and begin detailed persona development based on insights gathered.
+- Highlighted important user workflow differences between GUI-driven users and more technical, database-oriented users.
+
+Proposed Architectural Changes (RFC Discussion):
+- Proposal to introduce a middleware (authorization service layer) ahead of the existing API to handle authorization and caching, minimizing changes to the current API implementation.
+- Discussed adopting an in-memory policy engine (Open Policy Agent - OPA) and a transparent proxy pattern.
+- Emphasized performance considerations, caching mechanisms, and minimal API code modification to facilitate future migrations.
+- General positive reception by all stakeholders regarding the architectural proposal.
+
+Next Steps:
+- Prepare and submit the RFC document formally to stakeholders for review and feedback.
+- Schedule a dedicated technical discussion meeting, tentatively planned for the week of the 21st.
+- Begin consolidating insights from stakeholder interviews and technical analyses into structured documentation to inform solution designs.
+
+Action Items:
+
+Administrative:
+- Confirm ongoing success of invoicing processes.
+
+Technical:
+- Provide guidance on specific users and API behaviors related to VPD for clearer analysis and testing.
+- Finalize and submit the RFC document outlining the proposed middleware and authorization changes.
+
+Stakeholder Interviews:
+- Continue scheduling and conducting remaining stakeholder interviews.
+- Follow up with stakeholders who have not yet responded.
+
+Documentation and Analysis:
+- Schedule internal sessions to integrate interview insights and technical analyses into formal documentation.
+- Prepare structured persona definitions and use-case scenarios based on interviews.
+
+Future Technical Discussions:
+- Arrange detailed RFC and architecture discussion meeting post-RFC submission for stakeholder validation and approval.
+
 
 
 Action Items: New from this meeting
