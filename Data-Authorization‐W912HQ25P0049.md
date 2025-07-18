@@ -24,6 +24,532 @@ CWMS Data Repo | https://github.com/cwbi-dev-infrastructure/cwms-data
 USACE Org Policy | https://github.com/USACE/policies?tab=readme-ov-file#user-profiles
 Docker Compose for CDA getting started wiki page | https://github.com/USACE/cwms-data-api/wiki/How-to-use-Docker%E2%80%90compose-with-a-windows-Client
 
+***
+
+# Request for Comment (RFC) - CWMS Authorization Middleware Implementation
+
+| Status         | Proposed |
+|:-------------  |:----------------------------------------- |
+| **RFC #**      | 001 |
+| **Author(s)**  | Solid Logix Dev team: Jorge, Ryan, Vairav |
+| **Sponsor**    | HEC/USACE |
+| **Date**       | 7/6/2025 |
+| **Supersedes** | Initial RFC draft |
+
+## Objective
+
+Implement a high-performance TypeScript-based authorization middleware service for the CWMS Data API that provides fine-grained, office-based access control to support HEC's transition from Oracle VPD to API-level authorization. The solution must support multiple user personas, maintain compatibility with existing authentication systems, and enable gradual migration from the current 32-database architecture to a single cloud-based system.
+
+**Scope**: ~300+ API endpoints across 15+ functional categories including timeseries, locations, ratings, forecasts, water supply management, and administrative functions.
+
+## Motivation
+
+### Current Limitations
+The existing Oracle VPD-based authorization system cannot support HEC's evolving requirements:
+- Limited to two Q-38 roles (modifier and admin)
+- Cannot enforce complex user personas (Dam Operators, Water Managers, Data Managers)
+- No support for time-based embargo rules at API level
+- Difficult to implement append-only or manual-data-only constraints
+- No granular office-based permissions beyond basic filtering
+
+### Business Drivers
+- **Consolidation**: Moving from 32 independent databases to single cloud-based system
+- **API-First**: Transition from direct database access to REST API only
+- **Security**: Enhanced access control for critical water management infrastructure
+- **Compliance**: NIST RMF and OWASP security requirements
+- **Scalability**: Support for future growth and additional user types
+
+## User Benefit
+
+### Transparent to End Users
+- No changes to existing API endpoints or client applications
+- Same authentication flows (API keys, JWT tokens)
+- Backward compatibility during migration period
+
+### Enhanced for Administrators
+- Web-based permission management interface
+- Granular office-based access controls
+- Real-time policy updates without code changes
+- Comprehensive audit trails for compliance
+- Time-based embargo rule configuration
+
+### Operational Benefits
+- Independent scaling of authorization service
+- Faster policy changes without database modifications
+- Better performance through intelligent caching
+- Detailed authorization decision logging
+
+## Design Proposal
+
+### Architecture Overview
+
+```mermaid
+sequenceDiagram
+    participant Client as Client Application
+    participant AuthProxy as Authorization Service<br/>(Transparent Proxy)
+    participant OPA as Policy Engine<br/>(OPA)
+    participant Cache as Key-Value Cache
+    participant DataAPI as CWMS Data API<br/>(Internal Only)
+    participant DB as Oracle Database
+
+    Client->>AuthProxy: GET /cwms-data/timeseries?office=SPK
+    Note over Client,AuthProxy: Request hits Authorization Service<br/>FQDN, i.e. https://cwms-api.xxx.gov/
+
+    AuthProxy->>AuthProxy: 1. Extract & Validate JWT
+    AuthProxy->>Cache: Check Policy Cache
+
+    alt Cache Miss
+        AuthProxy->>OPA: Evaluate Authorization Policy
+        Note over OPA: Input: {<br/>  user: {offices: ["SPK"], roles: ["water_manager"]},<br/>  resource: {type: "timeseries", office: "SPK"},<br/>  action: {operation: "read"}<br/>}
+        OPA-->>AuthProxy: {allow: true, context: {...}}
+        AuthProxy->>Cache: Store Decision (TTL: 5min)
+    else Cache Hit
+        Cache-->>AuthProxy: Cached Authorization Context
+    end
+
+    AuthProxy->>AuthProxy: 2. Build Authorization Context
+    Note over AuthProxy: Single Header: x-cwms-auth-context<br/>{user: {...}, constraints: {...}, filters: {...}}
+
+    AuthProxy->>DataAPI: Forward Request + Original JWT + Auth Context
+    Note over AuthProxy,DataAPI: http://cwms-data-api:7000/cwms-data/timeseries<br/>Headers: x-cwms-auth-context (JSON)
+
+    DataAPI->>DataAPI: 3. Apply Authorization Filters
+    Note over DataAPI: Helper Library applies:<br/>- Office filtering<br/>- Basic embargo rules<br/>- Sensitivity levels
+
+    DataAPI->>DB: Execute Filtered Query + VPD
+    Note over DB: Combined filtering:<br/>VPD + Authorization constraints
+    DB-->>DataAPI: Authorized Results Only
+
+    DataAPI-->>AuthProxy: Response Data
+
+    opt Complex Filtering Required
+        AuthProxy->>AuthProxy: 4. Apply Additional Filters
+        Note over AuthProxy: Complex embargo rules<br/>Cross-resource dependencies<br/>Persona constraints
+    end
+
+    AuthProxy-->>Client: Final Authorized Response
+    Note over AuthProxy,Client: Transparent to client<br/>Same API, enhanced security
+```
+
+### Transparent Proxy Data Flow
+
+```mermaid
+graph TB
+    subgraph "External Layer"
+        C1[Client Applications]
+        C2[cwms-data-api-client]
+    end
+
+    subgraph "Authorization Layer"
+        AP[Authorization Proxy Service]
+        OPA[Policy Engine]
+        Cache[Authorization Cache]
+    end
+
+    subgraph "Application Layer (Internal)"
+        DA[CWMS Data API]
+        Helper[Authorization Helper Library]
+    end
+
+    subgraph "Data Layer"
+        DB[(Oracle Database<br/>with VPD)]
+    end
+
+    C1 --> AP
+    C2 --> AP
+
+    AP --> OPA
+    AP --> Cache
+    AP --> DA
+
+    DA --> Helper
+    Helper --> DB
+
+    classDef external fill:#e3f2fd,stroke:#1976d2
+    classDef auth fill:#fff3e0,stroke:#f57c00
+    classDef internal fill:#f3e5f5,stroke:#7b1fa2
+    classDef data fill:#e8f5e9,stroke:#388e3c
+
+    class C1,C2,C3 external
+    class AP,OPA,Cache auth
+    class DA,Helper internal
+    class DB data
+```
+
+### Core Components
+
+#### 1. Authorization Middleware Service
+
+**Technology Stack:**
+- Node.js 22.x LTS runtime
+- TypeScript 5.x for type safety
+- Fastify framework for high-performance HTTP handling
+- Prometheus metrics for monitoring
+- Pino for high-performance structured logging
+
+**Primary Modules:**
+- **Transparent Proxy Handler**: Generic HTTP proxy for all ~300+ CWMS API endpoints
+- **Policy Evaluator**: OPA integration for authorization decisions with intelligent caching
+- **Authorization Context Builder**: Creates structured authorization context for Java API integration
+- **Selective Response Filter**: Applies complex filtering only when required (embargo, cross-resource, persona constraints)
+- **Audit Logger**: Complete authorization decision tracking with request correlation
+
+#### 2. Policy Engine Integration (Open Policy Agent)
+
+**Policy Structure:**
+- Office-based access control (primary filtering mechanism)
+- Role-based permissions for CRUD operations
+- Time-based embargo rules with override capabilities
+- Resource sensitivity filtering (public, internal, restricted, classified data)
+- Persona-specific constraints (append-only, time restrictions, etc.)
+
+**Policy Data Management:**
+- Office configuration with embargo hours and regional groupings
+- Permission matrices mapping roles to operations by resource type
+- User persona definitions with specific constraints and capabilities
+- Dynamic policy updates without code deployment
+
+#### 3. Integration with Existing Systems
+
+**CWMS Data API Integration:**
+- **Industry Standard Pattern**: Original JWT preserved in Authorization header
+- **Enhanced Context**: Policy decisions in separate `x-cwms-auth-context` header
+- **Zero Breaking Changes**: Existing JWT validation code remains unchanged
+- **Authorization Helper Library**: Seamless integration across ~300+ endpoints
+
+**Authentication System Integration:**
+- **JWT Pass-Through**: Original Keycloak JWT forwarded unchanged
+- **Existing Validation**: Current JWT validation code continues working
+- **Enhanced Authorization**: Policy decisions added via separate header
+- **API Key Support**: Existing authentication methods preserved
+- **OAuth2 Compatibility**: Standard header patterns for future migration
+
+**Database Compatibility:**
+- Oracle VPD session context integration
+- PostgreSQL RLS preparation with same integration pattern
+- Database-agnostic context management
+- Smooth migration path between database systems
+
+### Implementation Approach
+
+#### Phase 1: Transparent Proxy Foundation
+**Priority**: Universal authorization layer for all API endpoints
+- Fastify transparent proxy infrastructure with Pino logging
+- Generic proxy handler supporting all ~300+ CWMS API endpoints
+- Keycloak and OPA integration with intelligent caching
+- Authorization Helper Library for Java API integration
+- Performance optimization targeting 10,000+ req/s throughput
+
+#### Phase 2: Advanced Authorization Features
+- Complex policy rules for specialized endpoints (ratings, forecasts, water supply)
+- Cross-resource authorization dependencies
+- Advanced persona constraints and time-based rules
+- Performance optimization for high-volume data endpoints
+
+#### Phase 3: Administration and Optimization
+- React-based admin UI for policy management
+- VPD migration validation tools
+- Advanced monitoring and analytics
+- Preparation for potential data-api rebuild integration
+
+
+### Alternatives Considered
+
+#### Option 1: Direct API Modification (PWS Original Approach)
+- **Pros**: Single codebase, no additional service
+- **Cons**: Tight coupling, difficult testing, Java-only solution
+- **Rejected**: PWS emphasizes avoiding direct API modification
+
+#### Option 2: Database-Level Enhancement (VPD Extension)
+- **Pros**: Familiar Oracle patterns, minimal API changes
+- **Cons**: Cannot support API-level policies, migration complexity
+- **Rejected**: Doesn't address API-first architecture requirements
+
+#### Option 3: API Gateway Plugins
+- **Pros**: Vendor support, no custom development
+- **Cons**: Limited policy expressiveness, vendor lock-in
+- **Rejected**: Cannot handle complex office-based ABAC requirements
+
+#### Option 4: Separate Authorization Service (Selected)
+- **Pros**: Clean separation, technology flexibility, easier testing
+- **Cons**: Additional service complexity
+- **Selected**: Best alignment with PWS requirements and migration needs
+
+### Performance Implications
+
+**Performance Targets:**
+- Authorization decision: <5ms (cached), <20ms (uncached)
+- Response filtering: <10ms for complex rules
+- Cache hit ratio: >95%
+- Throughput: 15,000+ requests/second (Fastify capability: 48,000+ req/s)
+
+**Optimization Strategy:**
+- **Intelligent Caching**: Redis/ValKey for policy decisions, in-memory for static policies
+- **Selective Filtering**: Apply response filtering only when required (strategy-based)
+- **Connection Pooling**: HTTP/2 connection reuse to CWMS Data API
+- **Streaming Responses**: For large datasets to minimize memory usage
+
+**Monitoring & Alerting:**
+- Real-time performance metrics
+- Cache effectiveness monitoring
+- Policy evaluation time tracking
+- Error rate alerting
+
+### Dependencies
+
+**New Components:**
+- Open Policy Agent (OPA) - Policy engine
+- Key-Value Cache (Redis, ValKey, etc.) - Distributed caching
+- Node.js 22.x LTS runtime environment
+
+**Existing Integration:**
+- Keycloak (Identity Provider) - No changes
+- Traefik (API Gateway) - Configuration updates only
+- Oracle Database - Parallel operation with VPD
+- CWMS Data API - Minimal header-based integration
+
+**Development Dependencies:**
+- Jest for testing framework
+- Supertest for API testing
+- OPA Conftest for policy testing
+- JMeter for load testing
+
+### Engineering Impact
+
+**Deployment:**
+- Separate Docker container (~100MB)
+- Kubernetes-ready deployment manifests
+- Independent CI/CD pipeline
+- Blue-green deployment capability
+
+**Maintenance:**
+- SolidLogix team ownership
+- Dedicated GitHub repository
+- Semantic versioning
+- API documentation with OpenAPI 3.0
+
+**Testing Strategy:**
+- Unit tests: Policy logic validation
+- Integration tests: End-to-end authorization flows
+- Performance tests: Load and stress testing
+- Security tests: OWASP compliance validation
+
+### Platforms and Environments
+
+**Production Environment:**
+- Linux containers on Kubernetes
+- ARM64/AMD64 multi-architecture support
+- Resource requirements: 1-2 CPU cores, 1-2GB RAM
+- Horizontal scaling capability
+
+**Development Environment:**
+- macOS/Linux development support
+- Docker Compose for local development
+- Hot-reloading for rapid iteration
+
+### Best Practices
+
+**Security Best Practices:**
+- Default deny authorization stance
+- Principle of least privilege
+- Complete audit trail (immutable logs)
+- Regular policy audits and reviews
+- NIST RMF compliance
+
+**Operational Best Practices:**
+- Policy-as-code in Git repositories
+- Automated policy testing in CI/CD
+- Feature flag controlled rollouts
+- Comprehensive monitoring and alerting
+
+### Compatibility
+
+**Backward Compatibility:**
+- No changes to existing API contracts
+- All current authentication methods preserved
+- VPD remains active during migration
+- Gradual feature rollout with rollback capability
+
+**Forward Compatibility:**
+- PostgreSQL migration ready
+- Cloud-native architecture
+- Standard protocols (OAuth2, OIDC, REST)
+- Extensible policy framework
+
+**Migration Compatibility:**
+- Parallel operation with existing VPD
+- Office-by-office migration capability
+- Emergency fallback to VPD-only mode
+- Data consistency validation tools
+
+### User Impact
+
+**End Users (Zero Impact):**
+- Same API endpoints and authentication
+- No client application changes required
+- Transparent authorization enhancement
+
+**Data Administrators:**
+- New web-based access management UI
+- Enhanced granular access controls
+- Real-time policy updates
+- Improved audit and reporting capabilities
+
+**Operations Team:**
+- New service to monitor and maintain
+- Enhanced security posture
+- Better troubleshooting capabilities
+- Standardized policy management
+
+### Rollout Plan
+
+1. **Development & Testing**
+   - Deploy transparent proxy in development environment
+   - Implement Authorization Helper Library for Java integration
+   - End-to-end testing with representative API endpoints
+   - Performance benchmarking and optimization
+
+2. **Staging Validation**
+   - Deploy complete authorization layer in staging
+   - Test all ~300+ API endpoints for compatibility
+   - Validate authorization decisions across user personas
+   - Load testing with realistic data volumes
+
+3. **Production Pilot**
+   - Deploy in shadow mode (logging only, no enforcement)
+   - Monitor authorization decisions for accuracy
+   - Performance validation under production load
+   - Policy tuning based on real usage patterns
+
+4. **Gradual Enforcement**
+   - Enable enforcement for read operations first
+   - Monitor performance and authorization accuracy
+   - Gradually enable for write operations
+   - Full enforcement across all API categories
+
+## Detailed Design
+
+### Implementation Strategy
+
+**Transparent Proxy Pattern:**
+- Generic authorization layer for all `/cwms-data/*` endpoints
+- Policy-based access control with intelligent caching
+- Single structured header for authorization context
+- Selective response filtering for complex business rules
+
+**Java API Integration:**
+- Authorization Helper Library provided to CWMS team
+- Minimal changes to existing controllers (2-3 lines each)
+- Structured authorization context via single HTTP header
+- Seamless integration with existing JWT authentication
+
+### Java API Integration Approach
+
+**Authorization Helper Library Pattern:**
+```java
+@RestController
+public class TimeSeriesController {
+    @Autowired
+    private CwmsAuthorizationHelper authHelper;
+
+    @GetMapping("/timeseries")
+    public ResponseEntity<List<TimeSeries>> getTimeSeries(
+            String office, Context ctx) {
+
+        QueryBuilder query = QueryBuilder.create().table("cwms_ts_data");
+        query = authHelper.applyAuthorization(query, ctx);  // Authorization applied
+
+        List<TimeSeries> results = timeSeriesDao.execute(query);
+        results = authHelper.applyResponseFiltering(results, ctx);  // Response filtering applied
+
+        return ResponseEntity.ok(results);
+    }
+}
+```
+
+**Integration Options:**
+1. **Dependency Injection**: `@Autowired` helper in controllers
+2. **Annotation-Based**: `@CwmsAuthorized` with AOP interceptors
+3. **Filter-Based**: Servlet filter for automatic processing
+
+*Detailed implementation patterns documented in separate design document.*
+
+### Future Architecture Considerations
+
+**Current Implementation**: Transparent proxy approach minimizing changes to existing Java API
+
+**Strategic Benefits**:
+- Compatible authorization patterns for future migration
+- Policy consistency across implementations
+- Team expertise development in modern authorization patterns
+
+## Implementation Scope
+
+### **Coverage**
+- **API Endpoints**: ~300+ REST endpoints across 15+ functional categories
+- **Integration**: 80+ Java controller classes with minimal changes
+- **Client Compatibility**: Zero impact on existing cwms-data-api-client library
+
+### **Deployment Strategy**
+- **Helper Library**: Maven artifact for CWMS team integration
+- **Gradual Rollout**: Category-by-category deployment
+- **Validation**: Comprehensive testing across all user personas
+
+*Detailed implementation timelines and integration patterns in separate design documents.*
+
+## Success Criteria
+
+### **Functional Requirements**
+- Support all 7 user personas defined in PWS Exhibit 3
+- Cover all ~300+ API endpoints with consistent authorization
+- Zero impact on existing cwms-data-api-client consumers
+- Seamless integration with existing 80+ Java controller classes
+
+### **Performance Requirements**
+- Authorization decision: <5ms (cached), <20ms (uncached)
+- API response time: <50ms total (95th percentile)
+- Throughput: 15,000+ requests/second
+- Cache hit ratio: >95%
+- 99.9% availability during business hours
+
+### **Security Requirements**
+- Zero unauthorized access incidents
+- Complete NIST RMF compliance
+- Comprehensive audit trail for all authorization decisions
+- Policy-driven access control with real-time updates
+
+### **Integration Requirements**
+- Transparent operation for all API consumers
+- Minimal changes to existing Java codebase (<10 lines per controller)
+- Backward compatibility with existing authentication systems
+- Preparation for future data-api rebuild integration
+
+## Conclusion
+
+This RFC addresses HEC's need for enterprise-scale authorization across ~300+ CWMS API endpoints. The transparent proxy approach with Authorization Helper Library provides:
+
+### **Immediate Benefits**
+- **Zero Consumer Impact**: Existing cwms-data-api-client continues working unchanged
+- **Minimal Development Effort**: Single-line integration for 80+ Java controllers
+- **High Performance**: 48,000+ req/s capability with sub-20ms authorization decisions
+- **Comprehensive Security**: Policy-driven access control across all API endpoints
+
+### **Strategic Advantages**
+- **Future-Ready**: Architecture compatible with potential data-api rebuild
+- **Scalable**: Linear performance scaling with intelligent caching
+- **Maintainable**: Centralized authorization logic with distributed enforcement
+- **Compliant**: NIST RMF and OWASP security requirements satisfaction
+
+### **Technical Excellence**
+- **Modern Stack**: Node.js 22.x LTS, Fastify, Pino for optimal performance
+- **Industry Patterns**: Transparent proxy pattern used by Netflix, Amazon, Google
+- **Clean Integration**: Single structured header with helper library abstraction
+- **Intelligent Filtering**: Strategy-based response filtering minimizes overhead
+
+This solution provides the optimal balance of immediate implementation feasibility and long-term architectural excellence for HEC's transition to API-level authorization.
+
+
+
 
 
 ***
