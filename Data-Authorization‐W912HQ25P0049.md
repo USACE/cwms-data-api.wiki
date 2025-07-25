@@ -1153,6 +1153,97 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
+Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for SolidLogix internal discussions | --
+
+
+
+Meeting Detailed notes
+
+Agenda & Status Updates
+- Quickly reviewed outstanding action items and current Kanban board progress.
+- Confirmed that most Phase 1 tasks (interviews, database analysis, code inventory) are on track.
+
+RFC (Authorization Middleware)
+- The draft RFC has been posted to the project wiki for government review.
+- Discussion of where the proxy/OPA code should live (separate TypeScript repo vs. existing CDA repo).
+- Plan to capture deeper design decisions in standalone ADRs once RFC feedback is received.
+- Government team to review and comment on the high-level architecture and technology choices.
+
+Tech Stack Rationale
+- Reaffirmed choice of TypeScript + Fastify proxy over Go/Rust based on team expertise, hot-reload velocity, and acceptable performance.
+- Acknowledged potential for future Rust/Go modules if ultra-low-latency demands arise.
+
+Interview Progress
+- Completed 8–9 stakeholder interviews spanning Army Corps, NOAA, and cloud-migration teams.
+- Gathering final “dam operator” persona remains; once secured, interview phase will close.
+- Consolidation of all findings into a unified use-case and gap-analysis document is underway.
+
+Next Steps & Roadmap
+- Government to provide RFC comments via wiki PR.
+- Move RFC content to a dedicated wiki page for easier line-by-line review.
+- Schedule and conduct the final dam-operator interview.
+- Finalize interview summary and gap analysis document.
+- Draft ADRs for proxy pattern, caching strategy, and policy management.
+- Align on Phase 1 deliverables scope and funding before entering detailed design.
+
+Action Items
+
+Government Team
+- Review the RFC in the wiki and submit feedback.
+- Suggest names for the final dam-operator interview.
+
+Contractor Team
+- Relocate RFC to its own wiki page and open a PR for comments.
+- Coordinate and conduct the remaining persona interview.
+- Compile all interview insights into a consolidated summary.
+- Prepare ADRs covering each core design component.
+- Confirm Phase 1 scope and update the Kanban board accordingly.
+
+
+
+
+***
+
+## Bi-Weekly Status Meeting 8/4/25
+
+CWMS Database Authorization Bi-Weekly Status Meeting 8/4/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 8/4/25
+Date/Time | 8/4/25 11am EST/8am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1.	Review Open Action Items for Status and Completion
+2.	Review Kanban Board And Provide Updates on Epics and Tasks
+3.	General Discussion, Questions 
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
 Eric Novotny| -- | USACE - HEC
 Fauwaz Hanbali| -- | USACE - HEC
 Dave Kaplan | N | USACE - HEC
@@ -1169,8 +1260,12 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open | --
-
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for SolidLogix internal discussions | --
+Relocate RFC to its own wiki page and open a PR for comments. | Todd Boss & Vaira | tbd | tbd
+Review the RFC in the wiki and submit feedback. | Mike and team | tbd | tbd
+Suggest names for the final dam-operator interview. | Charles | tbd | tbd
+Compile all interview insights into a consolidated summary. | SLX team | tbd | tbd
+Prepare ADRs covering each core design component. | SLX team | tbd | tbd
 
 
 Meeting Detailed notes
@@ -1186,6 +1281,8 @@ Action   item | Assignee
 
 
 ***
+
+
 
 
 
