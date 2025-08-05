@@ -735,21 +735,104 @@ Action Item | Assignee | Status | Completion Date
 Relocate RFC to its own wiki page and open a PR for comments. | Todd Boss & Vaira | done, see PR https://github.com/USACE/cwms-data-api/pull/1213 | 8/5/25
 Review the RFC in the wiki and submit feedback. | Mike and team | Pending release of above PR; blocked | tbd
 Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | --
-Suggest names for the final dam-operator interview. | Charles | Still pending | tbd
+Suggest names for the final dam-operator interview. | Charles | Emailed 8/5/25 to solicit suggestions | tbd
 Compile all interview insights into a consolidated summary. | SLX team | Interview artifacts collected on internal SLX site as we went, findings documented in Use case task to be included in Task 2 deliverable. | 7/28/25
 Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
 
 
 Meeting Detailed notes
-- tbd
-- tbd
+
+# CWMS Database Authorization – Bi-Weekly Status Summary  
+**Date:** August 4, 2025  
+**Meeting Type:** Bi-Weekly Working Session  
+
+---
+
+## RFC and PR Workflow
+- RFC will be transitioned into a GitHub Pull Request (PR) to streamline comments and collaboration.
+- PR creation will unblock at least three related development items.
+- RFC content currently on a large internal wiki will be moved to a modular PR page.
+
+---
+
+## Interview Findings
+- Dam operators are highly focused on their own assigned dams.
+- Cross-dam support only occurs during outages or coverage needs.
+- Interviews provide useful insights but are not mandatory for deliverables.
+
+---
+
+## Privacy Measures
+- Names and email addresses will be anonymized in all publicly posted materials.
+- Emails removed from documents to prevent scraping or misuse.
+- Uploads to GitHub will follow privacy best practices.
+
+---
+
+## Task Two Deliverable Status
+- Draft includes:
+  - Comparative analysis of policy rules vs. RBAC/ABAC.
+  - Compliance overview and benefit breakdown.
+  - High-level system design proposal.
+- Recommendation: Adopt Open Policy Agent (OPA) due to flexibility.
+- Markdown-based deliverable to be published after internal review.
+
+---
+
+## Wiki and Documentation Cleanup
+- Existing RFC content to be split from a large internal page into a clean wiki hierarchy.
+- Modular PR pages will preserve a more usable table of contents structure.
+
+---
+
+## Development Environment Setup
+- Local development environment configured using Docker and Podman.
+- Java container supports hot reload during development.
+- `taskfile` or `justfile` under evaluation for automated dev setup workflows.
+
+---
+
+## Implementation Planning
+- Tasks for Phase 1A and 2 are on track to complete by **August 15**.
+- Implementation plan being developed collaboratively.
+- Task Three items are in backlog, pending initiation.
+
+---
+
+## Language Clarification
+- Documentation will note "Maintenance and ownership by USACE post-delivery" to avoid misinterpretation of ongoing ownership.
+- Revised text will align with current contract obligations only.
+
+---
+
+## Deliverable Review Strategy
+- Draft sections will be submitted early for review, ahead of formal due date.
+- Iterative writing, review, and final stitching planned over next two weeks.
+
+---
+
+## File Location and Submission
+- All deliverables and RFC content will be submitted in markdown format.
+- New folder `docs/source/RFC` will house RFC materials for version control.
+
+---
+
+## Contract Planning Considerations
+- Future contracts should allow staggered deliverable submissions before POP end.
+- Receiving deliverables in logical chunks is strongly preferred over large final drop.
+- Current contract used single start/end dates due to USACE system constraints.
+
+---
+
+## Next Steps
+- Reach out to Northwest district to identify potential dam operator contact.
+- Ensure USACE maintenance ownership language in final deliverable.
+- Create the RFC PR and set up `docs/source/RFC` directory.
+- Finalize and iterate on deliverable content.
+- Discuss early draft section release by **August 11**.
 
 
-Action Items: New from this meeting
-
-Action   item | Assignee
--- | --
-
+Action Items: New from this meeting: added to next agenda.
 
 
 ***
