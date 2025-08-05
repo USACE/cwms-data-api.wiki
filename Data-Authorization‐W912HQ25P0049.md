@@ -732,11 +732,11 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Relocate RFC to its own wiki page and open a PR for comments. | Todd Boss & Vaira | done, see PR  | 8/5/25
-Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods. | --
+Relocate RFC to its own wiki page and open a PR for comments. | Todd Boss & Vaira | done, see PR https://github.com/USACE/cwms-data-api/pull/1213 | 8/5/25
+Review the RFC in the wiki and submit feedback. | Mike and team | Pending release of above PR; blocked | tbd
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | --
 
-Review the RFC in the wiki and submit feedback. | Mike and team | tbd | tbd
-Suggest names for the final dam-operator interview. | Charles | Done, and interview task done. | 7/22/25
+Suggest names for the final dam-operator interview. | Charles | Still pending | tbd
 Compile all interview insights into a consolidated summary. | SLX team | Interview artifacts collected on internal SLX site as we went, findings documented in Use case task to be included in Task 2 deliverable. | 7/28/25
 Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
 
