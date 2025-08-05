@@ -742,34 +742,22 @@ Prepare ADRs covering each core design component. | SLX team | On hold until Tas
 
 Meeting Detailed notes
 
-# CWMS Database Authorization – Bi-Weekly Status Summary  
-**Date:** August 4, 2025  
-**Meeting Type:** Bi-Weekly Working Session  
-
----
-
-## RFC and PR Workflow
+RFC and PR Workflow
 - RFC will be transitioned into a GitHub Pull Request (PR) to streamline comments and collaboration.
 - PR creation will unblock at least three related development items.
 - RFC content currently on a large internal wiki will be moved to a modular PR page.
 
----
-
-## Interview Findings
+Interview Findings
 - Dam operators are highly focused on their own assigned dams.
 - Cross-dam support only occurs during outages or coverage needs.
 - Interviews provide useful insights but are not mandatory for deliverables.
 
----
-
-## Privacy Measures
+Privacy Measures
 - Names and email addresses will be anonymized in all publicly posted materials.
 - Emails removed from documents to prevent scraping or misuse.
 - Uploads to GitHub will follow privacy best practices.
 
----
-
-## Task Two Deliverable Status
+Task Two Deliverable Status
 - Draft includes:
   - Comparative analysis of policy rules vs. RBAC/ABAC.
   - Compliance overview and benefit breakdown.
@@ -777,54 +765,39 @@ Meeting Detailed notes
 - Recommendation: Adopt Open Policy Agent (OPA) due to flexibility.
 - Markdown-based deliverable to be published after internal review.
 
----
-
-## Wiki and Documentation Cleanup
+Wiki and Documentation Cleanup
 - Existing RFC content to be split from a large internal page into a clean wiki hierarchy.
 - Modular PR pages will preserve a more usable table of contents structure.
 
----
-
-## Development Environment Setup
+Development Environment Setup
 - Local development environment configured using Docker and Podman.
 - Java container supports hot reload during development.
 - `taskfile` or `justfile` under evaluation for automated dev setup workflows.
 
----
-
-## Implementation Planning
+Implementation Planning
 - Tasks for Phase 1A and 2 are on track to complete by **August 15**.
 - Implementation plan being developed collaboratively.
 - Task Three items are in backlog, pending initiation.
 
----
-
-## Language Clarification
+Language Clarification
 - Documentation will note "Maintenance and ownership by USACE post-delivery" to avoid misinterpretation of ongoing ownership.
 - Revised text will align with current contract obligations only.
 
----
-
-## Deliverable Review Strategy
+Deliverable Review Strategy
 - Draft sections will be submitted early for review, ahead of formal due date.
 - Iterative writing, review, and final stitching planned over next two weeks.
 
----
-
-## File Location and Submission
+File Location and Submission
 - All deliverables and RFC content will be submitted in markdown format.
 - New folder `docs/source/RFC` will house RFC materials for version control.
 
----
-
-## Contract Planning Considerations
+Contract Planning Considerations
 - Future contracts should allow staggered deliverable submissions before POP end.
 - Receiving deliverables in logical chunks is strongly preferred over large final drop.
 - Current contract used single start/end dates due to USACE system constraints.
 
----
+Action Items: New from this meeting: added to next agenda.
 
-## Next Steps
 - Reach out to Northwest district to identify potential dam operator contact.
 - Ensure USACE maintenance ownership language in final deliverable.
 - Create the RFC PR and set up `docs/source/RFC` directory.
@@ -832,7 +805,6 @@ Meeting Detailed notes
 - Discuss early draft section release by **August 11**.
 
 
-Action Items: New from this meeting: added to next agenda.
 
 
 ***
@@ -878,6 +850,15 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
+Relocate RFC to its own wiki page and open a PR for comments.  Create the RFC PR and set up `docs/source/RFC` directory. | Todd Boss & Vaira | done, see PR https://github.com/USACE/cwms-data-api/pull/1213 | 8/5/25
+Review the RFC in the wiki and submit feedback. | Mike and team | Pending release of above PR; unblocked 8/5/25| tbd
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | --
+Suggest names for the final dam-operator interview.  Suggest someone in NW district | Charles | Emailed 8/5/25 to solicit suggestions | tbd
+Compile all interview insights into a consolidated summary. | SLX team | Interview artifacts collected on internal SLX site as we went, findings documented in Use case task to be included in Task 2 deliverable. | 7/28/25
+Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
+Ensure USACE maintenance ownership language in final deliverable. | SLX team | removed language from RFC and from deliverable | 8/5/25 done.
+Finalize and iterate on deliverable content. | SLX Team | This is our primary goal in the next 2 weeks | tbd
+Discuss early draft section release by **August 11**. | SLX Team | As we finalize review on sections we will release | tbd
 
 
 Meeting Detailed notes
