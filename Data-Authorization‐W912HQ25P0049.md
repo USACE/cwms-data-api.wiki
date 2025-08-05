@@ -26,8 +26,6 @@ Docker Compose for CDA getting started wiki page | https://github.com/USACE/cwms
 
 ***
 
-***
-
 # Meeting Minutes
 
 ***
@@ -718,14 +716,14 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| -- | USACE - HEC
-Fauwaz Hanbali| -- | USACE - HEC
+Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
-Jorge Hassan | Y | SolidLogix
+Jorge Hassan | N - travel | SolidLogix
 Milver Valenzuela | Y | SolidLogix
 Todd Boss (host) | Y | SolidLogix
-Ryan Cunningham | Y | SolidLogix
+Ryan Cunningham | N - conflict| SolidLogix
 Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
 Raul Proenza| N | SolidLogix
@@ -734,8 +732,9 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
+Relocate RFC to its own wiki page and open a PR for comments. | Todd Boss & Vaira | done, see PR  | 8/5/25
 Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods. | --
-Relocate RFC to its own wiki page and open a PR for comments. | Todd Boss & Vaira | tbd | tbd
+
 Review the RFC in the wiki and submit feedback. | Mike and team | tbd | tbd
 Suggest names for the final dam-operator interview. | Charles | Done, and interview task done. | 7/22/25
 Compile all interview insights into a consolidated summary. | SLX team | Interview artifacts collected on internal SLX site as we went, findings documented in Use case task to be included in Task 2 deliverable. | 7/28/25
@@ -756,7 +755,61 @@ Action   item | Assignee
 
 ***
 
+## Bi-Weekly Status Meeting 8/18/25
+
+CWMS Database Authorization Bi-Weekly Status Meeting 8/18/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 8/18/25
+Date/Time | 8/18/25 11am EST/8am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1.	Review Open Action Items for Status and Completion
+2.	Review Kanban Board And Provide Updates on Epics and Tasks
+3.      Review Phase 2 Deliverable
+3.	General Discussion, Questions 
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| -- | USACE - HEC
+Fauwaz Hanbali| -- | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
 
 
+Meeting Detailed notes
+- tbd
+- tbd
+
+
+Action Items: New from this meeting
+
+Action   item | Assignee
+-- | --
+
+
+
+***
 
 
