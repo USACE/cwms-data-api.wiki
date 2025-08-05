@@ -734,7 +734,7 @@ Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Relocate RFC to its own wiki page and open a PR for comments. | Todd Boss & Vaira | done, see PR https://github.com/USACE/cwms-data-api/pull/1213 | 8/5/25
 Review the RFC in the wiki and submit feedback. | Mike and team | Pending release of above PR; blocked | tbd
-Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | --
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | tbd
 Suggest names for the final dam-operator interview. | Charles | Emailed 8/5/25 to solicit suggestions | tbd
 Compile all interview insights into a consolidated summary. | SLX team | Interview artifacts collected on internal SLX site as we went, findings documented in Use case task to be included in Task 2 deliverable. | 7/28/25
 Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
@@ -852,7 +852,7 @@ Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Relocate RFC to its own wiki page and open a PR for comments.  Create the RFC PR and set up `docs/source/RFC` directory. | Todd Boss & Vaira | done, see PR https://github.com/USACE/cwms-data-api/pull/1213 | 8/5/25
 Review the RFC in the wiki and submit feedback. | Mike and team | Pending release of above PR; unblocked 8/5/25| tbd
-Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | --
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | tbd
 Suggest names for the final dam-operator interview.  Suggest someone in NW district | Charles | Emailed 8/5/25 to solicit suggestions | tbd
 Compile all interview insights into a consolidated summary. | SLX team | Interview artifacts collected on internal SLX site as we went, findings documented in Use case task to be included in Task 2 deliverable. | 7/28/25
 Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
@@ -866,10 +866,7 @@ Meeting Detailed notes
 - tbd
 
 
-Action Items: New from this meeting
-
-Action   item | Assignee
--- | --
+Action Items: Added to Open Action Item list in agenda of next meeting.
 
 
 
