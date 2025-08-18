@@ -827,7 +827,7 @@ Meeting Agenda
 1.	Review Open Action Items for Status and Completion
 2.	Review Kanban Board And Provide Updates on Epics and Tasks
 3.      Review Phase 2 Deliverable
-3.	General Discussion, Questions 
+4.	General Discussion, Questions 
 
 Meeting Invitees and Attendees
 Invitee | Present? | Org
@@ -858,7 +858,7 @@ Compile all interview insights into a consolidated summary. | SLX team | Intervi
 Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
 Ensure USACE maintenance ownership language in final deliverable. | SLX team | removed language from RFC and from deliverable | 8/5/25 done.
 Finalize and iterate on deliverable content. | SLX Team | This is our primary goal in the next 2 weeksj; delivered content 8/13/25 | 8/13/25
-Discuss early draft section release by **August 11**. | SLX Team | As we finalize review on sections we will release.  Released all 9 sections 8/13/25 | 8/13/25
+Discuss early draft section release by August 11. | SLX Team | As we finalize review on sections we will release.  Released all 9 sections 8/13/25 | 8/13/25
 
 
 Meeting Detailed notes
