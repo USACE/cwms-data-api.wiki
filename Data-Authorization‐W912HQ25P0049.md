@@ -853,12 +853,12 @@ Action Item | Assignee | Status | Completion Date
 Relocate RFC to its own wiki page and open a PR for comments.  Create the RFC PR and set up `docs/source/RFC` directory. | Todd Boss & Vaira | done, see PR https://github.com/USACE/cwms-data-api/pull/1213 | 8/5/25
 Review the RFC in the wiki and submit feedback. | Mike and team | Pending release of above PR; unblocked 8/5/25| tbd
 Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | tbd
-Suggest names for the final dam-operator interview.  Suggest someone in NW district | Charles | Emailed 8/5/25 to solicit suggestions | tbd
+Suggest names for the final dam-operator interview.  Suggest someone in NW district | Charles | Emailed 8/5/25 to solicit suggestions, had email conversation about topic to conclude not necessary. | 8/6/25
 Compile all interview insights into a consolidated summary. | SLX team | Interview artifacts collected on internal SLX site as we went, findings documented in Use case task to be included in Task 2 deliverable. | 7/28/25
 Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
 Ensure USACE maintenance ownership language in final deliverable. | SLX team | removed language from RFC and from deliverable | 8/5/25 done.
-Finalize and iterate on deliverable content. | SLX Team | This is our primary goal in the next 2 weeks | tbd
-Discuss early draft section release by **August 11**. | SLX Team | As we finalize review on sections we will release | tbd
+Finalize and iterate on deliverable content. | SLX Team | This is our primary goal in the next 2 weeksj; delivered content 8/13/25 | 8/13/25
+Discuss early draft section release by **August 11**. | SLX Team | As we finalize review on sections we will release.  Released all 9 sections 8/13/25 | 8/13/25
 
 
 Meeting Detailed notes
