@@ -862,12 +862,37 @@ Discuss early draft section release by August 11. | SLX Team | As we finalize re
 
 
 Meeting Detailed notes
-- tbd
-- tbd
 
+Highlights (what actually got decided or clarified)
 
-Action Items: Added to Open Action Item list in agenda of next meeting.
+- Schedule a dev meeting and close the RFC loop. Team agreed to set up a dev meeting this week to drive a final decision and then close the RFC; an ADR will follow (phase 3).
+- Phase 2 deliverable is in; Kanban shows Task 2 work done. Authorization plan report is the only item in review; remaining items are placeholders for contract mgmt and biweekly meetings.
+- Direction call: Option 1 (OPA) and Option A (CLI) selected. USACE explicitly favored Option 1 due to no DB changes, better fit with other services, lower effort (~60% less), and faster performance; group aligned on Option A (CLI) and lowering web UI priority.
+Transparent proxy + Java helper approach affirmed; VPD becomes optional later. Proxy injects an x-cwms-auth-context header consumed by a Java helper; this enables gradual migration and keeps existing APIs stable.
+- Rego debugging approach: use OPA eval/explain + structured logs; unit tests. Emphasis on decision logs and native OPA tooling for troubleshooting.
+- Docs hygiene: remove full last names from deliverables. Captured as an action in the meeting.
+- Public timeseries question is a real, near-term use case. Districts need an easy way to mark and update what is public, potentially with per-series embargo windows; team discussed CLI policy updates, PR-driven persistence, and possibly automating from an existing DMZ include list (currently on S3).
+Biweekly meeting time shift. Agreement to move the meeting 30 minutes earlier (10:30 ET / 7:30 PT).
 
+Gaps and watch-outs
+- Who can set 'public' and how granular is the rule. You still need the exact governance model (district admins only? central overrides?) and whether 'public' is a series-level flag with time windows or record-level classification. Today it is discussed, not finalized.
+- Non-technical pathway for districts. Team floated keeping the legacy DMZ include list and auto-generating policies from it to avoid forcing PRs for every change. That path needs a concrete design.
+- Decision logging scope. Strong leaning toward structured JSON logs; whether to persist an audit table now vs later is still a scope choice tied to RMF evidence. Meeting favored logs-first.
+- GUI deprioritized, but some minimal visual test harness may still help. Reviewers noted a lightweight visual test (Rego playground-like) could be useful later, but not blocking.
+
+Action items (owner → action → when)
+- Solid Logix → Schedule dev meeting to finalize RFC decision and outline ADR topics; send invite this week.
+- Solid Logix → Draft ADR for core design components (phase 3) once the dev decision is captured.
+- Solid Logix → Sanitize deliverables by removing full last names and re-upload.
+- USACE (Eric) → Document current 'public list' process (DMZ include list/S3 path, update cadence, ownership); share with Solid Logix.
+- Solid Logix → Propose automation: ingest DMZ include list and generate/patch OPA policies (with CI job + PR backstop). Include rollback story.
+- Solid Logix → Provide Option A CLI sketches:
+o grant public read to a series,
+o set per-series embargo window,
+o list/rollback changes; wire to Git policy repo + OPA bundle deploy.
+- Solid Logix → Confirm logging plan: location, schema, and routing of JSON decision logs to CloudWatch/Splunk; include 'why denied' trace hooks for Rego.
+- USACE + Solid Logix → Move the biweekly meeting 30 minutes earlier (10:30 ET / 7:30 PT); update the standing invite.
+- Solid Logix → Publish Kanban refresh for the next phase: epics/tasks cadence, visibility of RFC closure, and ADR workstream.
 
 
 ***
