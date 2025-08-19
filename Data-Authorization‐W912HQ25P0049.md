@@ -945,6 +945,7 @@ Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USAC
 Review the RFC in the wiki and submit feedback. | Mike and team | RFC posted, waiting for feedback| tbd
 Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
 Convert all names to First Name Last Initial in public facing deliverables | Vaira | tbd | tbd
+Change regular bi-weekly meeting to be 10:30am | Todd| this avoids conflicts for several key staff | done for 9/2/25 going forward
 
 
 Meeting Detailed notes
