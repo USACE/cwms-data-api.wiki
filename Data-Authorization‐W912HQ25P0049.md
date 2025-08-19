@@ -834,17 +834,17 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| -- | USACE - HEC
-Fauwaz Hanbali| -- | USACE - HEC
+Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| Y | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
 Jorge Hassan | Y | SolidLogix
 Milver Valenzuela | Y | SolidLogix
 Todd Boss (host) | Y | SolidLogix
-Ryan Cunningham | Y | SolidLogix
+Ryan Cunningham | N (conflict) | SolidLogix
 Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
-Raul Proenza| N | SolidLogix
+Raul Proenza| Y | SolidLogix
 
 Open Action Item discussion
 
@@ -873,3 +873,62 @@ Action Items: Added to Open Action Item list in agenda of next meeting.
 ***
 
 
+## Bi-Weekly Status Meeting 9/2/25 (moved from 9/1/25 for Labor Day)
+
+CWMS Database Authorization Bi-Weekly Status Meeting 9/2/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 9/2/25
+Date/Time | 9/2/25 10:30am EST/7:30am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Review Open Action Items for Status and Completion
+2. Review Kanban Board And Provide Updates on Epics and Tasks
+3. Discuss Outstanding questions related to Phase 2 Deliverable
+4. Discuss Phase 3 Plan of Action
+5. Discuss ADRs and RFC
+6. General Discussion, Questions 
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| -- | USACE - HEC
+Fauwaz Hanbali| -- | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | tbd
+Review the RFC in the wiki and submit feedback. | Mike and team | RFC posted, waiting for feedback| tbd
+Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
+Convert all names to First Name Last Initial in public facing deliverables | Vaira | tbd | tbd
+
+
+Meeting Detailed notes
+- tbd
+- tbd
+
+
+Action Items: Added to Open Action Item list in agenda of next meeting.
+
+
+
+***
