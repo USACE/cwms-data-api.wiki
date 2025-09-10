@@ -265,8 +265,9 @@ C:\tmp>keytool -importcert -alias data-api-dev-rootca -keystore C:\my-app\java64
 
 You may run into issues when running the various applications. 
 
+### If using the gradle run setup:
 1. Make sure you setup your [gradle.properties](https://github.com/USACE/cwms-data-api/blob/develop/gradle.properties.example)
   1. `~/.gradle/gradle.properties` for Linux
   2. `C:\Users\username\.gradle\gradle.properties` for Windows
 2. Make sure if you use `.\gradlew run` that you have uncommented the debug jvmArg lines if you wish to also use openid
-3. Make sure you have the correct port and host set in the opnid lines of the jvmArgs. They may not match the examples and/or docker compose!
+3. Make sure you have the correct port and host set in the openid lines of the jvmArgs. They may not match the examples and/or docker compose!
