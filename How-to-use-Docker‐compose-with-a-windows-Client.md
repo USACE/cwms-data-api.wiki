@@ -265,7 +265,7 @@ C:\tmp>keytool -importcert -alias data-api-dev-rootca -keystore C:\my-app\java64
 
 You may run into issues when running the various applications. 
 
-1. Make sure you setup your [gradle.properties](https://github.com/USACE/cwms-data-api/gradle.properties.example)
+1. Make sure you setup your [gradle.properties](https://github.com/USACE/cwms-data-api/blob/develop/gradle.properties.example)
   1. `~/.gradle/gradle.properties` for Linux
   2. `C:\Users\username\.gradle\gradle.properties` for Windows
 2. Make sure if you use `.\gradlew run` that you have uncommented the debug jvmArg lines if you wish to also use openid
