@@ -898,7 +898,7 @@ o list/rollback changes; wire to Git policy repo + OPA bundle deploy.
 ***
 
 
-## Bi-Weekly Status Meeting/Phase 3 Development Meeting 9/2/25 (moved from 9/1/25 for Labor Day)
+## Bi-Weekly Status Meeting/Phase 3 Development Meeting 9/2/25
 
 CWMS Database Authorization Bi-Weekly Status Meeting/Phase 3 Development Meeting 9/2/25
 
