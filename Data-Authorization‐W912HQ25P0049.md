@@ -925,6 +925,97 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
+Eric Novotny| Y | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | N-ooo | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Review the RFC in the wiki and submit feedback. | Mike and team | RFC posted, waiting for feedback| tbd
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | tbd
+Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
+Convert all names to First Name Last Initial in public facing deliverables | Vaira | tbd | tbd
+Change regular bi-weekly meeting to be 10:30am | Todd| this avoids conflicts for several key staff | done for 9/2/25 going forward
+
+
+Key Discussion Points
+
+Action Items from Last Meeting
+- RFC review: Modifications were posted, PR opened, not yet merged but no additional comments. Resolution: merge is pending and will close related items.
+- ADRs: Task 3 deliverable, in early progress. Vairav starting work.
+- Name cleanup: Converting full names to initials flagged as a quick fix, to be handled immediately.
+- Meeting schedule: Regular time shifted to 10:30 AM Eastern to avoid conflicts.
+
+Project Phase Status
+- Phase 2 deliverable: Still in review until sign-off, only open issue is name formatting.
+- Phase 3: Officially started; requires 12 biweekly dev meetings over ~6 months (due Feb).
+- Features now replacing high-level epics on Kanban. Each feature (3A, 3B, etc.) maps to multiple deliverables.
+
+Task 3 Progress
+- Feature 3A (Foundation & Architecture) has 10–12 tasks, some already in progress (e.g., monorepo structure, ADRs).
+- Eric’s email raised important questions; response being carefully drafted as a working doc to avoid over-committing in contract language.
+- Solid Logix team already held internal planning sessions, producing detailed task lists (not yet all transcribed to Kanban).
+
+Process & Collaboration
+- Emphasis on using small/draft PRs early to surface issues and course-correct.
+- Agreement that incremental delivery worked well in Phase 2 (chapters submitted early).
+- Contractors encouraged to participate in CDA endpoints/documentation meeting even if not directly in contract scope, for shared understanding.
+
+Logistics
+- Next biweekly in two weeks.
+- Some leaders (Mike) will be OOO next week; others (Eric, Charles) will handle decisions in his absence.
+
+Action Items (put into next meeting agenda)
+- Merge RFC PR (Mike/Charles) to formally close two open items.
+- ADRs – [@Vairav Laxman](https://solidlogixllc.slack.com/team/U02HHVDUNP3) to draft and begin circulating for review.
+- Name cleanup (convert full names to initials) to be completed promptly. [@Todd Boss](https://solidlogixllc.slack.com/team/U08SCRF9CS2) who is handling this?
+- Eric’s Questions – Solid Logix to deliver structured written response document.
+- Update Kanban – Ensure new features/tasks for Phase 3 are fully transcribed.
+- CDA endpoints meeting – Confirm attendees (Todd, others welcome).
+- Maintain cadence – Biweekly dev meetings through February, focus on incremental PRs.
+
+
+
+
+***
+
+
+## Bi-Weekly Status/Phase 3 Development Meeting 9/15/25
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 9/15/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 9/15/25
+Date/Time | 9/15/25 10:30am EST/7:30am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Review Open Action Items for Status and Completion
+2. Review Kanban Board And Provide Updates on Epics and Tasks
+3. Discuss Outstanding questions related to Phase 2 Deliverable (Eric N's email)
+4. Discuss ADRs and RFC
+5. General Discussion, Questions 
+
+Meeting Invitees and Attendees
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
 Eric Novotny| -- | USACE - HEC
 Fauwaz Hanbali| -- | USACE - HEC
 Dave Kaplan | N | USACE - HEC
@@ -941,11 +1032,11 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the two above action items. | tbd
-Review the RFC in the wiki and submit feedback. | Mike and team | RFC posted, waiting for feedback| tbd
-Prepare ADRs covering each core design component. | SLX team | On hold until Task 3 commences. | tbd
+Merge RFC PR | Mike/Charles | Formally close two open items. | tbd
+Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the RFC merge | tbd
+Prepare ADRs covering each core design component. | SLX team | ADR development underway, not a blocker for progress | tbd
 Convert all names to First Name Last Initial in public facing deliverables | Vaira | tbd | tbd
-Change regular bi-weekly meeting to be 10:30am | Todd| this avoids conflicts for several key staff | done for 9/2/25 going forward
+Respond to Eric’s Questions | SolidLogix | Solid Logix to deliver structured written response document | tbd
 
 
 Meeting Detailed notes
@@ -958,3 +1049,4 @@ Action Items: Added to Open Action Item list in agenda of next meeting.
 
 
 ***
+
