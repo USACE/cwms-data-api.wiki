@@ -898,15 +898,15 @@ o list/rollback changes; wire to Git policy repo + OPA bundle deploy.
 ***
 
 
-## Bi-Weekly Status Meeting 9/2/25 (moved from 9/1/25 for Labor Day)
+## Bi-Weekly Status Meeting/Phase 3 Development Meeting 9/2/25 (moved from 9/1/25 for Labor Day)
 
-CWMS Database Authorization Bi-Weekly Status Meeting 9/2/25
+CWMS Database Authorization Bi-Weekly Status Meeting/Phase 3 Development Meeting 9/2/25
 
 Core Meeting Metadata
 
 topic | detail
 -- | --
-Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 9/2/25
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting/Phase 3 Development Meeting 9/2/25
 Date/Time | 9/2/25 10:30am EST/7:30am PST 
 Meeting Location | Virtual (Google Meet)
 Meeting Remote Link information | See meeting Invite
