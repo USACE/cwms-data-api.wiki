@@ -178,6 +178,7 @@ docker exec -it d95 /bin/bash
 ```
 start the sqlplus command line tool like this:
 
+Note, use `FREEPDB1` if you copied the docker compose config!
 ```bash
 sqlplus CWMS_20/simplecwmspasswD1@db:1521/CWMS
 ```  
