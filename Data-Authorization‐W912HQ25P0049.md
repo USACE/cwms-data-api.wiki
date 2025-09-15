@@ -1015,16 +1015,16 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| -- | USACE - HEC
-Fauwaz Hanbali| -- | USACE - HEC
+Eric Novotny| N | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
 Jorge Hassan | Y | SolidLogix
 Milver Valenzuela | Y | SolidLogix
 Todd Boss (host) | Y | SolidLogix
-Ryan Cunningham | Y | SolidLogix
+Ryan Cunningham | N | SolidLogix
 Christina Whitehead| Y | SolidLogix
-Vairav Laxman| Y | SolidLogix
+Vairav Laxman| N | SolidLogix
 Raul Proenza| N | SolidLogix
 
 Open Action Item discussion
