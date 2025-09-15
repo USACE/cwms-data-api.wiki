@@ -1010,7 +1010,7 @@ Meeting Agenda
 3. Review of CDA API call, impact on project (Jorge)
 4. General Discussion, Questions 
 
-Meeting Invitees and Attendees
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
 Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
@@ -1022,9 +1022,9 @@ Matthew Fleming | N | USACE - HEC
 Jorge Hassan | Y | SolidLogix
 Milver Valenzuela | Y | SolidLogix
 Todd Boss (host) | Y | SolidLogix
-Ryan Cunningham | N | SolidLogix
+Ryan Cunningham | N - ooo| SolidLogix
 Christina Whitehead| Y | SolidLogix
-Vairav Laxman| N | SolidLogix
+Vairav Laxman| N - ooo | SolidLogix
 Raul Proenza| N | SolidLogix
 
 Open Action Item discussion
