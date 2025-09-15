@@ -1007,9 +1007,8 @@ Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Proje
 Meeting Agenda
 1. Review Open Action Items for Status and Completion
 2. Review Kanban Board And Provide Updates on Epics and Tasks
-3. Discuss Outstanding questions related to Phase 2 Deliverable (Eric N's email)
-4. Discuss ADRs and RFC
-5. General Discussion, Questions 
+3. Review of CDA API call, impact on project (Jorge)
+4. General Discussion, Questions 
 
 Meeting Invitees and Attendees
 Invitee | Present? | Org
