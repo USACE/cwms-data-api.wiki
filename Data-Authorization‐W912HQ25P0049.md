@@ -1033,8 +1033,8 @@ Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Merge RFC PR | Mike/Charles | Formally close two open items. | tbd
 Set up 1st Dev Meeting to review RFC | Todd Boss & Team | Open; waiting for USACE signoff on RFC mods, which is blocked by the RFC merge | tbd
-Convert all names to First Name Last Initial in public facing deliverables | SLX Team| done; RFC updated to obsfucate names | 9/8/25
-Respond to Eric’s Questions | SolidLogix | Solid Logix to deliver structured written response document | tbd
+Convert all names to First Name Last Initial in public facing deliverables | SLX Team| done; RFC updated to obuscate names | 9/8/25
+Include Architectural response to Eric N's Questions | SolidLogix | Solid Logix to deliver structured written response document | tbd
 Prepare ADRs covering each core design component. | SLX team | ADR development underway, not a blocker for progress | tbd
 
 
