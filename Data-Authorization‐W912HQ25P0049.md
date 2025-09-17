@@ -1042,56 +1042,52 @@ Prepare ADRs covering each core design component. | SLX team | ADR development u
 
 Meeting Detailed notes
 
-### Highlights
+RFC and ADR Status
+- The team confirmed the initial design RFC pull request is effectively resolved and agreed it no longer blocks development.  
+- A follow-up Architectural Decision Record (ADR) will capture any remaining architectural clarifications as the project moves forward.
 
-#### RFC and ADR Status
-The team confirmed the initial design RFC pull request is effectively resolved and agreed it no longer blocks development.  
-A follow-up Architectural Decision Record (ADR) will capture any remaining architectural clarifications as the project moves forward.
+Documentation Strategy
+- Significant design feedback will be captured in reStructuredText (RST) or markdown so it can be merged into the main documentation.  
+- Less critical notes can remain in GitHub discussions or PR comments, with a final documentation pass planned before project completion.  
+- The team also discussed ensuring that any change that materially affects the architecture is recorded in RST to provide a permanent reference for future maintainers.
 
-#### Documentation Strategy
-Significant design feedback will be captured in reStructuredText (RST) or markdown so it can be merged into the main documentation.  
-Less critical notes can remain in GitHub discussions or PR comments, with a final documentation pass planned before project completion.  
-The team also discussed ensuring that any change that materially affects the architecture is recorded in RST to provide a permanent reference for future maintainers.
+Fastify Proxy Role
+- The Node.js Fastify service is acting as a lightweight authorization proxy in front of the CWMS Data API.  
+- It validates JWTs, injects an `x-cwms-auth-context` header, and forwards traffic to the backend, making it a key trust point for the system.
 
-#### Fastify Proxy Role
-The Node.js Fastify service is acting as a lightweight authorization proxy in front of the CWMS Data API.  
-It validates JWTs, injects an `x-cwms-auth-context` header, and forwards traffic to the backend, making it a key trust point for the system.
+JWT vs. mTLS Security Discussion
+- The group debated whether relying solely on JWT verification is sufficient or whether mutual TLS (mTLS) should be added for defense-in-depth.  
+- Traefik (the reverse proxy in the stack) likely supports mTLS, but this requires internal PKI planning and is not a current contractual requirement.
 
-#### JWT vs. mTLS Security Discussion
-The group debated whether relying solely on JWT verification is sufficient or whether mutual TLS (mTLS) should be added for defense-in-depth.  
-Traefik (the reverse proxy in the stack) likely supports mTLS, but this requires internal PKI planning and is not a current contractual requirement.
+Early OPA Development Plan
+- Developers will open a work-in-progress pull request with initial OPA integration before the next meeting, merging incremental progress to avoid a massive single PR.  
+- A semi–test-driven approach will be used, starting with a Postman collection for API-level integration tests while evaluating Java-based test frameworks (Rest-Assured) for reuse.
 
-#### Early OPA Development Plan
-Developers will open a work-in-progress pull request with initial OPA integration before the next meeting, merging incremental progress to avoid a massive single PR.  
-A semi–test-driven approach will be used, starting with a Postman collection for API-level integration tests while evaluating Java-based test frameworks (Rest-Assured) for reuse.
+Incremental Development Mindset
+- The team reaffirmed a strategy of small, frequent pull requests to reduce review risk and speed feedback as OPA features roll out.
 
-#### Incremental Development Mindset
-The team reaffirmed a strategy of small, frequent pull requests to reduce review risk and speed feedback as OPA features roll out.
+Testing Philosophy
+- They endorsed a "test-guided" development style—lighter than strict test-driven development—using Postman integration tests first, while exploring whether existing Java Rest-Assured tests can be reused for automated regression coverage.
 
-#### Testing Philosophy
-They endorsed a "test-guided" development style—lighter than strict test-driven development—using Postman integration tests first, while exploring whether existing Java Rest-Assured tests can be reused for automated regression coverage.
+API Walkthrough Series
+- The ongoing API walkthrough meetings will continue, with summaries being captured for inclusion in RST documentation.  
+- These notes may eventually be made accessible to trusted external stakeholders once a hosting location is finalized, providing a baseline for public technical documentation.
 
-#### API Walkthrough Series
-The ongoing API walkthrough meetings will continue, with summaries being captured for inclusion in RST documentation.  
-These notes may eventually be made accessible to trusted external stakeholders once a hosting location is finalized, providing a baseline for public technical documentation.
+Environment & Deployment
+- The team discussed container placement relative to the Traefik proxy and tentatively favored placing the new container in front for simplicity and easier mTLS integration.  
+- Mutual TLS (mTLS) is not a contractual requirement but will be investigated as an added trust mechanism.
 
-#### Environment & Deployment
-The team discussed container placement relative to the Traefik proxy and tentatively favored placing the new container in front for simplicity and easier mTLS integration.  
-Mutual TLS (mTLS) is not a contractual requirement but will be investigated as an added trust mechanism.
+Collaboration & Access
+- Meeting notes and API documentation will be shared internally, and a suitable public or semi-public repository (outside restricted SharePoint) will be identified to enable contractor access.
 
-#### Collaboration & Access
-Meeting notes and API documentation will be shared internally, and a suitable public or semi-public repository (outside restricted SharePoint) will be identified to enable contractor access.
-
----
-
-### Gaps and Watch-Outs
+Gaps and Future Risk items
 - **Documentation Hosting** – Final decision on where to host and merge architectural notes (GitHub repo, RST site, or alternative) is still pending.  
 - **Testing Integration** – Alignment is needed on whether to keep Postman tests separate or integrate with the existing Java Rest-Assured test framework.  
 - **mTLS Feasibility** – While desirable, enabling mTLS depends on internal PKI readiness and requires further investigation.
 
 ---
 
-### Action Items
+Action Items (these are transcribed into Action Item section of next meeting for immediate discussion)
 - Solid Logix team → Open a work-in-progress pull request for initial OPA integration and merge incremental progress **before the next dev meeting**.  
 - Solid Logix team → Draft an ADR capturing architectural decisions and feedback once RFC closure is confirmed **in the next phase**.  
 - Solid Logix + USACE leads → Decide on final documentation hosting (GitHub RST site, OneNote alternative, or other) and provide external access **during the upcoming sprint**.  
@@ -1101,9 +1097,59 @@ Meeting notes and API documentation will be shared internally, and a suitable pu
 - Solid Logix team → Continue API walkthrough documentation and share baseline notes in the agreed repository **on an ongoing basis**.  
 
 
+***
 
 
-Action Items: Added to Open Action Item list in agenda of next meeting.
+
+## Bi-Weekly Status/Phase 3 Development Meeting 9/29/25
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 9/29/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 9/29/25
+Date/Time | 9/29/25 10:30am EST/7:30am PST 
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Review Open Action Items for Status and Completion
+2. Review Kanban Board And Provide Updates on Epics and Tasks
+3. General Discussion, Questions 
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| tbd | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Include Architectural response to Eric N's Questions | SolidLogix | Solid Logix to deliver structured written response document | tbd
+Draft an ADR capturing architectural decisions and feedback | SolidLogix | once RFC closure is confirmed | tbd for Phase 3
+Prepare ADRs covering each core design component. | SolidLogix | ADR development underway, not a blocker for progress | tbd
+Open a work-in-progress pull request | SLX Team | for initial OPA integration and merge incremental progress | due before next Dev Mtng
+Decide on final documentation hosting | SolidLogix and USACE Leads | GitHub RST site, OneNote alternative, or other, then provide external access | tbd in current sprint
+
+
+Meeting Detailed notes
+- tbd
 
 
 
