@@ -1144,7 +1144,7 @@ Action Item | Assignee | Status | Completion Date
 Include Architectural response to Eric N's Questions | SolidLogix | Solid Logix to deliver structured written response document | tbd
 Draft an ADR capturing architectural decisions and feedback | SolidLogix | once RFC closure is confirmed | tbd for Phase 3
 Prepare ADRs covering each core design component. | SolidLogix | ADR development underway, not a blocker for progress | tbd
-Open a work-in-progress pull request | SLX Team | for initial OPA integration and merge incremental progress | due before next Dev Mtng
+Open a work-in-progress pull request | SolidLogix | for initial OPA integration and merge incremental progress | due before next Dev Mtng
 Decide on final documentation hosting | SolidLogix and USACE Leads | GitHub RST site, OneNote alternative, or other, then provide external access | tbd in current sprint
 
 
