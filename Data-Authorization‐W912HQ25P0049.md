@@ -1041,8 +1041,66 @@ Prepare ADRs covering each core design component. | SLX team | ADR development u
 
 
 Meeting Detailed notes
-- tbd
-- tbd
+
+### Highlights
+
+#### RFC and ADR Status
+The team confirmed the initial design RFC pull request is effectively resolved and agreed it no longer blocks development.  
+A follow-up Architectural Decision Record (ADR) will capture any remaining architectural clarifications as the project moves forward.
+
+#### Documentation Strategy
+Significant design feedback will be captured in reStructuredText (RST) or markdown so it can be merged into the main documentation.  
+Less critical notes can remain in GitHub discussions or PR comments, with a final documentation pass planned before project completion.  
+The team also discussed ensuring that any change that materially affects the architecture is recorded in RST to provide a permanent reference for future maintainers.
+
+#### Fastify Proxy Role
+The Node.js Fastify service is acting as a lightweight authorization proxy in front of the CWMS Data API.  
+It validates JWTs, injects an `x-cwms-auth-context` header, and forwards traffic to the backend, making it a key trust point for the system.
+
+#### JWT vs. mTLS Security Discussion
+The group debated whether relying solely on JWT verification is sufficient or whether mutual TLS (mTLS) should be added for defense-in-depth.  
+Traefik (the reverse proxy in the stack) likely supports mTLS, but this requires internal PKI planning and is not a current contractual requirement.
+
+#### Early OPA Development Plan
+Developers will open a work-in-progress pull request with initial OPA integration before the next meeting, merging incremental progress to avoid a massive single PR.  
+A semi–test-driven approach will be used, starting with a Postman collection for API-level integration tests while evaluating Java-based test frameworks (Rest-Assured) for reuse.
+
+#### Incremental Development Mindset
+The team reaffirmed a strategy of small, frequent pull requests to reduce review risk and speed feedback as OPA features roll out.
+
+#### Testing Philosophy
+They endorsed a "test-guided" development style—lighter than strict test-driven development—using Postman integration tests first, while exploring whether existing Java Rest-Assured tests can be reused for automated regression coverage.
+
+#### API Walkthrough Series
+The ongoing API walkthrough meetings will continue, with summaries being captured for inclusion in RST documentation.  
+These notes may eventually be made accessible to trusted external stakeholders once a hosting location is finalized, providing a baseline for public technical documentation.
+
+#### Environment & Deployment
+The team discussed container placement relative to the Traefik proxy and tentatively favored placing the new container in front for simplicity and easier mTLS integration.  
+Mutual TLS (mTLS) is not a contractual requirement but will be investigated as an added trust mechanism.
+
+#### Collaboration & Access
+Meeting notes and API documentation will be shared internally, and a suitable public or semi-public repository (outside restricted SharePoint) will be identified to enable contractor access.
+
+---
+
+### Gaps and Watch-Outs
+- **Documentation Hosting** – Final decision on where to host and merge architectural notes (GitHub repo, RST site, or alternative) is still pending.  
+- **Testing Integration** – Alignment is needed on whether to keep Postman tests separate or integrate with the existing Java Rest-Assured test framework.  
+- **mTLS Feasibility** – While desirable, enabling mTLS depends on internal PKI readiness and requires further investigation.
+
+---
+
+### Action Items
+- Solid Logix team → Open a work-in-progress pull request for initial OPA integration and merge incremental progress **before the next dev meeting**.  
+- Solid Logix team → Draft an ADR capturing architectural decisions and feedback once RFC closure is confirmed **in the next phase**.  
+- Solid Logix + USACE leads → Decide on final documentation hosting (GitHub RST site, OneNote alternative, or other) and provide external access **during the upcoming sprint**.  
+- Solid Logix team → Build an initial Postman collection for API integration testing and evaluate reuse of Java Rest-Assured tests **in the next sprint**.  
+- Solid Logix team → Confirm container placement relative to Traefik and document the decision **in the next sprint**.  
+- Solid Logix team → Investigate feasibility of enabling mTLS within the current proxy setup and report findings **in the next sprint**.  
+- Solid Logix team → Continue API walkthrough documentation and share baseline notes in the agreed repository **on an ongoing basis**.  
+
+
 
 
 Action Items: Added to Open Action Item list in agenda of next meeting.
