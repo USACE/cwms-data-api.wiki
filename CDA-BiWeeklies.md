@@ -50,3 +50,163 @@ Structure:
     - Went through Auth and / endpoints here:  
 			Default, Auth Endpoints  
 		
+## 06/30/2025 - Location Categories/Groups
+
+- Questions or Concerns
+  - No Concerns/comments
+- Location Categories
+  - Overview / Go through endpoints
+  - NOTE: Categories have groups (groups endpoint later)
+  - GET
+    - getOne   ->  Provides the metadata (description) of a provided category id
+    - getMany -> If you type an office you will not see the same results CWMSVue shows as CWMSVue is showing CWMS office-id as well (at least for the RMI connection)
+  - POST
+  - DELETE
+- Location Groups
+- Documentation
+  - Update/Add any?
+    - NWP: might want to list assumptions about what knowledge you are expecting the user to have as they look at this documentation. languages, etc
+    - 101 Definitions for jargon throughout the pages. What is a "endpoint" - perhaps a FAQ/jargon page
+      - Talk about the various HTTP ranges 200s OK, 300s Redirect, 400s bad user input, 500s is bad server
+    - What IS a location category, and for all other endpoints a simple definition RIGHT at the top! CDA does not provide this, should it?  
+  - Does public use these endpoints?
+  - Do we have these on our public sites?
+
+- Query /locations with only office set
+  - CSV not supported/other types? Remove these from UI
+
+## 07/14/2025 - Locations
+
+- Examples ->  
+- cwms-python  
+- In the swagger docs themselves include base examples
+  - NWK(?): So why not a line above the try it out that would be a completely working cut and paste that someone could try out and then change to what they wanted?
+  - Possibly tied to:  
+        - https://github.com/USACE/cwms-data-api/issues/930
+        - https://github.com/USACE/cwms-data-api/issues/911
+- What are location IDs? What are names?
+  - https://github.com/HydrologicEngineeringCenter/cwms-python/issues/125
+- Gold stars
+- Wont let you create location without lat/lon/timezone
+- Bug  
+- Get a 500 if you don't specify something on /locations (no id) but it also says not required for all parameters
+    cwms.cda.api.LocationController.getAll -1177377251864346337: failed to process request
+            java.time.DateTimeException: Invalid ID for region-based ZoneId, invalid format: Unknown or Not Applicable
+    Timezone not set for any given location that results in the query would cause this?
+        - SPL (Paul/Jason) ran into this querying the locations endpoint  
+- In the swagger UI it requires office, but the verbiage is the preferred  
+- Locations-id patch in swagger defaults to xml request body
+- Confirm all endpoints respond accordingly if nothing is provided when there are no required params
+- PATCH endpoint does not respect units  
+  - If you POST a location with 1 and set units to ft, it will result in a 1 when ft is request.  
+            HOWEVER, if you PATCH with a 1 and set units to ft it will return 3.28~ when requesting ft
+    - Location Elev Bug reported by Mitch: https://discourse.hecdev.net/t/cwms-vue-location-table-unit-issue/3444
+    - Issue created for this: https://github.com/USACE/cwms-data-api/issues/1191
+- Swagger UI expects a json response but a plaintext string is returned when the location is updated or created (should be JSON)
+  - Happens for POST/PATCH/DELETE (check other endpoints)
+- Bypass UI and attempt to query endpoint without office results in null office and not found location
+    If this field is not specified, matching location level information from all offices shall be returned.
+
+## 07/28/2025 - Counties, States, Offices, Parameters
+
+Issues in the Field
+
+- LRH -> CDA issue with CAVI - Script was targeting CDA-Test, but now CDA-Prod is working. CAVI required a specific version of CDA(?)
+
+Side Convos
+
+- Unit vs Units
+- No agreement on this  
+
+- Avoid tab and csv format - possibly going away(?)
+- States:
+  - These are referenced to the locations and their counties within the database
+  - NOTE: we should update the swagger spec to mention this possibly?
+    - Mention provinces/islands etc
+  - Counties:
+    - Also related to states
+      - Counties/States:
+      - Ideally enable dropdown use to select these for locations because you cannot make custom values(??)
+      - Cached by browser by default using cache control header = 3600 seconds
+    - Offices
+      - Gold star, returns if the office doesn't exist
+      - GET - getOne (Single endpoint works OK) - Returns single office
+      - GET - getAll (Catalog of offices)  
+      - Uses the extents for the has-data parameter (fast)
+    - Parameters
+      - Office id specified to allow or offices to make sub parameters
+      - Sub Parameter vs base parameter
+
+## 08/11/2025 - Forecast + Rate + Questions
+
+- Opening
+  - Question about whether there was a carry-over plan from last meeting.
+  - John suggested an approach; agreed it might work.
+  - Issue raised with not being able to open the OneNote document.
+- Ratings Endpoint
+  - Confirmed the ratings endpoint exists.
+  - Not yet available in CWBI Test, but present in CWBI Dev (latest CDA version).
+  - Should not fail completely on time series; ratings will be included.
+  - Some attendees have tested it; more testing encouraged.
+- Environment / Versioning
+  - Local T7 CDA may need a refresh/update to use Rate (Schema Update)
+  - Multiple versions can run; requires extra characters in the identifier.
+  - Convention: start with OfficeID-Data, then append dash + custom suffix.
+- General Updates
+  - Problems with driving database updates mentioned.
+  - Discussion of whether public-facing CDA is ready for partners to access.
+  - Legacy scripts currently used for pulling data; desire to transition.
+- Action Items / Next Steps
+  - Refresh local T7 CDA environment.
+  - Continue broader testing of ratings endpoint.
+  - Evaluate readiness of public CDA for external partner access.
+  - Track database update issues for resolution.
+These notes were generated using AI + the Teams Transcript. They were reviewed by Charles Graham, SWT for errors
+
+## 08/25/2025 - Levels
+
+- Currently broken in Test/Dev - Issue Reported here: https://github.com/USACE/cwms-data-api/issues/1242
+- National CDA Missing Data/Down - Reported to CWBI by Mike N. Track here: https://github.com/USACE/cwms-data-api/issues/1247
+
+Notes from Meeting:
+Cascade delete on level-id? Mitch thinks it could be for multiple dated versions, Charles agrees
+
+- Versions vs Effective Date: A level effective date does NOT overlap but a version (timeseries) can! -Ruth
+
+Gold Stars
+Won't let me specify multiple unit types!
+
+```json
+{"message": "Mutually exclusive fields used.",
+  "incidentIdentifier": "user input error",
+  "details": {
+    "Use only one of": [
+      "Only one of the following can be defined for location levels: constant-value, seasonal-values, seasonable-time-series-id"
+    ]
+  }
+}
+```
+
+- Bugs
+  - Trying to patch the level endpoint using the same level ID returns a 404? Possible user error?
+  Caused by: Error : 20048, Position : 0, Sql = BEGIN "CWMS_20"."CWMS_LEVEL"."RENAME_LOCATION_LEVEL" (:1 , :2 , :3 ) ; END;, OriginalSql = { call "CWMS_20"."CWMS_LEVEL"."RENAME_LOCATION_LEVEL" (?, ?, ?) }, Error Msg = ORA-20048: NO_WRITE_PRIVILEGE: User doesnt have write privilege
+
+  - Trying to delete a level in CDA Swagger returns error:
+    - Caused by: Error : 20048, Position : 0, Sql = BEGIN "CWMS_20"."CWMS_LEVEL"."DELETE_LOCATION_LEVEL" (:1 , :2 ) ; END;, OriginalSql = { call "CWMS_20"."CWMS_LEVEL"."DELETE_LOCATION_LEVEL" (?, ?) }, Error Msg = ORA-20048:            NO_WRITE_PRIVILEGE: User doesnt have write privileges
+    - Specified levels patch/delete returns a 204, no content, but when you create that is a 201
+    - Probably normal response for a POST is 201?
+
+# 09/08/2025 - TimeSeries - D1
+
+- TimeSeries Endpoints
+- Uri "format=" and header are interfering with each other where format= is the legacy and header: will replace
+
+## 09/22/2025 - TimeSeries - D2
+
+- Moving these notes to a place accessible (this wiki!) outside the Corps network (Sharepoint is blocked)
+- /timeseries/filtering
+- /timeseries/
+- /timeseries : POST
+  - Does not specify default for replace rule or override protection (Swagger UI)
+- /timeseries/identifier-descriptor
+  - Delete entire timeseries ID / DELETE
