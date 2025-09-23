@@ -190,7 +190,7 @@ Side Convos
     - Parameters
       - Office id specified to allow or offices to make sub parameters
       - Sub Parameter vs base parameter
-</summary>
+</details>
 
 <details>
 <summary>
