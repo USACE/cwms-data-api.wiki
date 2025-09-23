@@ -196,7 +196,7 @@ Won't let me specify multiple unit types!
     - Specified levels patch/delete returns a 204, no content, but when you create that is a 201
     - Probably normal response for a POST is 201?
 
-# 09/08/2025 - TimeSeries - D1
+## 09/08/2025 - TimeSeries - D1
 
 - TimeSeries Endpoints
 - Uri "format=" and header are interfering with each other where format= is the legacy and header: will replace
