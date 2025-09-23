@@ -9,6 +9,15 @@ Structure:
 - Reported Bugs
 - Meetings
 
+## Do Outs
+
+### Documentation
+- List assumptions about what knowledge you are expecting the user to have as they look at this documentation. languages, etc
+- 101 Definitions for jargon throughout the pages. What is a "endpoint" 
+  - Perhaps a FAQ/jargon page
+  - Talk about the various HTTP ranges 200s OK, 300s Redirect, 400s bad user input, 500s is bad server What IS a location category, and for all other endpoints a simple definition RIGHT at the top! CDA does not provide this, should it?
+
+
 # Bug Reports
 
 | Original Discussion | Priority | Status            | Issue | Other Times Brought Up | Details |
@@ -191,7 +200,7 @@ These notes were generated using AI + the Teams Transcript. They were reviewed b
 Notes from Meeting:
 Cascade delete on level-id? Mitch thinks it could be for multiple dated versions, Charles agrees
 
-- Versions vs Effective Date: A level effective date does NOT overlap but a version (timeseries) can! -Ruth
+- Versions vs Effective Date: A level effective date does NOT overlap but a version (timeseries) can! -NWP
 
 Gold Stars
 Won't let me specify multiple unit types!
