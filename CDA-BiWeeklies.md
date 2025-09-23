@@ -159,9 +159,9 @@ Introduction / Auth Endpoints
 </details>
 
 <details>
-07/28/2025 - Counties, States, Offices, Parameters
-</details>
 <summary>
+07/28/2025 - Counties, States, Offices, Parameters
+</summary>
 
 Issues in the Field
 
@@ -222,10 +222,11 @@ Side Convos
 These notes were generated using AI + the Teams Transcript. They were reviewed by Charles Graham, SWT for errors
 </details>
 
+<details>
 <summary>
 08/25/2025 - Levels
 </summary>
-<details>
+
 
 - Currently broken in Test/Dev - Issue Reported here: https://github.com/USACE/cwms-data-api/issues/1242
 - National CDA Missing Data/Down - Reported to CWBI by Mike N. Track here: https://github.com/USACE/cwms-data-api/issues/1247
