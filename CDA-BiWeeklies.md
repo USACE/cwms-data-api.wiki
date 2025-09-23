@@ -48,7 +48,12 @@ View bug reports table
 
 # Meetings
 
-## 06/16/2025 - Introduction / Auth Endpoints
+## 06/16/2025
+
+<details>
+<summary>
+- Introduction / Auth Endpoints
+</summary>
 
 - Introductions  
     - https://github.com/USACE/cwms-data-api/discussions/1116  
@@ -84,6 +89,8 @@ View bug reports table
 			- https://water.dev.cwbi.us/cwms-data/  
     - Went through Auth and / endpoints here:  
 			Default, Auth Endpoints  
+
+</details>
 		
 ## 06/30/2025 - Location Categories/Groups
 
