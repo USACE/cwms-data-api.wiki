@@ -13,7 +13,7 @@ Structure:
 
 | Original Discussion | Priority | Status            | Issue | Other Times Brought Up | Details |
 |---------------------|----------|-------------------|-------|------------------------|---------|
-| 07/14/2025          | ~        | In Progress       | 1192  |                        |         |
+| 07/14/2025          | ~        | In Progress       | [1192](https://github.com/usace/cwms-data-api/issues/1192)  |                        |         |
 | 07/14/2025          | ~        | In Progress       | [1191](https://github.com/USACE/cwms-data-api/issues/1191)  |                        |         |
 | 07/14/2025          | ~        | Issue Not Created |       |                        | • Locations Group - Requires office but the UI does not state this<br><pre>curl -X 'GET' \  'https://cwms-data.usace.army.mil/cwms-data/location/group?category-office-id=MVP&location-office-id=MVP' \  -H 'accept: application/json'</pre>From <https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html> |
 | 07/14/2025          | ~        | Issue Not Created |       |                        | • Swagger spec for groups shows the description again in the category block within the group POST<br>○ Holdover from the swagger spec passing through the schema from a predefined block? |
