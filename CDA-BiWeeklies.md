@@ -52,7 +52,7 @@ View bug reports table
 
 <details>
 <summary>
-- Introduction / Auth Endpoints
+Introduction / Auth Endpoints
 </summary>
 
 - Introductions  
@@ -91,8 +91,11 @@ View bug reports table
 			Default, Auth Endpoints  
 
 </details>
-		
-## 06/30/2025 - Location Categories/Groups
+
+<details>
+<summary>	
+06/30/2025 - Location Categories/Groups
+</summary>
 
 - Questions or Concerns
   - No Concerns/comments
@@ -117,7 +120,12 @@ View bug reports table
 - Query /locations with only office set
   - CSV not supported/other types? Remove these from UI
 
-## 07/14/2025 - Locations
+</details>
+
+<details>
+<summary>
+07/14/2025 - Locations
+</summary>
 
 - Examples ->  
 - cwms-python  
@@ -148,8 +156,12 @@ View bug reports table
   - Happens for POST/PATCH/DELETE (check other endpoints)
 - Bypass UI and attempt to query endpoint without office results in null office and not found location
     If this field is not specified, matching location level information from all offices shall be returned.
+</details>
 
-## 07/28/2025 - Counties, States, Offices, Parameters
+<details>
+07/28/2025 - Counties, States, Offices, Parameters
+</details>
+<summary>
 
 Issues in the Field
 
@@ -178,8 +190,12 @@ Side Convos
     - Parameters
       - Office id specified to allow or offices to make sub parameters
       - Sub Parameter vs base parameter
+</summary>
 
-## 08/11/2025 - Forecast + Rate + Questions
+<details>
+<summary>
+08/11/2025 - Forecast + Rate + Questions
+</summary>
 
 - Opening
   - Question about whether there was a carry-over plan from last meeting.
@@ -204,8 +220,12 @@ Side Convos
   - Evaluate readiness of public CDA for external partner access.
   - Track database update issues for resolution.
 These notes were generated using AI + the Teams Transcript. They were reviewed by Charles Graham, SWT for errors
+</details>
 
-## 08/25/2025 - Levels
+<summary>
+08/25/2025 - Levels
+</summary>
+<details>
 
 - Currently broken in Test/Dev - Issue Reported here: https://github.com/USACE/cwms-data-api/issues/1242
 - National CDA Missing Data/Down - Reported to CWBI by Mike N. Track here: https://github.com/USACE/cwms-data-api/issues/1247
@@ -238,12 +258,21 @@ Won't let me specify multiple unit types!
     - Specified levels patch/delete returns a 204, no content, but when you create that is a 201
     - Probably normal response for a POST is 201?
 
-## 09/08/2025 - TimeSeries - D1
+</details>
+
+<details>
+<summary>
+09/08/2025 - TimeSeries - D1
+</summary>
 
 - TimeSeries Endpoints
 - Uri "format=" and header are interfering with each other where format= is the legacy and header: will replace
+</details>
 
-## 09/22/2025 - TimeSeries - D2
+<details>
+<summary>
+09/22/2025 - TimeSeries - D2
+</summary>
 
 - Moving these notes to a place accessible (this wiki!) outside the Corps network (Sharepoint is blocked)
 - /timeseries/filtering
@@ -252,3 +281,4 @@ Won't let me specify multiple unit types!
   - Does not specify default for replace rule or override protection (Swagger UI)
 - /timeseries/identifier-descriptor
   - Delete entire timeseries ID / DELETE
+</details>
