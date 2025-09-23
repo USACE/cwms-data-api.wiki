@@ -20,6 +20,11 @@ Structure:
 
 # Bug Reports
 
+<details>
+<summary>
+View bug reports table
+</summary>
+
 | Original Discussion | Priority | Status            | Issue | Other Times Brought Up | Details |
 |---------------------|----------|-------------------|-------|------------------------|---------|
 | 07/14/2025          | ~        | In Progress       | [1192](https://github.com/usace/cwms-data-api/issues/1192)  |                        |         |
@@ -39,6 +44,7 @@ Structure:
 | 09/22/2025          |          | Issue Not Created |       |                        | TimeSeries Identifier endpoint has both name and timeseries-id, possibly just timeseries-id? |
 | 09/22/2025          |          | Issue Not Created |       |                        | Attempting to storemultiple gives a 500, server does recognize that it is multiple values input in error log. Creates the ID but stores no value, is this expected behavior? |
 
+</details>
 
 # Meetings
 
