@@ -18,7 +18,7 @@ Structure:
   - Talk about the various HTTP ranges 200s OK, 300s Redirect, 400s bad user input, 500s is bad server What IS a location category, and for all other endpoints a simple definition RIGHT at the top! CDA does not provide this, should it?
 
 
-# Bug Reports
+## Bug Reports
 
 <details>
 <summary>
@@ -46,13 +46,10 @@ View bug reports table
 
 </details>
 
-# Meetings
-
-## 06/16/2025
-
+## Meetings
 <details>
 <summary>
-Introduction / Auth Endpoints
+06/16/2025 - Introduction / Auth Endpoints
 </summary>
 
 - Introductions  
