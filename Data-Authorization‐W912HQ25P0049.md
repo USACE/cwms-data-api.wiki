@@ -1118,7 +1118,9 @@ Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Proje
 Meeting Agenda
 1. Review Open Action Items for Status and Completion
 2. Review Kanban Board And Provide Updates on Epics and Tasks
-3. General Discussion, Questions 
+3. Demo of Authorization Middleware/Transparent Proxy component functionality
+4. Discussion of Deliverable work for coming two weeks
+5. General Discussion, Questions 
 
 Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
 Invitee | Present? | Org
