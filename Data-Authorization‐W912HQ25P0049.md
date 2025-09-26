@@ -1116,7 +1116,7 @@ Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
 
 Meeting Agenda
-1. Review Open Action Items for Status and Completion
+1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
 2. Review Kanban Board And Provide Updates on Epics and Tasks
 3. Demo of Authorization Middleware/Transparent Proxy component functionality
 4. Discussion of Deliverable work for coming two weeks
@@ -1143,11 +1143,8 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Include Architectural response to Eric N's Questions | SolidLogix | Solid Logix to deliver structured written response document | tbd
-Draft an ADR capturing architectural decisions and feedback | SolidLogix | once RFC closure is confirmed | tbd for Phase 3
-Prepare ADRs covering each core design component. | SolidLogix | ADR development underway, not a blocker for progress | tbd
-Open a work-in-progress pull request | SolidLogix | for initial OPA integration and merge incremental progress | due before next Dev Mtng
-Decide on final documentation hosting | SolidLogix and USACE Leads | GitHub RST site, OneNote alternative, or other, then provide external access | tbd in current sprint
+Open a work-in-progress pull request | SolidLogix | for initial OPA integration and merge incremental progress | Moot with dedicated Repo
+Decide on final documentation hosting | SolidLogix and USACE Leads | GitHub RST site, OneNote alternative, or other, then provide external access | Decided to use GitHub RST; closed
 
 
 Meeting Detailed notes
