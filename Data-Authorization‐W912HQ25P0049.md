@@ -1127,7 +1127,7 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| tbd | USACE - HEC
+Eric Novotny| Y | USACE - HEC
 Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
