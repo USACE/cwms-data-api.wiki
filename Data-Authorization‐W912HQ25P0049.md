@@ -1149,57 +1149,68 @@ Decide on final documentation hosting | SolidLogix and USACE Leads | GitHub RST 
 
 Meeting Detailed notes
 
-* **Transparent Proxy and Monorepo Demo**: The team demonstrated a working **Fastify-based transparent proxy** inside an NX monorepo, running alongside OPA, Keycloak, Redis, and the CWMS Data API in a Podman container stack.
-* **Structured Logging and Testing**: Structured JSON logging (Pino) is enabled, and Postman collections are in place for health checks, proxy calls, and OPA policy evaluation.
-* **Dynamic Time Series Approach**: Mike raised the need to keep the existing DMZ include list workflow. Vairav confirmed the plan to **pull time series IDs from the CWMS database, cache them in Redis, and push updates dynamically to OPA** via a lightweight service and optional event bridge.
-* **Next Steps**: Move the codebase to the USACE GitHub repo, clean up the proxy service, add basic Rego rules, and integrate Redis caching with OPA.
-* **Infrastructure Choices**: Redis is currently used for caching but may be swapped for Valkey if licensing or performance needs dictate. OpenTelemetry will be used for metrics, and Traefik placement for the proxy remains a design decision.
+Transparent Proxy and Monorepo Demo
+- The team demonstrated a working **Fastify-based transparent proxy** inside an NX monorepo, running alongside OPA, Keycloak, Redis, and the CWMS Data API in a Podman container stack.
 
-## Gaps and Watch-Outs
+Structured Logging and Testing
+- Structured JSON logging (Pino) is enabled, and Postman collections are in place for health checks, proxy calls, and OPA policy evaluation.
 
-* **Policy Management Complexity**: Even with Redis as a data store, dynamic updates must be carefully designed to avoid policy bloat and ensure OPA data documents remain manageable.
-* **UI vs CLI Scope**: Discussion revealed uncertainty about how much **end-user role management** (creating roles, assigning users) will require a UI versus CLI tools.
-* **Network Exposure**: The CWMS private subnet needs clear documentation for exposing required ports (e.g., 701, 8181) to support development and testing.
-* **Postman Limitations**: The free Postman version limits team collaboration and may require exporting or alternative tools.
+Dynamic Time Series Approach
+- Mike raised the need to keep the existing DMZ include list workflow. Vairav confirmed the plan to pull time series IDs from the CWMS database, cache them in Redis, and push updates dynamically to OPA via a lightweight service and optional event bridge.
 
-## Action Items
+Next Steps
+- Move the codebase to the USACE GitHub repo
+- clean up the proxy service
+- add basic Rego rules
+- integrate Redis caching with OPA.
 
-### Administrative
+Infrastructure Choices
+- Redis is currently used for caching but may be swapped for Valkey if licensing or performance needs dictate. 
+- OpenTelemetry will be used for metrics, and Traefik placement for the proxy remains a design decision.
 
-* **GitHub Migration**: Move the current working repo to the official USACE GitHub organization and establish PR-based workflows.
-* **Documentation Hosting**: Finalize GitHub RST documentation hosting and begin pushing setup guides, Postman collections, and known issues.
-* **Extension List**: Provide a recommended VS Code extension list and decide whether to include a shared config directory.
-* **Shutdown Contingency**: Monitor government shutdown communications; work can continue unless explicitly paused.
+Gaps and Watch-Outs
+- Policy Management Complexity: Even with Redis as a data store, dynamic updates must be carefully designed to avoid policy bloat and ensure OPA data documents remain manageable.
+- UI vs CLI Scope: Discussion revealed uncertainty about how much **end-user role management** (creating roles, assigning users) will require a UI versus CLI tools.
+- Network Exposure: The CWMS private subnet needs clear documentation for exposing required ports (e.g., 701, 8181) to support development and testing.
+- Postman Limitations: The free Postman version limits team collaboration and may require exporting or alternative tools.
 
-### Technical (to be reflected in Kanban Board)
+Action Items
 
-#### Integrate Redis with OPA  
-**Kanban Link:** *Configure OPA containerized service* and *Fastify proxy foundation* (In Progress)  
+Administrative
+
+- **GitHub Migration**: Move the current working repo to the official USACE GitHub organization and establish PR-based workflows.
+- **Documentation Hosting**: Finalize GitHub RST documentation hosting and begin pushing setup guides, Postman collections, and known issues.
+- **Extension List**: Provide a recommended VS Code extension list and decide whether to include a shared config directory.
+- **Shutdown Contingency**: Monitor government shutdown communications; work can continue unless explicitly paused.
+
+Technical (to be reflected in Kanban Board)
+
+- Integrate Redis with OPA: *Configure OPA containerized service* and *Fastify proxy foundation* (In Progress)  
 - Extends the existing proxy and OPA configuration tasks by adding the lightweight service that pulls time series IDs from the CWMS DB into Redis and updates OPA data documents dynamically.
 
-#### Role and Policy UI Strategy  
-**Kanban Link:** *Project documentation structure* (Ready to Pickup) and potentially a **new task**  
+Role and Policy UI Strategy  
+- *Project documentation structure* (Ready to Pickup) and potentially a **new task**  
 - The current board does not have a task focused on user-facing UI/CLI decisions.  
 - Create a new task such as **Define Role Management UI/CLI scope**.
 
-#### Traefik Gateway Decision  
-**Kanban Link:** *Container placement relative to Traefik* (Ready to Pickup)  
+Traefik Gateway Decision  
+- *Container placement relative to Traefik* (Ready to Pickup)  
 - Direct continuation of the container placement and network configuration task.
 
-#### Metrics Implementation  
-**Kanban Link:** *Fastify proxy foundation* (In Progress) or create a sub-task  
+Metrics Implementation  
+- *Fastify proxy foundation* (In Progress) or create a sub-task  
 - Add a sub-task like **Integrate OpenTelemetry metrics and structured logging** under the proxy foundation item.
 
-#### Environment Hardening  
-**Kanban Link:** *Network configuration between services* (Ready to Pickup)  
+Environment Hardening  
+- *Network configuration between services* (Ready to Pickup)  
 - Covers documenting and exposing the necessary container network ports and security settings.
 
-#### Policy Repository Split  
-**Kanban Link:** *Project documentation structure* (Ready to Pickup) or create a **new task**  
+Policy Repository Split  
+- *Project documentation structure* (Ready to Pickup) or create a **new task**  
 - If long-term policy storage is not captured, create a new task such as **Create dedicated OPA policy repository and CI/CD pipeline**.
 
-#### Rego Rules Expansion  
-**Kanban Link:** *Develop base OPA policies* (Backlog)  
+Rego Rules Expansion  
+- *Develop base OPA policies* (Backlog)  
 - Expands on the existing task to move from the sample allow-all policy to real deny and role-based rules.
 
 
