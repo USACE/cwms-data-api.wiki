@@ -1217,16 +1217,16 @@ Rego Rules Expansion
 
 ***
 
-## Bi-Weekly Status/Phase 3 Development Meeting 10/13/25
+## Bi-Weekly Status/Phase 3 Development Meeting 10/16/25
 
-CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 10/13/25
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 10/16/25
 
 Core Meeting Metadata
 
 topic | detail
 -- | --
-Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 10/13/25
-Date/Time | 10/13/25 10:30am EST/7:30am PST 
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 10/16/25
+Date/Time | 10/16/25 10:30am EST/7:30am PST (Moved from regular 10/13/25 spot for Federal Holiday)
 Meeting Location | Virtual (Google Meet)
 Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
@@ -1234,7 +1234,7 @@ Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Proje
 Meeting Agenda
 1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
 2. Review Kanban Board And Provide Updates on Epics and Tasks
-3. Demo of functionality/code
+3. Demo of functionality/code: Structure of code, readme, Documentation, verification of multi-desktop functionality, Postman, UI, CLI
 4. Discussion of Deliverable work for coming two weeks
 5. General Discussion, Questions 
 
@@ -1254,6 +1254,7 @@ Ryan Cunningham | Y | SolidLogix
 Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
 Raul Proenza| N | SolidLogix
+Gabriel Zepeda | N | SolidLogix
 
 Open Action Item discussion
 
