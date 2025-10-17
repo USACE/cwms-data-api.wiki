@@ -1290,13 +1290,13 @@ Gaps and Watch-Outs
 
 Action Items
 
-### Administrative
+Administrative (to be reflected in Action Items if new)
 - **Solid Logix / Jorge:** Incorporate Eric's architectural feedback into ADRs and documentation.  
 - **Solid Logix / Todd:** Prepare Kanban subviews grouped by epics/features for clearer visibility.  
 - **USACE / Mike & Eric:** Provide additional reference for the existing authentication context library to ensure integration alignment.  
 - **All:** Confirm next bi-weekly meeting on **October 27** and continue async collaboration via email and Rocket.Chat.
 
-### Technical (to be reflected in Kanban Board)
+Technical (to be reflected in Kanban Board)
 - **Add OPA Policy Enforcement** → Expand existing "Develop base OPA policies" task to implement actual rule evaluation.  
 - **Integrate Existing Auth Context** → New task under "Authorization Proxy foundation" to replace temporary login handling with USACE's standard OIDC/OAuth2 context.  
 - **Finalize CI/CD Pipeline** → Under "Infrastructure setup," confirm GitHub Actions transfer and add automated test runs.  
