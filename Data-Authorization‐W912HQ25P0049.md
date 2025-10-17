@@ -1264,5 +1264,102 @@ Action Item | Assignee | Status | Completion Date
 
 Meeting Detailed notes
 
+## Highlights
+
+- The CWMS Database Authorization project successfully transitioned its codebase into the official USACE GitHub organization repository. All baseline architectural and foundational components are now in place.  
+- The development environment setup guide was validated across Windows and macOS, ensuring cross-platform compatibility.  
+- The containerized environment now includes Keycloak (authentication), OPA (policy engine), Redis (caching), Traefik (proxy), the Authorization Proxy, a Management API, and a Management UI.  
+- The Management UI (React + Tailwind) and CLI (React-based terminal app) were demonstrated, both retrieving users, roles, and policies from Keycloak through the Management API.  
+- The Postman collection was reorganized and integrated into the repository for consistent API validation, including health checks and proxy testing.  
+- Keycloak JWT authentication is functional; authorization policy enforcement will be the next major milestone.  
+- The team agreed to make progress with Architectural Decision Records (ADRs) reflecting Eric's feedback before implementing full policy enforcement.  
+- CI/CD pipeline configuration will be finalized in the new repo to ensure quality and automated deployment.  
+- USACE team members confirmed satisfaction with progress and requested use of existing USACE authentication context providers instead of creating a new one.
+
+---
+
+## Gaps and Watch-Outs
+
+- **Policy Enforcement Pending:** The OPA container currently loads placeholder policies; no enforcement is implemented yet.  
+- **Auth Context Duplication:** The proxy temporarily uses a custom authentication context. USACE requested replacing this with their existing standard implementation.  
+- **Documentation Expansion:** Setup and architecture documentation need refinement to incorporate Eric's and USACE's previous feedback.  
+- **CI/CD Finalization:** GitHub Actions workflows must be verified and ported completely to the USACE org repo.  
+- **Policy Detail in UI/CLI:** Current policy view is minimal; detailed rule display and enforcement feedback are not yet implemented.  
+
+---
+
+## Action Items
+
+### Administrative
+- **Solid Logix / Jorge:** Incorporate Eric's architectural feedback into ADRs and documentation.  
+- **Solid Logix / Todd:** Prepare Kanban subviews grouped by epics/features for clearer visibility.  
+- **USACE / Mike & Eric:** Provide additional reference for the existing authentication context library to ensure integration alignment.  
+- **All:** Confirm next bi-weekly meeting on **October 27** and continue async collaboration via email and Rocket.Chat.
+
+### Technical (to be reflected in Kanban Board)
+- **Add OPA Policy Enforcement** → Expand existing "Develop base OPA policies" task to implement actual rule evaluation.  
+- **Integrate Existing Auth Context** → New task under "Authorization Proxy foundation" to replace temporary login handling with USACE's standard OIDC/OAuth2 context.  
+- **Finalize CI/CD Pipeline** → Under "Infrastructure setup," confirm GitHub Actions transfer and add automated test runs.  
+- **Enhance Management UI/CLI Policy Display** → Extend "Management UI" and "CLI Tooling" tasks to show granular policy details.  
+- **Update Documentation & ADRs** → Under "Documentation structure," add a subtask for Eric's feedback integration and architectural clarification.  
+- **Continue Postman Collection Maintenance** → Add to "Testing & Validation" to ensure regression coverage grows with new endpoints.  
+```
+
+
+
+
 
 ***
+
+
+## Bi-Weekly Status/Phase 3 Development Meeting 10/27/25
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 10/27/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 10/27/25
+Date/Time | 10/27/25 10:30am EST/7:30am PST
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
+2. Review Kanban Board And Provide Updates on Epics and Tasks
+3. Demo of functionality/code:
+4. Discussion of Deliverable work for coming two weeks
+5. General Discussion, Questions 
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| tbd | USACE - HEC
+Eric Novotny| tbd | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Raul Proenza| N | SolidLogix
+Gabriel Zepeda | N | SolidLogix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+
+
+Meeting Detailed notes
+
+
+***
+
+
