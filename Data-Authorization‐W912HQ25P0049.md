@@ -1352,6 +1352,7 @@ Gabriel Zepeda | N | SolidLogix
 Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
 Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | in prog | tbd
 
 
