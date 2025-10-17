@@ -1264,7 +1264,7 @@ Action Item | Assignee | Status | Completion Date
 
 Meeting Detailed notes
 
-## Highlights
+Highlights
 
 - The CWMS Database Authorization project successfully transitioned its codebase into the official USACE GitHub organization repository. All baseline architectural and foundational components are now in place.  
 - The development environment setup guide was validated across Windows and macOS, ensuring cross-platform compatibility.  
@@ -1278,7 +1278,7 @@ Meeting Detailed notes
 
 ---
 
-## Gaps and Watch-Outs
+Gaps and Watch-Outs
 
 - **Policy Enforcement Pending:** The OPA container currently loads placeholder policies; no enforcement is implemented yet.  
 - **Auth Context Duplication:** The proxy temporarily uses a custom authentication context. USACE requested replacing this with their existing standard implementation.  
@@ -1288,7 +1288,7 @@ Meeting Detailed notes
 
 ---
 
-## Action Items
+Action Items
 
 ### Administrative
 - **Solid Logix / Jorge:** Incorporate Eric's architectural feedback into ADRs and documentation.  
@@ -1303,8 +1303,6 @@ Meeting Detailed notes
 - **Enhance Management UI/CLI Policy Display** → Extend "Management UI" and "CLI Tooling" tasks to show granular policy details.  
 - **Update Documentation & ADRs** → Under "Documentation structure," add a subtask for Eric's feedback integration and architectural clarification.  
 - **Continue Postman Collection Maintenance** → Add to "Testing & Validation" to ensure regression coverage grows with new endpoints.  
-```
-
 
 
 
@@ -1354,7 +1352,7 @@ Gabriel Zepeda | N | SolidLogix
 Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
--- | -- | -- | --
+Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | in prog | tbd
 
 
 Meeting Detailed notes
