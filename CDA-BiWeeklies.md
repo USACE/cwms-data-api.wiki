@@ -43,7 +43,8 @@ View bug reports table
 | 09/22/2025          |          | Issue Not Created |       |                        | Attempting to POST invalid JSON payload with TimeSeries endpoint (or any other JSON payloads) gives a full error output. Reduce error output to just column number/line number and suggest to user it's invalid JSON? |
 | 09/22/2025          |          | Issue Not Created |       |                        | TimeSeries Identifier endpoint has both name and timeseries-id, possibly just timeseries-id? |
 | 09/22/2025          |          | Issue Not Created |       |                        | Attempting to storemultiple gives a 500, server does recognize that it is multiple values input in error log. Creates the ID but stores no value, is this expected behavior? |
-
+| 10/20/2025          |          | Issue Not Created |       |                        | Caused by: com.fasterxml.jackson.databind.exc.InvalidFormatException: Cannot deserialize value of type `java.time.Instant` from String "2025-10-20T00:00:00": Failed to deserialize java.time.Instant: (java.time.format.DateTimeParseException) Text '2025-10-20T00:00:00' could not be parsed at index 19 : "date-time": "2025-10-20T00:00:00",' |
+| 10/20/2025          |          | Issue Not Created |       |                        | Both text-timeseries and binary-timeseries include `blob-id` but should not required it (depreciated) |
 </details>
 
 ## Meetings
@@ -304,3 +305,15 @@ Won't let me specify multiple unit types!
     - This endpoint appears to delete JUST the data, using TS Identifier will delete the actual ID.
 
 </details>
+
+<details>
+<summary>
+10/20/2025 - Binary TimeSeries (v2025.09.02-testa)
+- Binary TS
+  - Document (for each endpoint) that it requires a base64 encoded string (cwms-python handles this)
+  - Better error handling for date "date-time", missing timezone
+  - Attempted updating quality flag in `patch` endpoint. Was not successful. (Cleared cache)
+    
+</summary>
+
+</details
