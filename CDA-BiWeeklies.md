@@ -309,11 +309,11 @@ Won't let me specify multiple unit types!
 <details>
 <summary>
 10/20/2025 - Binary TimeSeries (v2025.09.02-testa)
+</summary>
+
 - Binary TS
   - Document (for each endpoint) that it requires a base64 encoded string (cwms-python handles this)
   - Better error handling for date "date-time", missing timezone
   - Attempted updating quality flag in `patch` endpoint. Was not successful. (Cleared cache)
-    
-</summary>
 
 </details
