@@ -1325,11 +1325,12 @@ Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
 
 Meeting Agenda
-1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
-2. Review Kanban Board And Provide Updates on Epics and Tasks
-3. Demo of functionality/code:
-4. Discussion of Deliverable work for coming two weeks
-5. General Discussion, Questions 
+1. Introduction of new team member Gabriel Zepeda
+2. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
+3. Review Kanban Board And Provide Updates on Epics and Tasks
+4. Demo of functionality/code:
+5. Discussion of Deliverable work for coming two weeks
+6. General Discussion, Questions 
 
 Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
 Invitee | Present? | Org
