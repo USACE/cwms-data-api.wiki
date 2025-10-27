@@ -1335,7 +1335,7 @@ Meeting Invitees and Attendees (Note: not all invitees are expected to be regula
 Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
-Charles Graham| tbd | USACE - HEC
+Charles Graham| Y | USACE - HEC
 Eric Novotny| tbd | USACE - HEC
 Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
@@ -1347,7 +1347,7 @@ Ryan Cunningham | Y | SolidLogix
 Christina Whitehead| Y | SolidLogix
 Vairav Laxman| Y | SolidLogix
 Raul Proenza| N | SolidLogix
-Gabriel Zepeda | N | SolidLogix
+Gabriel Zepeda | Y | SolidLogix
 
 Open Action Item discussion
 
