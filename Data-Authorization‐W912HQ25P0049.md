@@ -1354,7 +1354,7 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | in prog | tbd
+Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | in progress: first two features done and live in Kanban Board | tbd
 
 
 Meeting Detailed notes
@@ -1362,4 +1362,87 @@ Meeting Detailed notes
 
 ***
 
+## Bi-Weekly Status/Phase 3 Development Meeting 11/10/25
 
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 11/10/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 11/10/25
+Date/Time | 11/10/2510:30am EST/7:30am PST
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
+2. Review Kanban Board And Provide Updates on Epics and Tasks
+3. Demo of functionality/code:
+4. Discussion of Deliverable work for coming two weeks
+5. General Discussion, Questions 
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| tbd | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Gabriel Zepeda | Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | in progress: first two features done and live in Kanban Board | tbd
+Get new developer Gabriel Rocket Chat | Gabriel/Mike | tbd | tbd
+
+
+
+Meeting Detailed notes
+
+Highlights
+
+* New engineer onboarded: Gabriel spun up the stack with minimal help and confirmed Docker can be used interchangeably with Podman for local dev. Team validated that core boilerplate and architecture are in place. 
+* UI and CLI demos: React/Tailwind Management UI shows users/roles; React-based CLI (Ink) shares data adapters and access layers with the UI; both authenticate and list users/roles/policies. Next step is rendering OPA policies in the UI and CLI. 
+* Proxy responsibility clarified: Transparent proxy will handle top-level denials (for example, unauthenticated POST), but fine-grained decisions and partial responses remain the CDA service's job. Team aligned on not over-validating at the proxy. 
+* Code quality and process: Kanban epics/label views are being organized; small, frequent PRs encouraged; local containers have been stable; UI theming will align with USACE standards. 
+
+Gaps and Watch-Outs
+
+* Policies view and enforcement are not yet implemented in the UI/CLI; this is the stated next focus. 
+* Auth context: Team intends to leverage USACE's existing auth context/provider; integration still pending. 
+* Licensing/attribution: Portions of an Ink table component were ported; explicit attribution and a bill of materials must be added. 
+* Access and adoption: Mike has not run the stack yet; access to the identity provider is still outstanding; Gabriel needs Rocket.Chat access for rapid feedback. 
+
+Action Items
+
+Administrative
+
+* Resolve access to the identity provider for USACE participants who need it. 
+* Finish organizing Kanban label/epic views so progress across tranches is visible. 
+* Align UI theming with USACE standards and note any required style guides. 
+
+Technical (to be reflected in Kanban Board)
+
+* Implement Policies page in the Management UI and equivalent views in the CLI; surface policy details meaningfully. 
+* Integrate USACE's existing auth context/provider into the proxy and management tooling; replace temporary local auth. 
+* Add explicit license attribution and a bill of materials for the ported Ink table and any third-party code. 
+* Document Docker vs Podman steps in the setup guide; confirm parity across Windows/macOS. 
+* Keep proxy logic limited to top-level denials and pass contextual decisions to CDA; capture this boundary in ADRs. 
+
+
+
+***
