@@ -1359,6 +1359,37 @@ Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Tod
 
 Meeting Detailed notes
 
+Highlights
+
+* New engineer onboarded: Gabriel spun up the stack with minimal help and confirmed Docker can be used interchangeably with Podman for local dev. Team validated that core boilerplate and architecture are in place. 
+* UI and CLI demos: React/Tailwind Management UI shows users/roles; React-based CLI (Ink) shares data adapters and access layers with the UI; both authenticate and list users/roles/policies. Next step is rendering OPA policies in the UI and CLI. 
+* Proxy responsibility clarified: Transparent proxy will handle top-level denials (for example, unauthenticated POST), but fine-grained decisions and partial responses remain the CDA service's job. Team aligned on not over-validating at the proxy. 
+* Code quality and process: Kanban epics/label views are being organized; small, frequent PRs encouraged; local containers have been stable; UI theming will align with USACE standards. 
+
+Gaps and Watch-Outs
+
+* Policies view and enforcement are not yet implemented in the UI/CLI; this is the stated next focus. 
+* Auth context: Team intends to leverage USACE's existing auth context/provider; integration still pending. 
+* Licensing/attribution: Portions of an Ink table component were ported; explicit attribution and a bill of materials must be added. 
+* Access and adoption: Mike has not run the stack yet; access to the identity provider is still outstanding; Gabriel needs Rocket.Chat access for rapid feedback. 
+
+Action Items
+
+Administrative
+
+* Resolve access to the identity provider for USACE participants who need it. 
+* Finish organizing Kanban label/epic views so progress across tranches is visible. 
+* Align UI theming with USACE standards and note any required style guides. 
+
+Technical (to be reflected in Kanban Board)
+
+* Implement Policies page in the Management UI and equivalent views in the CLI; surface policy details meaningfully. 
+* Integrate USACE's existing auth context/provider into the proxy and management tooling; replace temporary local auth. 
+* Add explicit license attribution and a bill of materials for the ported Ink table and any third-party code. 
+* Document Docker vs Podman steps in the setup guide; confirm parity across Windows/macOS. 
+* Keep proxy logic limited to top-level denials and pass contextual decisions to CDA; capture this boundary in ADRs. 
+
+
 
 ***
 
@@ -1413,35 +1444,6 @@ Get new developer Gabriel Rocket Chat | Gabriel/Mike | tbd | tbd
 
 Meeting Detailed notes
 
-Highlights
-
-* New engineer onboarded: Gabriel spun up the stack with minimal help and confirmed Docker can be used interchangeably with Podman for local dev. Team validated that core boilerplate and architecture are in place. 
-* UI and CLI demos: React/Tailwind Management UI shows users/roles; React-based CLI (Ink) shares data adapters and access layers with the UI; both authenticate and list users/roles/policies. Next step is rendering OPA policies in the UI and CLI. 
-* Proxy responsibility clarified: Transparent proxy will handle top-level denials (for example, unauthenticated POST), but fine-grained decisions and partial responses remain the CDA service's job. Team aligned on not over-validating at the proxy. 
-* Code quality and process: Kanban epics/label views are being organized; small, frequent PRs encouraged; local containers have been stable; UI theming will align with USACE standards. 
-
-Gaps and Watch-Outs
-
-* Policies view and enforcement are not yet implemented in the UI/CLI; this is the stated next focus. 
-* Auth context: Team intends to leverage USACE's existing auth context/provider; integration still pending. 
-* Licensing/attribution: Portions of an Ink table component were ported; explicit attribution and a bill of materials must be added. 
-* Access and adoption: Mike has not run the stack yet; access to the identity provider is still outstanding; Gabriel needs Rocket.Chat access for rapid feedback. 
-
-Action Items
-
-Administrative
-
-* Resolve access to the identity provider for USACE participants who need it. 
-* Finish organizing Kanban label/epic views so progress across tranches is visible. 
-* Align UI theming with USACE standards and note any required style guides. 
-
-Technical (to be reflected in Kanban Board)
-
-* Implement Policies page in the Management UI and equivalent views in the CLI; surface policy details meaningfully. 
-* Integrate USACE's existing auth context/provider into the proxy and management tooling; replace temporary local auth. 
-* Add explicit license attribution and a bill of materials for the ported Ink table and any third-party code. 
-* Document Docker vs Podman steps in the setup guide; confirm parity across Windows/macOS. 
-* Keep proxy logic limited to top-level denials and pass contextual decisions to CDA; capture this boundary in ADRs. 
 
 
 
