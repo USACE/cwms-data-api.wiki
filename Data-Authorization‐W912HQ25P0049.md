@@ -1437,7 +1437,7 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | in progress: first two features done and live in Kanban Board | tbd
+Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | Done: all 10 Phase 3 epics created, with Kanban Views | 10/29/25
 Get new developer Gabriel Rocket Chat | Gabriel/Mike | tbd | tbd
 
 
