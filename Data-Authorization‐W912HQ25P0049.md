@@ -1423,6 +1423,7 @@ Eric Novotny| tbd | USACE - HEC
 Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
+Karl Tarbet | N | USACE - HEC
 Jorge Hassan | Y | SolidLogix
 Milver Valenzuela | Y | SolidLogix
 Todd Boss (host) | Y | SolidLogix
