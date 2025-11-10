@@ -1410,7 +1410,7 @@ Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Proje
 Meeting Agenda
 1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
 2. Review Kanban Board And Provide Updates on Epics and Tasks
-3. Demo of functionality/code:
+3. Demo of functionality/code: Authorization Policies
 4. Discussion of Deliverable work for coming two weeks
 5. General Discussion, Questions 
 
