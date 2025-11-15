@@ -1445,7 +1445,41 @@ Get new developer Gabriel Rocket Chat | Gabriel/Mike | tbd | tbd
 
 Meeting Detailed notes
 
+Highlights
 
+* Policies were refactored into multiple role/persona-specific Rego files (e.g., Dam Operator, Data Manager), with public access rules separated from role rules. 
+* Dam Operator rules include create within a shift window (e.g., 6am–6pm) and a 24-hour modification window; office membership checks are enforced. 
+* Data Manager gains delete capability, but delete requires an approval concept whose source system is not yet defined; interim approach is to pass a context flag until a real approval source is identified. 
+* Clear boundary discussion: proxy should perform fast top-level denials and simple request-shape checks, while CDA should handle deeper, data-aware decisions and transform inputs to the standardized OPA context. 
+* Caching strategy articulated: proxy fetches user role/office via API (moving away from direct DB), caches attributes in Redis for ~30 minutes to avoid DB hammering. 
+* Embargo and sensitivity clarified: embargo filtering should occur in CDA; "sensitive" will be reframed as an "approval/status" concept to avoid misinterpretation. 
+* Acknowledge district variability: manual vs automated data and role capabilities vary by district; consider leveraging time series groups and caching catalogs to reduce per-request processing. 
+* Next steps agreed: open draft PRs for proxy changes and CDA authorization-context helper; expand UI to display and toggle policies; show work early even if rough. 
+
+Gaps and Watch-Outs
+
+* Manual vs automated data identification is inconsistent across districts; no uniform marker exists and may need per-office rules or input processing hooks. 
+* Delete approval workflow lacks a system of record; need to decide if CDA provides approval status or if another service owns it. 
+* Potential overreach in the proxy: parsing diverse request bodies and performing embargo filtering in the proxy risks duplication and complexity; prefer CDA for data mutations and real-time logic. 
+* Input standardization: CDA must consistently transform various request shapes (JSON/XML, path/query variations) into a stable OPA input object. 
+* Risk of coupling: ensure the proxy's cache and attribute lookups use CDA APIs rather than direct DB access, given upcoming schema changes. 
+
+Action Items
+
+Administrative
+
+* Start a Rocket.Chat thread to resolve manual vs automated identification, delete approval source, and embargo signaling semantics; capture decisions in ADRs. 
+* Open draft PRs promptly (proxy changes, CDA authorization-context helper, UI policy view) to enable early feedback; annotate rough areas clearly. 
+
+Technical (to be reflected in Kanban Board)
+
+* **Proxy–CDA Responsibility Split:** Update design/ADRs and code to keep proxy limited to authentication checks, quick denials, request-shape validation, and passing standardized context; move embargo and delete approval enforcement to CDA. 
+* **Attribute Source Alignment:** Replace any direct DB calls from the proxy with CDA API calls; implement Redis caching (~30 minutes, configurable) for user/office and catalog lookups. 
+* **Policy Inputs Standardization:** Define the canonical OPA input schema (roles, office, resource identifiers, flags like apply_embargo/approval_required); implement CDA mappers for JSON/XML and path/query variants. 
+* **Delete Approval Integration:** Introduce a context flag now (e.g., approval_required) and design integration to a future approval source in CDA; add tests to ensure proxy passes and CDA enforces. 
+* **Embargo Signaling:** Implement proxy-to-CDA signaling (apply_embargo) and CDA-side filtering logic; remove any embargo filtering from the proxy. 
+* **Policy/UI Enhancements:** Build Management UI views to render per-role policies and toggles; ensure personas/roles terminology is consistent; support switching among multiple policy files. 
+* **Catalog and Group Use:** Cache time series catalogs and leverage time series groups to reduce runtime lookups; document refresh cadence and invalidation. 
 
 
 ***
