@@ -1439,7 +1439,7 @@ Open Action Item discussion
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | Done: all 10 Phase 3 epics created, with Kanban Views | 10/29/25
-Get new developer Gabriel Rocket Chat | Gabriel/Mike | tbd | tbd
+Get new developer Gabriel Rocket Chat | Gabriel/Mike | emailed Mike 11/15/25| tbd
 
 
 
@@ -1483,3 +1483,54 @@ Technical (to be reflected in Kanban Board)
 
 
 ***
+
+## Bi-Weekly Status/Phase 3 Development Meeting 11/24/25
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 11/24/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 11/24/25
+Date/Time | 11/24/2510:30am EST/7:30am PST
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
+2. Review Kanban Board And Provide Updates on Epics and Tasks
+3. Demo of functionality/code: tbd
+4. Discussion of Deliverable work for coming two weeks
+5. General Discussion, Questions 
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| N | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Karl Tarbet | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Gabriel Zepeda | Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Get new developer Gabriel Rocket Chat | Gabriel/Mike | emailed Mike 11/15/25| tbd
+
+
+
+Meeting Detailed notes
