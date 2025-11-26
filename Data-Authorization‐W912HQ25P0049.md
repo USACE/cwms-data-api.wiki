@@ -1533,7 +1533,7 @@ Get new developer Gabriel Rocket Chat | Gabriel/Mike | emailed Mike 11/15/25| Ga
 
 Meeting Detailed notes
 
-## Highlights
+Highlights
 
 * Gabriel onboarded, got Rocket.Chat access, and demoed UI improvements: sidebar to toggle multiple policies, scrollable code view, optional line numbers, and safer syntax highlighting via textContent to avoid XSS. Read-only UI confirmed for scope; suggestion logged to add a copy button. 
 * Kanban walkthrough: core authorization logic and embargo/advanced rules are actively in progress; Java integration underway; testing/benchmarking and most documentation will land later in the phase; new Access Management web interface tranche added with items moving to review. 
@@ -1541,32 +1541,33 @@ Meeting Detailed notes
 * Proxy vs CDA boundary clarified toward a hybrid: proxy handles fast top-level denials and common cases; CDA enforces deeper, data-aware rules (embargo, 24h edit windows, legacy bypass checks). Rare heavy policies may be invoked by CDA via a dedicated Access Management endpoint. 
 * Schedule: next meeting Dec 8; team expects normal cadence post-Thanksgiving; epics will be split into smaller tickets for better movement and visibility. 
 
-## Gaps and Watch-Outs
+Gaps and Watch-Outs
 
 * Policy editor is out of scope for web UI; read-only only. Ensure expectations are set and CLI remains the write path. 
 * Time series automation remains largely in backlog; only parts kicked off. Track dependencies with CDA-side filters to avoid drift. 
 * Hybrid boundary needs codified ADRs so proxy does not overreach into data-aware logic; plan the exceptional path where CDA calls Access Management for heavy policy evals. 
 * Testing/benchmarking and most docs are backloaded; risk of crunch if not incrementally advanced alongside PRs. 
 
-## Action Items
+Action Items
 
-### Administrative
+Administrative
 
 * Confirm Rocket.Chat access is recorded as complete; add Gabriel to any remaining channels. 
 * Split large epics into smaller actionable tickets so progress is visible between meetings. 
 * Hold to the Dec 8 session; note holiday availability in the invite for planning. 
 
-### Technical (to be reflected in Kanban Board)
+Technical (to be reflected in Kanban Board)
 
 * Finalize the two open PRs:
 
-  * CDA: apply filter criteria, add unit tests, and enforce secondary checks for legacy bypass scenarios.
-  * Access Management: switch user/role retrieval to CDA APIs and wire UI/CLI to display correct users/roles from CDA. 
+* CDA: apply filter criteria, add unit tests, and enforce secondary checks for legacy bypass scenarios.
+* Access Management: switch user/role retrieval to CDA APIs and wire UI/CLI to display correct users/roles from CDA. 
 * Implement proxy–CDA hybrid boundary: proxy handles quick denials and passes standardized headers; CDA enforces embargo rules, create/update windows, and deeper role logic; document in an ADR. 
 * Add a UI copy button to the policy viewer; keep UI read-only and capture any edit-mode asks as out-of-scope items. 
 * Plan the exceptional path: define an Access Management endpoint for CDA to invoke heavy/rare policy evaluations; add tests for that flow. 
 * Advance time series automation tickets; ensure CDA-side authorization reflects DMZ include list changes end to end. 
 * Stage testing/benchmarking tasks now (smoke, latency baselines) to avoid end-loaded risk; tie Postman flows to CI once PRs land. 
+
 
 
 ***
