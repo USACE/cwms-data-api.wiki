@@ -1441,8 +1441,6 @@ Action Item | Assignee | Status | Completion Date
 Prepare Kanban subviews grouped by epics/features for clearer visibility.  | Todd Boss | Done: all 10 Phase 3 epics created, with Kanban Views | 10/29/25
 Get new developer Gabriel Rocket Chat | Gabriel/Mike | emailed Mike 11/15/25| tbd
 
-
-
 Meeting Detailed notes
 
 Highlights
@@ -1531,6 +1529,93 @@ Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Get new developer Gabriel Rocket Chat | Gabriel/Mike | emailed Mike 11/15/25| Gabriel has access, done.
 
+
+
+Meeting Detailed notes
+
+## Highlights
+
+* Gabriel onboarded, got Rocket.Chat access, and demoed UI improvements: sidebar to toggle multiple policies, scrollable code view, optional line numbers, and safer syntax highlighting via textContent to avoid XSS. Read-only UI confirmed for scope; suggestion logged to add a copy button. 
+* Kanban walkthrough: core authorization logic and embargo/advanced rules are actively in progress; Java integration underway; testing/benchmarking and most documentation will land later in the phase; new Access Management web interface tranche added with items moving to review. 
+* Access patterns refined: Access Management will retrieve users/roles via CDA APIs rather than direct Oracle reads; unit tests being added on CDA side; two PRs open and targeted for updates despite holiday week. 
+* Proxy vs CDA boundary clarified toward a hybrid: proxy handles fast top-level denials and common cases; CDA enforces deeper, data-aware rules (embargo, 24h edit windows, legacy bypass checks). Rare heavy policies may be invoked by CDA via a dedicated Access Management endpoint. 
+* Schedule: next meeting Dec 8; team expects normal cadence post-Thanksgiving; epics will be split into smaller tickets for better movement and visibility. 
+
+## Gaps and Watch-Outs
+
+* Policy editor is out of scope for web UI; read-only only. Ensure expectations are set and CLI remains the write path. 
+* Time series automation remains largely in backlog; only parts kicked off. Track dependencies with CDA-side filters to avoid drift. 
+* Hybrid boundary needs codified ADRs so proxy does not overreach into data-aware logic; plan the exceptional path where CDA calls Access Management for heavy policy evals. 
+* Testing/benchmarking and most docs are backloaded; risk of crunch if not incrementally advanced alongside PRs. 
+
+## Action Items
+
+### Administrative
+
+* Confirm Rocket.Chat access is recorded as complete; add Gabriel to any remaining channels. 
+* Split large epics into smaller actionable tickets so progress is visible between meetings. 
+* Hold to the Dec 8 session; note holiday availability in the invite for planning. 
+
+### Technical (to be reflected in Kanban Board)
+
+* Finalize the two open PRs:
+
+  * CDA: apply filter criteria, add unit tests, and enforce secondary checks for legacy bypass scenarios.
+  * Access Management: switch user/role retrieval to CDA APIs and wire UI/CLI to display correct users/roles from CDA. 
+* Implement proxy–CDA hybrid boundary: proxy handles quick denials and passes standardized headers; CDA enforces embargo rules, create/update windows, and deeper role logic; document in an ADR. 
+* Add a UI copy button to the policy viewer; keep UI read-only and capture any edit-mode asks as out-of-scope items. 
+* Plan the exceptional path: define an Access Management endpoint for CDA to invoke heavy/rare policy evaluations; add tests for that flow. 
+* Advance time series automation tickets; ensure CDA-side authorization reflects DMZ include list changes end to end. 
+* Stage testing/benchmarking tasks now (smoke, latency baselines) to avoid end-loaded risk; tie Postman flows to CI once PRs land. 
+
+
+***
+
+## Bi-Weekly Status/Phase 3 Development Meeting 12/8/25
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 12/8/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 12/8/25
+Date/Time | 12/8/25 10:30am EST/7:30am PST
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Review Open Action Items for Status and Completion: note change in Action Item Tracking to just administrative/non-delivery items.
+2. Review Kanban Board And Provide Updates on Epics and Tasks
+3. Demo of functionality/code: Authorization Policy viewing and UI functionality
+4. Discussion of Deliverable work for coming two weeks
+5. General Discussion, Questions 
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| N | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Karl Tarbet | N | USACE - HEC
+Jorge Hassan | Y | SolidLogix
+Milver Valenzuela | Y | SolidLogix
+Todd Boss (host) | Y | SolidLogix
+Ryan Cunningham | Y | SolidLogix
+Christina Whitehead| Y | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Gabriel Zepeda | Y | SolidLogix
+Raul Proenza| N | SolidLogix
+
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
 
 
 Meeting Detailed notes
