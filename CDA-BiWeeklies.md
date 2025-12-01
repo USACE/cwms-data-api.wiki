@@ -45,6 +45,7 @@ View bug reports table
 | 09/22/2025          |          | Issue Not Created |       |                        | Attempting to storemultiple gives a 500, server does recognize that it is multiple values input in error log. Creates the ID but stores no value, is this expected behavior? |
 | 10/20/2025          |          | Issue Not Created |       |                        | Caused by: com.fasterxml.jackson.databind.exc.InvalidFormatException: Cannot deserialize value of type `java.time.Instant` from String "2025-10-20T00:00:00": Failed to deserialize java.time.Instant: (java.time.format.DateTimeParseException) Text '2025-10-20T00:00:00' could not be parsed at index 19 : "date-time": "2025-10-20T00:00:00",' |
 | 10/20/2025          |          | Issue Not Created |       |                        | Both text-timeseries and binary-timeseries include `blob-id` but should not required it (depreciated) |
+| 12/01/2025          |          | [#1184](https://github.com/USACE/cwms-data-api/issues/1184) |       |                        | Cannot delete TS Cat/Group if it has TSIDs assigned |     
 </details>
 
 ## Meetings
