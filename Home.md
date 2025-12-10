@@ -7,6 +7,7 @@ We are striving to use well defined standards for any requests. Below are a few 
 A useful web interface for manipulating the [REST-API](https://en.wikipedia.org/wiki/Representational_state_transfer) queries CDA has to offer can be found here:  
 * Swagger UI: https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html  
 * API Documentation: https://cwms-data.usace.army.mil/cwms-data/swagger-docs  
+* Read the Docs / User Documentation: https://cwms-data-api.readthedocs.io/latest
 
 Some quick notes:
 * Time is always passed into the system using the ISO8601 formats for time, durations, and intervals. 
