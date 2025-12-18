@@ -1628,7 +1628,7 @@ Action Item | Assignee | Status | Completion Date
 
 Meeting Detailed notes
 
-## Highlights
+Highlights
 - Focus areas: work centered on Embargo & Advanced Rules and Time Series automation; several items moved to PR or review in the last two weeks.
 - PR commitment: engineering lead committed to submitting a PR within days to advance embargo and timed-access logic plus time series handling.
 - Time series approach: stakeholders reinforced a Groups-first model (DMZ include list) accessed via CDA endpoints rather than raw DB reads; engineering will follow up in Rocket.Chat to finalize the pattern.
@@ -1642,19 +1642,19 @@ Meeting Detailed notes
   - Web Interface: multiple items in PR; two closed; additional pages nearly ready for review.
 - Community engagement: proposal to schedule a show-and-tell with a broader audience once embargo and time series PRs land.
 
-## Gaps and Watch-Outs
+Gaps and Watch-Outs
 - Authoritative source and workflow fit: need to lock in Groups via CDA as the source of truth and verify that behavior mirrors CWMS Vue usage patterns.
 - Automation framework clarity: a concrete design is still needed for generating OPA from Groups, refresh triggers, and Redis invalidation.
 - Boundary discipline: keep the proxy limited to quick denials and context pass-through; push embargo windows and advanced role checks into CDA.
 - Holiday cadence: the next iteration overlaps with year-end PTO; pre-slice work and stage reviews to reduce stall risk.
 
-## Action Items
+Action Items
 
-### Administrative
+Administrative
 - Schedule show-and-tell: plan a broader demo after embargo and time series PRs merge to collect feedback.
 - Adjust iteration plan: update the 12/22 and early January goals to reflect holiday availability; note expected reduced velocity.
 
-### Technical (to be reflected in Kanban Board)
+Technical (to be reflected in Kanban Board)
 - Confirm Groups-first design and CWMS Vue parity:
   - Start a short Rocket.Chat thread to confirm the Groups via CDA approach and list CWMS Vue behaviors to match, including bulk add or remove, filters, and audit.
   - Document decisions in an ADR.
