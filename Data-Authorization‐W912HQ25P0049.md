@@ -1627,3 +1627,107 @@ Action Item | Assignee | Status | Completion Date
 
 
 Meeting Detailed notes
+
+## Highlights
+- Focus areas: work centered on Embargo & Advanced Rules and Time Series automation; several items moved to PR or review in the last two weeks.
+- PR commitment: engineering lead committed to submitting a PR within days to advance embargo and timed-access logic plus time series handling.
+- Time series approach: stakeholders reinforced a Groups-first model (DMZ include list) accessed via CDA endpoints rather than raw DB reads; engineering will follow up in Rocket.Chat to finalize the pattern.
+- CWMS Vue awareness: request to validate how districts actually manage time series in CWMS Vue to ensure our automation aligns with current user workflows.
+- Kanban momentum:
+  - Embargo & Advanced Rules: primary focus; multiple tasks in review with open PRs.
+  - Java Integration: structure cleanup and duplicate closures completed.
+  - Testing & Benchmarking: embargo tests started; task moved to In Progress.
+  - Authorization Proxy Core: most of the epic closed previously; one open PR remains.
+  - Time Series Automation: three new tasks opened as PRs.
+  - Web Interface: multiple items in PR; two closed; additional pages nearly ready for review.
+- Community engagement: proposal to schedule a show-and-tell with a broader audience once embargo and time series PRs land.
+
+## Gaps and Watch-Outs
+- Authoritative source and workflow fit: need to lock in Groups via CDA as the source of truth and verify that behavior mirrors CWMS Vue usage patterns.
+- Automation framework clarity: a concrete design is still needed for generating OPA from Groups, refresh triggers, and Redis invalidation.
+- Boundary discipline: keep the proxy limited to quick denials and context pass-through; push embargo windows and advanced role checks into CDA.
+- Holiday cadence: the next iteration overlaps with year-end PTO; pre-slice work and stage reviews to reduce stall risk.
+
+## Action Items
+
+### Administrative
+- Schedule show-and-tell: plan a broader demo after embargo and time series PRs merge to collect feedback.
+- Adjust iteration plan: update the 12/22 and early January goals to reflect holiday availability; note expected reduced velocity.
+
+### Technical (to be reflected in Kanban Board)
+- Confirm Groups-first design and CWMS Vue parity:
+  - Start a short Rocket.Chat thread to confirm the Groups via CDA approach and list CWMS Vue behaviors to match, including bulk add or remove, filters, and audit.
+  - Document decisions in an ADR.
+- Time Series Automation Design:
+  - Define the pipeline: CDA reads Groups, generator emits OPA, Redis cache, OPA refresh.
+  - Decide refresh triggers, event or periodic, and cache invalidation strategy.
+  - Include audit hooks to trace why a series is public.
+- Embargo Enforcement:
+  - Implement office default plus per-time-series overrides.
+  - Add unit and integration tests and Postman flows for allow and deny around window edges.
+- Proxy and CDA Boundary ADR:
+  - Record that embargo, role checks, and data-aware logic are enforced in CDA.
+  - Keep proxy to auth checks, quick denials, and standardized context forwarding only.
+- CWMS Vue Behavior Mapping:
+  - Capture key CWMS Vue operations and ensure API and automation support equivalent actions and UX expectations.
+- Testing and Benchmarking:
+  - Expand embargo and timed-access tests; establish latency baselines for proxy to CDA to OPA.
+  - Wire critical Postman flows into CI for regression.
+- Web Interface:
+  - Complete read-only pages to visualize policies and current public time series and embargo state.
+  - Add copy-to-clipboard for policy snippets.
+- Java Integration Cleanup:
+  - Reflect recent module changes, close duplicates, and align remaining tasks with the updated structure.
+
+***
+
+
+## Bi-Weekly Status/Phase 3 Development Meeting 12/22/25
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 12/22/25
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 12/22/25
+Date/Time | 12/22/25 10:30am EST/7:30am PST
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Action Item review: none this week
+2. Functionality Demo: Vaira & Jorge
+3. Discussion of Deliverable work for coming two weeks
+4. General Discussion, Questions 
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| tbd | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Karl Tarbet | N | USACE - HEC
+Jorge Hassan | Y| SolidLogix
+Milver Valenzuela | N - OOO | SolidLogix
+Todd Boss (host) | N - OOO | SolidLogix
+Ryan Cunningham | N - OOO | SolidLogix
+Christina Whitehead| N - OOO | SolidLogix
+Vairav Laxman| Y | SolidLogix
+Gabriel Zepeda | N - OOO | SolidLogix
+Raul Proenza| N | SolidLogix
+
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+
+
+Meeting Detailed notes
+
+
