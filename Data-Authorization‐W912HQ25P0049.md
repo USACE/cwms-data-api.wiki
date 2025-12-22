@@ -1764,6 +1764,6 @@ CLI Development
 - Use CLI as a primary validation and troubleshooting tool.
 
 Planning
-- Next meeting (Jan 5) expected to remain informal.
+- Next meeting: January 5th
 - Focus will be on cleanup, stabilization, and planning a demo for the full team.
 - Targeting code completion around mid to third week of January, followed by polish and documentation.
