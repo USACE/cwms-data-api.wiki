@@ -1698,7 +1698,7 @@ Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Proje
 
 Meeting Agenda
 1. Action Item review: none this week
-2. Functionality Demo: Vaira & Jorge
+2. Functionality Demo: Vairav & Jorge
 3. Discussion of Deliverable work for coming two weeks
 4. General Discussion, Questions 
 
@@ -1707,19 +1707,19 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| tbd | USACE - HEC
+Eric Novotny| N | USACE - HEC
 Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
 Karl Tarbet | N | USACE - HEC
-Jorge Hassan | Y| SolidLogix
-Milver Valenzuela | N - OOO | SolidLogix
-Todd Boss (host) | N - OOO | SolidLogix
-Ryan Cunningham | N - OOO | SolidLogix
-Christina Whitehead| N - OOO | SolidLogix
-Vairav Laxman| Y | SolidLogix
-Gabriel Zepeda | N - OOO | SolidLogix
-Raul Proenza| N | SolidLogix
+Jorge Hassan | Y| Solid Logix
+Milver Valenzuela | N - OOO | Solid Logix
+Todd Boss (host) | N - OOO | Solid Logix
+Ryan Cunningham | N - OOO | Solid Logix
+Christina Whitehead| Y | Solid Logix
+Vairav Laxman| Y | Solid Logix
+Gabriel Zepeda | N - OOO | Solid Logix
+Raul Proenza| N | Solid Logix
 
 
 Open Action Item discussion
@@ -1730,4 +1730,40 @@ Action Item | Assignee | Status | Completion Date
 
 Meeting Detailed notes
 
+Highlights
 
+- Timed Access: Office-hours enforcement (9:00 a.m.–5:00 p.m.) for dam operators is fully implemented via OPA policy and working as expected, rejecting access outside the allowed window.
+- Embargo Rules: Agreed that embargo is a property of the time series, not the user. Custom database columns will be removed, and embargo hours will be derived from standardized time series group names (e.g., role_privilege_embargoTime), with global, non-editable groups and office-level overrides.
+- Performance: Initial slow queries (24–36s on ~22M rows) were resolved; optimized joins now return results in ~10–15ms.
+- API Design: User profile and time series group privileges will be retrieved via separate, independently cached API calls to avoid coupling non-user properties to the user profile.
+- Authorization Endpoint: A new /authorize endpoint is in place, applying the same policies as the proxy and returning xwms-o-context–equivalent results for downstream authorization checks and testing.
+- Next Focus: Access Management is nearing stability; upcoming work will concentrate on CLI tooling for policy inspection, TS group membership checks, and embargo validation.
+
+Gaps and Watch-Outs
+
+- Embargo logic embedded in group names effectively creates a schema-in-name pattern; this must be clearly documented and restricted to controlled/global groups to prevent accidental breaking changes
+- User profile APIs must remain clean and focused; TS group data should not be treated as a user attribute.
+- Caching strategy must ensure embargo/group changes propagate correctly without excessive coupling to user cache entries.
+- CLI work is critical for operability and validation; risk exists if delayed too long.
+
+Action Items
+
+Technical
+- CDA Pull Request Updates (Vairavan Laxman)
+- Remove custom database columns created for embargo hours.
+- Derive embargo hours exclusively from time series group naming convention.
+- Update implementation to use two separate cached calls: user profile and time series group privileges
+- Ensure office-level decisions override global group rules.
+
+Access Management
+- Finalize /authorize endpoint integration and ensure parity with proxy enforcement.
+- Maintain consistent policy evaluation logic across proxy and explicit authorization calls.
+
+CLI Development
+- Expand CLI with administrative commands to: check effective policies, validate TS group membership, confirm embargo rules for specific time series IDs
+- Use CLI as a primary validation and troubleshooting tool.
+
+Planning
+- Next meeting (Jan 5) expected to remain informal.
+- Focus will be on cleanup, stabilization, and planning a demo for the full team.
+- Targeting code completion around mid to third week of January, followed by polish and documentation.
