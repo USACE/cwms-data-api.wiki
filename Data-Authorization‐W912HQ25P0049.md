@@ -1767,3 +1767,62 @@ Planning
 - Next meeting: January 5th
 - Focus will be on cleanup, stabilization, and planning a demo for the full team.
 - Targeting code completion around mid to third week of January, followed by polish and documentation.
+
+
+
+***
+
+
+## Bi-Weekly Status/Phase 3 Development Meeting 1/5/26
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 1/5/26
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 1/5/26
+Date/Time | 1/5/26 10:30am EST/7:30am PST
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Action Item review: none this week
+2. Functionality Demo: Vairav
+3. Discussion of Deliverable work for coming two weeks and macro Project planning as we near contract end date.
+4. General Discussion, Questions 
+
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| tbd | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Karl Tarbet | N | USACE - HEC
+Jorge Hassan | Y| Solid Logix
+Milver Valenzuela | Y | Solid Logix
+Todd Boss (host) | Y | Solid Logix
+Ryan Cunningham | tbd | Solid Logix
+Christina Whitehead| Y | Solid Logix
+Vairav Laxman| Y | Solid Logix
+Gabriel Zepeda | Y | Solid Logix
+Raul Proenza| N | Solid Logix
+
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+
+
+Meeting Detailed notes
+
+
+
+
+
