@@ -1707,7 +1707,7 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| N | USACE - HEC
+Eric Novotny| tbd | USACE - HEC
 Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
@@ -1801,7 +1801,7 @@ Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
-Eric Novotny| tbd | USACE - HEC
+Eric Novotny| Y  | USACE - HEC
 Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
@@ -1809,10 +1809,10 @@ Karl Tarbet | N | USACE - HEC
 Jorge Hassan | Y| Solid Logix
 Milver Valenzuela | Y | Solid Logix
 Todd Boss (host) | Y | Solid Logix
-Ryan Cunningham | tbd | Solid Logix
+Ryan Cunningham | N | Solid Logix
 Christina Whitehead| Y | Solid Logix
 Vairav Laxman| Y | Solid Logix
-Gabriel Zepeda | Y | Solid Logix
+Gabriel Zepeda | N | Solid Logix
 Raul Proenza| N | Solid Logix
 
 
