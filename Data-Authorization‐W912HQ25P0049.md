@@ -1793,7 +1793,8 @@ Meeting Agenda
 3. Discussion of Deliverable work for coming two weeks and macro Project planning as we near contract end date.
 4. Administrative: is USACE off for MLK day on 1/19?  If so will reschedule that biweekly meeting to 1/20, same time
 5. Full team Demo: we're tentatively thinking Friday 1/23; what is a good time for Demo and who needs to be invited?
-6. General Discussion, Questions 
+6. Contract completion planning: Definition of Done, Scope completion, and next steps post-contract
+7. General Discussion, Questions 
 
 
 Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
