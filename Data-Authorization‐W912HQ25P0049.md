@@ -1789,7 +1789,7 @@ Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Proje
 
 Meeting Agenda
 1. Action Item review: none this week
-2. Functionality Demo: 
+2. Functionality Demo: time series groups have the embargo information 
 3. Discussion of Deliverable work for coming two weeks and macro Project planning as we near contract end date.
 4. Administrative: is USACE off for MLK day on 1/19?  If so will reschedule that biweekly meeting to 1/20, same time
 5. Full team Demo: we're tentatively thinking Friday 1/23; what is a good time for Demo and who needs to be invited?
