@@ -1825,6 +1825,47 @@ Action Item | Assignee | Status | Completion Date
 
 Meeting Detailed notes
 
+Highlights
+
+- **Definition of done is documentation plus runnable compose**: The government stakeholder explicitly framed success as being able to stand the system up locally using Docker Compose, then change policies and observe behavior. As stated: **"I'll be satisfied if in one of these projects docker compose files I can do a docker compose up"**.
+- **Time series group naming and embargo semantics were actively refined before code lands**: The team discussed the TS group naming convention (role + optional markers + action + embargo duration) and removed earlier extra columns to keep it simpler.
+- **Zero-hour embargo clarified as "no embargo"**: The stakeholder recommended using `0` or `0h` to represent no embargo for a public group, rather than inventing another sentinel.
+- **Overlapping embargo rules**: Overlap was characterized as likely an invalid configuration, but the safe default should be the **longest** embargo window (more restrictive).
+- **Docs direction**: The group converged on using Sphinx (Read the Docs style) and capturing changes like the `x-cwms-auth-context` header behavior in repo docs. They also suggested placing docs in the CDA repo since it already has the Read the Docs integration, rather than standing up a new integration elsewhere.
+- **Backward-compatible rollout toggle**: The implementation plan includes a CDA-side configuration where the access management layer is **default off** so existing behavior continues unchanged unless enabled.
+- **Next technical focus after embargo/TS groups**: The plan is to shift back to CLI capabilities to (1) assign TSIDs to TS groups and (2) assign/remove users to roles, then move into end-to-end testing, performance benchmarking, and documentation.
+- **Performance target and test concept**: The team called out a local performance check targeting roughly 50ms policy evaluation response time and proposed a small load test scenario (virtual users and sustained request rate) to validate it.
+
+Gaps and Watch-Outs
+
+- **TS group naming still has open design edges**: There was pushback on carrying markers like `raw` inside the TS group name, with guidance to keep naming focused on role, permission, and embargo, and put other metadata elsewhere (like descriptions).
+- **Overlap handling is not just a coding detail**: The team needs a clear rule for when overlaps are allowed vs. treated as misconfiguration, and what the enforcement posture should be (warn, fail closed, or accept with longest embargo).
+- **Documentation is behind by intent, but now becomes the critical deliverable**: The team acknowledged documentation has not been done in earnest yet and is planned for the tail end, but the stakeholder explicitly prioritized it over implementation perfection.
+- **Docs location still needs an explicit decision and a PR**: There was agreement that CDA repo docs may be easiest, but it still needs execution and contribution guidance (how to build Read the Docs locally).
+- **Offboarding and closure mechanics**: There was discussion that closure may be as simple as the final invoice being marked "final", but it may still be prudent to confirm if any additional closeout steps are expected.
+
+Action Items
+
+Administrative
+
+- Confirm whether any additional closeout steps are required beyond submitting a final invoice marked "final".
+- Align on offboarding expectations for repository access at the end of the contract and execute removal as appropriate.
+- Get external-reader feedback on documentation clarity from stakeholders who are not already deep in the project context.
+
+Technical (to be reflected in Kanban Board)
+
+- Finalize TS group naming rules, including whether to exclude markers like `raw` from the name and rely on descriptions or another metadata channel.
+- Implement and document embargo semantics:
+  - Support `0` or `0h` as a "no embargo" convention.
+  - Resolve overlap behavior to default to longest embargo window as the safe choice, and document overlaps as likely invalid configuration.
+- Deliver a runnable, documented local workflow that matches the stakeholder's definition of done: `docker compose up`, then modify policies and observe effect.
+- Produce Sphinx-based documentation in the agreed repo location, including:
+  - How to build docs locally.
+  - The `x-cwms-auth-context` header behavior and the related CDA changes.
+- Complete the CDA-side feature toggle so access management is default off and can be enabled safely without breaking existing behavior.
+- Complete CLI capabilities for TSID-to-group assignment and user-to-role assignment/removal, then proceed to end-to-end integration testing, perf checks, and documentation.
+- Run the initial local performance validation against the stated target (policy evaluation latency) and capture results in documentation.
+
 
 
 
