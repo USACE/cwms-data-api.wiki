@@ -497,6 +497,8 @@ Tested with: ?
   - Mitch pointed out there is a get measurement script to pull this data from the USGS (if they are the provider)
   - search for specific office data kept returning 404 with incident identifier if into the future.
 
-
+- General questions
+  - Is the read the docs generated automatically from the API: no.
+  
 
 </details>
