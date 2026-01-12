@@ -476,3 +476,27 @@ Tested with: 2025.12.29-develop
 - GET /ratings/{rating-id}/latest
   - Retrieves the latest rating by ID
 </details>
+
+
+<details>
+<summary>
+01/12/2026 - Catalog, Basin, Measurements
+Tested with: ?
+
+</summary>
+
+- Announcements
+  - Solid Logix is planning to present on usage, and then details, of the new Authorization system at the next CDA endpoints call. You should've seen the announcement from @krowvin.
+- location catalog -> elevation not rendered, units vary between ft and m when unit system set to SI
+- Theresa Flood -> entered some Basin data, used combination of CMA then swagger.
+  - Reaches exist for SWT, difficult to understand physical (lat/long) placement of each reach. tied to location but maybe not be that physical spot.
+- Quick poll on people wanting to use "basin connectivity"
+ - Definitely 1
+ - Looks interesting - most
+- Measurements
+  - Mitch pointed out there is a get measurement script to pull this data from the USGS (if they are the provider)
+  - search for specific office data kept returning 404 with incident identifier if into the future.
+
+
+
+</details>
