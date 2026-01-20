@@ -1904,18 +1904,108 @@ Invitee | Present? | Org
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
 Eric Novotny| Y  | USACE - HEC
-Fauwaz Hanbali| N | USACE - HEC
+Fauwaz Hanbali| Y | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
 Karl Tarbet | N | USACE - HEC
-Jorge Hassan | Y| Solid Logix
+Jorge Hassan | N - conflict | Solid Logix
 Milver Valenzuela | Y | Solid Logix
 Todd Boss (host) | Y | Solid Logix
-Ryan Cunningham | tbd | Solid Logix
+Ryan Cunningham | N| Solid Logix
 Christina Whitehead| Y | Solid Logix
 Vairav Laxman| Y | Solid Logix
 Gabriel Zepeda | Y | Solid Logix
-Raul Proenza| tbd | Solid Logix
+Raul Proenza| N | Solid Logix
+
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+
+
+Meeting Detailed notes
+
+Highlights
+
+- **Embargo logic and multi-office aggregation were validated end to end**: The team demonstrated that a single user can carry multiple office-specific time series group policies and the system aggregates them, then applies the most restrictive embargo by selecting the highest embargo value across matching groups.
+- **"Zero hours" embargo is implemented**: The team confirmed `0h` means no embargo, and day-based values are converted to hours consistently (for example 7 days becomes hours).
+- **Role and group test data was tightened for integration testing**: Test users, office assignments, and role memberships were updated in the compose SQL seed so integration tests can validate role priority ordering and embargo behaviors using realistic permutations.
+- **Prometheus metrics are now part of the default operational story**: Metrics were enabled to observe OPA cache hit behavior and overall request patterns during load testing. The government stakeholder explicitly requested: **"Keep it turned on by default."**
+- **Performance testing approach is now concrete and repeatable**: A k6-based quick start exists to reproduce local benchmarks; reported local results were roughly average low single-digit milliseconds with P95 around 3ms and P99 typically 15 to 30ms after ramp stabilization, with higher spikes during ramp-up due to local resource contention.
+- **Docs have been moved into the CDA repo and are being rendered with Sphinx live reload**: The team consolidated prior markdown content, improved formatting, and generated architecture pages with Mermaid diagrams, plus a configuration section documenting the access management feature toggle (default off).
+- **CLI and Web UI are converging into a single management experience**: The demo showed user add/remove and role add/remove via CLI with immediate reflection in the Management UI, indicating shared backing APIs and a tight feedback loop.
+
+Gaps and Watch-Outs
+
+- **UI cache refresh and multi-user editing risk**: Today the UI relies on manual refresh; if multiple admins edit roles/users concurrently, stale UI state could cause confusion. This needs an explicit refresh strategy (polling, focus refresh, websockets, or ETag-based revalidation).
+- **Terminology drift for public access**: The demo mixed "viewer users", "public", and "unauthenticated". This needs to be normalized in docs and code comments to avoid misconfigurations and misunderstanding.
+- **Rate limiting is out of scope in-app**: The team confirmed there is no built-in rate limiter, relying on Kubernetes ingress or service mesh controls (for example Envoy). This is reasonable, but it should be stated clearly as an external dependency for production hardening.
+- **Local benchmark caveats**: The testing was performed on a single machine with load generation and containers sharing resources, plus ARM-to-x86 translation overhead. Results are directionally useful but not a substitute for a split-host or cluster benchmark.
+
+Action Items
+
+Administrative
+
+- Confirm the policy for Prometheus in deliverables: keep enabled by default, document how to access it, and call out that nothing is wired to scrape it yet.
+- Decide the standard terminology for public access (public vs guest vs anonymous vs viewer) and apply consistently across docs, examples, and UI labels.
+- Ensure the full-team demo invite list is complete and includes anyone who needs to attend the final walkthrough.
+
+Technical (to be reflected in Kanban Board)
+
+- **UI refresh strategy**: Implement a deterministic mechanism for keeping the Management UI in sync after CLI actions and when multiple users modify roles/users (polling interval, focus refresh, or server push).
+- **Embargo rule finalization**: Codify and document the "highest embargo wins" aggregation rule, including how office-specific groups are discovered and how `0h` is interpreted across offices.
+- **Test suite publication decision**: Decide where unit and integration tests live long term (Access Management only vs integrated into CDA suites), and document how to run them locally in one command.
+- **Performance testing documentation**: Add a short, reproducible guide for running the k6 benchmarks and interpreting results (P50, P95, P99) with clear caveats about local contention.
+- **Observability defaults**: Keep Prometheus metrics enabled by default and document key metrics (OPA cache hit rate, request throughput, proxy pass-through) plus how to validate they are working.
+- **Docs consolidation completion**: Finish the Sphinx docs migration in the CDA repo including configuration toggle behavior (default off), architecture diagrams, and updated quick start steps.
+- **Proxy scalability posture**: Document the stateless, horizontally scalable design and the expectation that HA and autoscaling are handled at the Kubernetes layer (even if K8s manifests are not delivered in this phase).
+
+
+***
+
+
+## Bi-Weekly Status/Phase 3 Development Meeting 2/2/26
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 2/2/26
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 2/2/26
+Date/Time | 2/2/26 10:30am EST/7:30am PST
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Action Item review
+2. Post-Mortem discussion from multi-vendor Demo
+3. Quick review of Kanban Board; what work remains?
+4. Functionality Demo: 
+5. Discussion of Work to be done in final two weeks of contract
+6. General Discussion, Questions 
+
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| Y  | USACE - HEC
+Fauwaz Hanbali| Y | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Karl Tarbet | N | USACE - HEC
+Jorge Hassan | N - conflict | Solid Logix
+Milver Valenzuela | Y | Solid Logix
+Todd Boss (host) | Y | Solid Logix
+Ryan Cunningham | N| Solid Logix
+Christina Whitehead| Y | Solid Logix
+Vairav Laxman| Y | Solid Logix
+Gabriel Zepeda | Y | Solid Logix
+Raul Proenza| N | Solid Logix
 
 
 Open Action Item discussion
