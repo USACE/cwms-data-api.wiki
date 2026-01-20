@@ -1891,10 +1891,11 @@ Meeting Agenda
 1. Action Item review: none this week
 2. Functionality Demo: Gabe: Access Management CLI User & Role Addition/Removal.  
 3. Status Edge Case for Time Series changes from last meeting
-4. Discussion of Deliverable work for coming two weeks and macro Project planning as we near contract end date.
-5. FYI: Full team Demo: set for 1/26/26 at Noon Est/9am PST
-6. Review of Draft Presentation slides for Full Team Demo
-7. General Discussion, Questions 
+4. Quick review of Kanban Board 
+5. Discussion of Deliverable work for coming two weeks and macro Project planning as we near contract end date.
+6. FYI: Full team Demo: set for 1/26/26 at Noon Est/9am PST
+7. Review of Draft Presentation slides for Full Team Demo
+8. General Discussion, Questions 
 
 
 Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
