@@ -1980,12 +1980,13 @@ Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
 
 Meeting Agenda
-1. Action Item review
-2. Post-Mortem discussion from multi-vendor Demo
+1. Action Item review from prior meeting: none outstanding.
+2. Post-Mortem discussion from multi-vendor Demo: are there any action items prior to Project close?
 3. Quick review of Kanban Board; what work remains?
 4. Functionality Demo: 
 5. Discussion of Work to be done in final two weeks of contract
-6. General Discussion, Questions 
+6. Final bi-weekly meeting: was to be 2/16/26 but that's post-contract end date and a holiday: suggest moving to Wednesday 2/11/26 to give a few add'l days to address any last items before end date.
+7. General Discussion, Questions 
 
 
 Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
