@@ -2014,6 +2014,9 @@ Open Action Item discussion
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
 Send PWS for CMS contract to Mike | Jorge | todo | tbd
+Download and Upload Demo Video | Charles/Mike | todo | may be troublesome, but desired
+Post Demo PPT to Wiki | Charles/Mike | todo | Jorge emailed PPT pdf to Army staff post meeting; should we upload it?
+Change final contract meeting to 2/10 10:30est | Todd | todo | tbd
 
 
 Meeting Detailed notes
