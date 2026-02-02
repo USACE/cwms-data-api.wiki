@@ -1996,7 +1996,7 @@ Invitee | Present? | Org
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
 Eric Novotny| Y  | USACE - HEC
-Fauwaz Hanbali| N | USACE - HEC
+Fauwaz Hanbali| Y | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
 Karl Tarbet | Y | USACE - HEC
