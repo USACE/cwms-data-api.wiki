@@ -1986,7 +1986,8 @@ Meeting Agenda
 4. Functionality Demo: nothing for this week
 5. Discussion of Work to be done in final two weeks of contract: finish up CLI feature, Finish outstanding Documentation, Finalize Testing, Finalize Deployment tasks.
 6. Final bi-weekly meeting: was to be 2/16/26 but that's post-contract end date and a holiday: suggest moving to Wednesday 2/11/26 to give a few add'l days to address any last items before end date.
-7. General Discussion, Questions 
+7. What technology to use for next meeting, if Google Meet is now blocked?
+8. General Discussion, Questions 
 
 
 Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
@@ -1995,19 +1996,18 @@ Invitee | Present? | Org
 Michael Neilson | Y | USACE - HEC
 Charles Graham| Y | USACE - HEC
 Eric Novotny| Y  | USACE - HEC
-Fauwaz Hanbali| Y | USACE - HEC
+Fauwaz Hanbali| N | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
-Karl Tarbet | N | USACE - HEC
-Jorge Hassan | N - conflict | Solid Logix
+Karl Tarbet | Y | USACE - HEC
+Jorge Hassan | Y | Solid Logix
 Milver Valenzuela | Y | Solid Logix
 Todd Boss (host) | Y | Solid Logix
-Ryan Cunningham | N| Solid Logix
+Ryan Cunningham | N | Solid Logix
 Christina Whitehead| Y | Solid Logix
 Vairav Laxman| Y | Solid Logix
 Gabriel Zepeda | Y | Solid Logix
 Raul Proenza| N | Solid Logix
-
 
 Open Action Item discussion
 
