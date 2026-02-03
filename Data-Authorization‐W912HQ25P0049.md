@@ -2022,3 +2022,59 @@ Change final contract meeting to 2/10 10:30est | Todd | todo | tbd
 Meeting Detailed notes
 
 
+
+
+## Bi-Weekly Status/Phase 3 Development Meeting 2/10/26: Final Project Meeting
+
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 2/10/26
+
+Core Meeting Metadata
+
+topic | detail
+-- | --
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 2/10/26
+Date/Time | 2/10/26 10:30am EST/7:30am PST (moved from 2/16/26 to get final meeting in prior to project end date)
+Meeting Location | Virtual (Google Meet)
+Meeting Remote Link information | See meeting Invite
+Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
+
+Meeting Agenda
+1. Action Item review from prior meeting
+2. Final review of Kanban Board;
+3. Functionality Demo: Review of final technical functionality completed: CLI
+4. Testing Findings: any last-minute findings, bugs, requests prior to 2/15 project end?
+5. General Discussion, Questions 
+
+
+Meeting Invitees and Attendees (Note: not all invitees are expected to be regular attendees)
+Invitee | Present? | Org
+-- | -- | --
+Michael Neilson | Y | USACE - HEC
+Charles Graham| Y | USACE - HEC
+Eric Novotny| Y  | USACE - HEC
+Fauwaz Hanbali| Y | USACE - HEC
+Dave Kaplan | N | USACE - HEC
+Matthew Fleming | N | USACE - HEC
+Karl Tarbet | Y | USACE - HEC
+Jorge Hassan | Y | Solid Logix
+Milver Valenzuela | Y | Solid Logix
+Todd Boss (host) | Y | Solid Logix
+Ryan Cunningham | N | Solid Logix
+Christina Whitehead| Y | Solid Logix
+Vairav Laxman| Y | Solid Logix
+Gabriel Zepeda | Y | Solid Logix
+Raul Proenza| N | Solid Logix
+
+Open Action Item discussion
+
+Action Item | Assignee | Status | Completion Date
+-- | -- | -- | --
+Send PWS for CMS contract to Mike | Jorge | todo | tbd
+Download and Upload Demo Video | Charles/Mike | todo | may be troublesome, but desired
+Post Demo PPT to Wiki | Charles/Mike | todo | Jorge emailed PPT pdf to Army staff post meeting; should we upload it?
+Change final contract meeting to 2/10 10:30est | Todd | done | done 2/3/26
+Cancel Meeting series post 2/15/26 | Todd | done | done 2/3/26
+
+
+Meeting Detailed notes
+
