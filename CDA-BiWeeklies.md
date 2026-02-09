@@ -509,11 +509,11 @@ Tested with: ?
 <summary>
 02/09/2026 - Streams & Blobs
 
-Versions: 
-`2025.09.02-testa` - Mainly
 
 </summary>
 
+Versions: 
+`2025.09.02-testa` - Mainly
 - Streams, StreamLocations, StreamReaches : All require ability to update KIND
   - getAll `mask` does not say that it is a regex
   - flows-into-stream-id-mask - appears to return everything regardless of what is entered? Possibly `diverts` as well? I.e.
