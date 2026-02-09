@@ -502,3 +502,32 @@ Tested with: ?
   
 
 </details>
+
+
+
+<details>
+<summary>
+02/09/2026 - Streams
+
+Versions: 
+`2025.09.02-testa` - Mainly
+
+</summary>
+
+- Streams, StreamLocations, StreamReaches : All require ability to update KIND
+  - getAll `mask` does not say that it is a regex
+  - flows-into-stream-id-mask - appears to return everything regardless of what is entered? Possibly `diverts` as well? I.e.
+```bash
+curl -X 'GET' \
+  'https://T7/swt-data/streams?office-mask=SWT&flows-into-stream-id-mask=bob' \
+  -H 'accept: application/json;version=1'
+```
+  - Failed to create STREAM, had to make a location. Could not set KIND. When you create a base location and attempt to set the KIND to STREAM it will revert to SITE. Patch also does not change to STREAM from SITE. Previously only able to change this in CMA.
+  - Issue created about KIND here: https://github.com/USACE/cwms-data-api/issues/1573  
+- Blob
+  - CWBI Dev has very low size for BLOB. ~15KB Larger for T7 (4GB?)
+    - Batch jobs maybe larger as well, if you have trouble size limit could be a factor
+
+
+
+</details>
