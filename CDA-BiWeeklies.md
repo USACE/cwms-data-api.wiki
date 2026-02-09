@@ -507,7 +507,7 @@ Tested with: ?
 
 <details>
 <summary>
-02/09/2026 - Streams
+02/09/2026 - Streams & Blobs
 
 Versions: 
 `2025.09.02-testa` - Mainly
