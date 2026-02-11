@@ -2024,23 +2024,23 @@ Meeting Detailed notes
 
 
 
-## Bi-Weekly Status/Phase 3 Development Meeting 2/10/26: Final Project Meeting
+## Bi-Weekly Status/Phase 3 Development Meeting 2/11/26: Final Project Meeting
 
-CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 2/10/26
+CWMS Database Authorization Bi-Weekly Status/Phase 3 Development Meeting 2/11/26
 
 Core Meeting Metadata
 
 topic | detail
 -- | --
-Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 2/10/26
-Date/Time | 2/10/26 10:30am EST/7:30am PST (moved from 2/16/26 to get final meeting in prior to project end date)
+Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 2/11/26
+Date/Time | 2/10/26 10:30am EST/7:30am PST (moved from 2/16/26 to get final meeting in prior to project end date, then moved from 2/10 to 2/11 to avoid conflicts)
 Meeting Location | Virtual (Google Meet)
 Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
 
 Meeting Agenda
 1. Action Item review from prior meeting
-2. Final review of Kanban Board;
+2. Final review of Kanban Board; 
 3. Functionality Demo: none for today
 4. Testing Findings: any last-minute findings, bugs, requests prior to 2/15 project end?
 5. General Discussion, Questions 
@@ -2050,12 +2050,12 @@ Meeting Invitees and Attendees (Note: not all invitees are expected to be regula
 Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
-Charles Graham| Y | USACE - HEC
-Eric Novotny| Y  | USACE - HEC
+Charles Graham| N | USACE - HEC
+Eric Novotny| N  | USACE - HEC
 Fauwaz Hanbali| Y | USACE - HEC
 Dave Kaplan | N | USACE - HEC
 Matthew Fleming | N | USACE - HEC
-Karl Tarbet | Y | USACE - HEC
+Karl Tarbet | N | USACE - HEC
 Jorge Hassan | Y | Solid Logix
 Milver Valenzuela | Y | Solid Logix
 Todd Boss (host) | Y | Solid Logix
@@ -2069,9 +2069,9 @@ Open Action Item discussion
 
 Action Item | Assignee | Status | Completion Date
 -- | -- | -- | --
-Send PWS for CMS contract to Mike | Jorge | todo | tbd
-Download and Upload Demo Video | Charles/Mike | todo | may be troublesome, but desired
-Post Demo PPT to Wiki | Charles/Mike | todo | Jorge emailed PPT pdf to Army staff post meeting; should we upload it?
+Send PWS for CMS contract to Mike | Jorge | In progress; Jorge/Milver working on content that can be sent. | tbd
+Download and Upload Demo Video | Charles/Mike | Charles coordinating with Peter | still tbd
+Post Demo PPT to Wiki | Charles/Mike | Charles todo | Jorge emailed PPT pdf to Army staff post meeting; should we upload it?
 Change final contract meeting to 2/10 10:30est | Todd | done | done 2/3/26
 Cancel Meeting series post 2/15/26 | Todd | done | done 2/3/26
 
