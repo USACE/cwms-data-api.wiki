@@ -2033,7 +2033,7 @@ Core Meeting Metadata
 topic | detail
 -- | --
 Meeting Title | CWMS Database Authorization Bi-Weekly Status Meeting 2/11/26
-Date/Time | 2/10/26 10:30am EST/7:30am PST (moved from 2/16/26 to get final meeting in prior to project end date, then moved from 2/10 to 2/11 to avoid conflicts)
+Date/Time | 2/11/26 10:30am EST/7:30am PST (moved from 2/16/26 to get final meeting in prior to project end date, then moved from 2/10 to 2/11 to avoid conflicts)
 Meeting Location | Virtual (Google Meet)
 Meeting Remote Link information | See meeting Invite
 Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Project
@@ -2050,7 +2050,7 @@ Meeting Invitees and Attendees (Note: not all invitees are expected to be regula
 Invitee | Present? | Org
 -- | -- | --
 Michael Neilson | Y | USACE - HEC
-Charles Graham| N | USACE - HEC
+Charles Graham| Y | USACE - HEC
 Eric Novotny| N  | USACE - HEC
 Fauwaz Hanbali| Y | USACE - HEC
 Dave Kaplan | N | USACE - HEC
