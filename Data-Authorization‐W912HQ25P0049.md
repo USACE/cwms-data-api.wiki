@@ -2041,7 +2041,7 @@ Meeting Purpose | Bi-Weekly Status Meeting for CWMS Database Authorization Proje
 Meeting Agenda
 1. Action Item review from prior meeting
 2. Final review of Kanban Board;
-3. Functionality Demo: Review of final technical functionality completed: CLI
+3. Functionality Demo: none for today
 4. Testing Findings: any last-minute findings, bugs, requests prior to 2/15 project end?
 5. General Discussion, Questions 
 
