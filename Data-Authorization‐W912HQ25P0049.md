@@ -2021,6 +2021,36 @@ Change final contract meeting to 2/10 10:30est | Todd | todo | tbd
 
 Meeting Detailed notes
 
+Highlights
+- The team re-stated the core goal: move authorization out of Oracle VPD into a transparent policy layer so rules like time-based access, embargoes, emergency overrides, and machine access can be expressed, tested, and audited as code.
+- Architecture and flow were clarified: a transparent proxy verifies JWT, fetches needed context via CDA, evaluates Rego in OPA, caches inputs in Redis, and then forwards to CDA with an auth-context header so downstream Java can apply filters without changing URLs or payloads.
+- Rollout sequencing was explicitly framed as low-risk: deploy in shadow mode (log decisions, do not block), validate parity with current behavior, then introduce admin tooling (CLI), then enable enforcement for embargo and shift-hour rules.
+- USACE described the near-term path: get it functional in CWBI first, integrate as an IaC module in CWBI dev, then promote through environments. They called out that CWBI test/prod differ from dev today and will need a deliberate transition plan.
+- Demo progress was shown across three surfaces: Postman flows proving allow/deny decisions and embargo behavior, plus a management UI and CLI that can list and manage users, roles, and policies. CLI is positioned as the primary admin interface initially.
+
+Gaps and Watch-Outs
+- CWBI environment mismatch risk: CWBI dev matches the desired architecture pattern, but CWBI test/prod were built differently and must be transitioned. This is a future schedule and integration dependency, not just a Docker-image concern.
+- Documentation visibility: the updated docs were noted as sitting in an unmerged PR, meaning most stakeholders cannot easily find or rely on the latest guidance until it is merged and announced.
+- Adoption friction for users: accounts and role assignments will need to be set up again in CWBI, and there is an implied prerequisite that users must first log in via CAC to be registered before automation can fully help.
+- Policy ownership expectations: USACE expects local data managers are not writing Rego, and that policy authorship will be handled by a national team with inputs from managers. This needs a clear PolicyOps workflow to avoid bottlenecks.
+- Scope reality check: minimum success for the contract is time series (because embargo is the immediate driver), while broader endpoint coverage remains an intent over time. Plan and messaging should keep that ordering.
+
+Action Items
+
+Administrative
+- USACE: send the formal announcement that the CWBI module is being expanded, then open the deployment tickets needed to integrate the module in CWBI dev.
+- USACE: decide the preferred channel for post-demo questions (Discourse vs CDA team vs GitHub Discussions) and publish that guidance for internal and external participants.
+- Solid Logix: merge documentation PR(s) and coordinate an announcement once the updated docs are visible and discoverable.
+
+Technical
+- USACE: define and execute the CWBI dev integration steps as an IaC module and validate the standard promotion path end-to-end with a smoke test.
+- USACE: lead a transition plan for CWBI test/prod to align with the dev pattern, with explicit sequencing and rollback approach.
+- Solid Logix: formalize the shadow-mode parity criteria and a repeatable parity validation procedure so enforcement can be enabled confidently later.
+- USACE: finalize onboarding and migration automation approach in CWBI, including the CAC-first registration prerequisite and a scriptable path leveraging the CLI for bulk operations.
+- Solid Logix: confirm performance targets and produce a short, reproducible benchmark recipe that CWBI operators can rerun to validate overhead stays within expectations.
+
+
+
 
 
 
