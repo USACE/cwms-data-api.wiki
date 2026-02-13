@@ -2108,3 +2108,32 @@ Cancel Meeting series post 2/15/26 | Todd | done | done 2/3/26
 
 Meeting Detailed notes
 
+Highlights
+- Post-demo feedback was minimal and interpreted as positive. USACE noted only a single follow-up request that likely came from someone not fully tracking the demo content. 
+- Kanban status showed the phase is largely complete: 107 tasks marked done, 18 remaining in progress, mostly documentation/finalization plus a small number of integration, deployment, testing, and CLI items.
+- Multiple PRs were created to close out architecture documentation and ADRs, and the ADRs were aligned to the expected format. There is also a separate PR in progress for Java changes pending local validation due to CI issues.
+- CLI maturity improved materially: the team reported roughly 43 unit tests and one end-to-end integration test focused on the auth flow (login to IdP, JWT issuance, CDA decoding, then a representative call such as listing users).
+- A cleanup milestone was called out: everything is now running through the container compose setup, reducing reliance on ad hoc services running outside the compose stack. 
+- USACE stated the near-term plan is to test after merges, focusing on manual exploratory testing and bug reporting. One participant explicitly described the intent to "utterly break it" during testing.
+
+Gaps and Watch-Outs
+- ADR organization needs a small correction: USACE feedback suggested consolidating ADR placement/naming to reduce index churn during rebases and to align with the "properly defined place and starting number" now that earlier ADRs are merged.
+- Video and deck distribution has policy risk. USACE discussed new rules around posting videos and the need to confirm what is allowed before making recordings broadly available, with a preference to share internally first and verify with PAO if publishing.
+- Final acceptance is now mostly dependent on USACE-led validation. The plan to wait until PRs are merged before testing is sensible, but it compresses the bug-fix window near the contract end date if unexpected issues appear.
+- Access cutoff at contract end was raised as a practical concern. Even if support continues informally, disabled accounts would prevent fixes unless a path is planned (or forks are used).
+
+Action Items
+
+Administrative
+- USACE: confirm an approved internal location for the demo deck and recording, and confirm whether video publication requires PAO review or can remain internal. 
+- Solid Logix: send the requested example PWS reference material to USACE for contract-writing benchmarks.
+- Solid Logix: confirm offboarding checklist requirements with the USACE contracting contact, and ensure the final invoice is labeled as "final."
+
+Technical (to be reflected in Kanban Board)
+- Solid Logix: finalize and submit ADR and documentation PR updates, including ADR directory and numbering adjustments consistent with the now-merged baseline.
+- Solid Logix: complete CLI hardening by pushing the unit tests and the integration test, then move PRs to ready-for-review once the final pass is complete.
+- Solid Logix: complete Java PR validation by running CDA integration tests locally and updating PR notes to reflect test results (given CI constraints).
+- Solid Logix: land the compose/containerization cleanup so the full system runs consistently through the compose stack for easier CWBI adoption and repeatable testing. 
+- USACE: perform manual exploratory testing after merges and report defects quickly to preserve time for fixes before contract closeout.
+- Solid Logix + USACE: schedule the final closeout meeting earlier than the holiday week conflict, with a focused goal of validating merged functionality and closing any final issues.
+
