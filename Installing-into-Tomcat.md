@@ -29,6 +29,8 @@ It assumes there is a JNDI resource available called jdbc/CWMS3, and that the ac
 #!/bin/bash
 
 # Must be ran from /wm/<district>/wm_web/deploy_war/
+# optional specific release target .war file URL as first argument
+USER_WAR_URL="$1"
 
 REPO_API_URL="https://api.github.com/repos/USACE/cwms-data-api/releases/latest"
 DEPLOY_SCRIPT="./deploy_war.sh"
@@ -37,28 +39,65 @@ directory_name=$(echo "$(pwd)" | awk -F'/' '{print $3}')
 war_file_name="${directory_name}-data.war"
 temp_war_file="temp_release.war"
 
-echo "Fetching latest release information..."
-war_download_url=$(curl -s "$REPO_API_URL" | grep -i "browser_download_url" | sed -n 's/.*"browser_download_url": "\(.*\)".*/\1/p')
+# Optional first argument: explicit WAR download URL
+if [[ -n "$USER_WAR_URL" ]]; then
+    echo "Using user-specified WAR URL: $USER_WAR_URL"
+    war_download_url="$USER_WAR_URL"
+else
+    echo "Fetching latest release information..."
+    war_download_url=$(curl -s "$REPO_API_URL" | grep -i "browser_download_url" | sed -n 's/.*"browser_download_url": "\(.*\)".*/\1/p')
+fi
 
 # Check if the .war file URL was found
 if [[ -z $war_download_url ]]; then
-    echo "Error: Could not find the .war file in the latest release."
+    echo "Error: Could not find the .war file URL."
     exit 1
 fi
 
 echo "Downloading .war file from: $war_download_url"
 wget -O "$temp_war_file" "$war_download_url"
 
-mv "$temp_war_file" "$war_file_name"
+# Modify contents of WAR
+work_dir="war_work_dir"
+rm -rf "$work_dir"
+mkdir "$work_dir"
+
+echo "Unpacking WAR into $work_dir..."
+unzip -q "$temp_war_file" -d "$work_dir"
+
+echo "Replacing 'cwms-data' with '${directory_name}-data' in index.html and assets/index-*.js..."
+
+# index.html
+if [ -f "$work_dir/index.html" ]; then
+    tmp_file="$work_dir/index.html.tmp"
+    sed "s/cwms-data/${directory_name}-data/g" "$work_dir/index.html" > "$tmp_file" && mv "$tmp_file" "$work_dir/index.html"
+fi
+
+# assets/index-*.js
+for js in "$work_dir"/assets/index-*.js; do
+    [ -f "$js" ] || continue
+    tmp_file="${js}.tmp"
+    sed "s/cwms-data/${directory_name}-data/g" "$js" > "$tmp_file" && mv "$tmp_file" "$js"
+done
+
+echo "Rebuilding WAR..."
+(
+  cd "$work_dir" || exit 1
+  zip -qr "../$war_file_name" .
+)
+
+rm -rf "$work_dir" "$temp_war_file"
 echo "Renamed .war file to $war_file_name"
+
 
 if [[ -x $DEPLOY_SCRIPT ]]; then
     echo "Executing deployment script..."
-    $DEPLOY_SCRIPT "$war_file_name"
+    "$DEPLOY_SCRIPT" "$war_file_name"
 else
     echo "Error: Deployment script $DEPLOY_SCRIPT is not executable."
     exit 1
 fi
+ 
 ```  
 4. Run the script with `./update_cda.sh`
 5. Navigate to your internal CDA swagger page and confirm the version has updated. A gray box at the very top of the screen shows the version.
