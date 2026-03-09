@@ -539,6 +539,7 @@ curl -X 'GET' \
 <summary>
 02/23/2026 - Clobs - recommended just use Blob for anything new
 02/23/2026 - Pools - read only, based on location levels, most likely used in A2W at present time.
+</summary>
 
 Forecast
 - spec not returning list unless office is set
