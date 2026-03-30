@@ -726,3 +726,20 @@ Versions:
 
 
 </details>
+
+
+<details>
+<summary>
+03/09/2026 - Gate Settings +
+
+</summary>
+
+Versions: 
+- 
+
+Topics:
+- Outlets / Gate-changes endpoints in CDA. "Is there anything out there that explains the benefit of using these vs sublocations and timeseries? We are all setup without using these and I'd like to know what the advantage there would be in switching at this point if any."
+
+
+
+</details>
