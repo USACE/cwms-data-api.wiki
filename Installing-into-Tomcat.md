@@ -21,14 +21,17 @@ It assumes there is a JNDI resource available called jdbc/CWMS3, and that the ac
 7. Navigate to your internal T7 cwms instance it would be something like `https://hostname:tomcatport/<DISTRICT>-data`
 8. You should see a swagger page like [this national public page](https://cwms-data.usace.army.mil/cwms-data/swagger-ui.html), only, it's your internal instance!
 
-## Setting up a script to update CDA to the latest 
+## Setting up a script to update CDA to the latest (which is now using React)
 1. Create a script in `/wm/<district>/wm_web/deploy_war` called `update_cda.sh`
 2. Give the script execute permissions  as the cwp user with `chmod +x /wm/<district>/wm_web/deploy_war/update_cda.sh`
 3. Paste the following into the script and save
 ```bash
 #!/bin/bash
+# Place script in /wm/<district>/wm_web/deploy_war/
 
-# Must be ran from /wm/<district>/wm_web/deploy_war/
+# Make sure we are inside the deploy_war directory
+cd $(dirname $(readlink -f "${BASH_SOURCE[0]}"))
+
 # optional specific release target .war file URL as first argument
 USER_WAR_URL="$1"
 
@@ -36,7 +39,8 @@ REPO_API_URL="https://api.github.com/repos/USACE/cwms-data-api/releases/latest"
 DEPLOY_SCRIPT="./deploy_war.sh"
 
 directory_name=$(echo "$(pwd)" | awk -F'/' '{print $3}')
-war_file_name="${directory_name}-data.war"
+war_path="${directory_name}-data"
+war_file_name="${war_path}.war"
 temp_war_file="temp_release.war"
 
 # Optional first argument: explicit WAR download URL
@@ -65,25 +69,25 @@ mkdir "$work_dir"
 echo "Unpacking WAR into $work_dir..."
 unzip -q "$temp_war_file" -d "$work_dir"
 
-echo "Replacing 'cwms-data' with '${directory_name}-data' in index.html and assets/index-*.js..."
+echo "Replacing 'cwms-data' with '${war_path}' in index.html and assets/index-*.js..."
 
 # index.html
 if [ -f "$work_dir/index.html" ]; then
     tmp_file="$work_dir/index.html.tmp"
-    sed "s/cwms-data/${directory_name}-data/g" "$work_dir/index.html" > "$tmp_file" && mv "$tmp_file" "$work_dir/index.html"
+    sed "s/cwms-data/${war_path}/g" "$work_dir/index.html" > "$tmp_file" && mv "$tmp_file" "$work_dir/index.html"
 fi
 
 # assets/index-*.js
 for js in "$work_dir"/assets/index-*.js; do
     [ -f "$js" ] || continue
     tmp_file="${js}.tmp"
-    sed "s/cwms-data/${directory_name}-data/g" "$js" > "$tmp_file" && mv "$tmp_file" "$js"
+    sed "s/cwms-data/${war_path}/g" "$js" > "$tmp_file" && mv "$tmp_file" "$js"
 done
 
 echo "Rebuilding WAR..."
 (
-  cd "$work_dir" || exit 1
-  zip -qr "../$war_file_name" .
+    cd "$work_dir" || exit 1
+    zip -qr "../$war_file_name" .
 )
 
 rm -rf "$work_dir" "$temp_war_file"
@@ -97,7 +101,7 @@ else
     echo "Error: Deployment script $DEPLOY_SCRIPT is not executable."
     exit 1
 fi
- 
+
 ```  
 4. Run the script with `./update_cda.sh`
 5. Navigate to your internal CDA swagger page and confirm the version has updated. A gray box at the very top of the screen shows the version.
