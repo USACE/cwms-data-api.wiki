@@ -25,6 +25,13 @@ It assumes there is a JNDI resource available called jdbc/CWMS3, and that the ac
 1. Create a script in `/wm/<district>/wm_web/deploy_war` called `update_cda.sh`
 2. Give the script execute permissions  as the cwp user with `chmod +x /wm/<district>/wm_web/deploy_war/update_cda.sh`
 3. Paste the following into the script and save
+
+NOTE: 
+You can provide a release target with this script via argument. I.e.  
+`update_cda.sh https://github.com/USACE/cwms-data-api/releases/download/2026.03.31/cwms-data-api-2026.03.31.war`  
+
+(You do not have to download)
+
 ```bash
 #!/bin/bash
 # Place script in /wm/<district>/wm_web/deploy_war/
