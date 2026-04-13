@@ -756,3 +756,13 @@ Issues:
  - water-user endpoint for swagger does not have {project-id} linked to input
 
 </details>
+
+<details>
+<summary>
+04/20/2026 - Performance +
+
+</summary>
+
+- Talk about performance issues and if we have a suggested path for #1685
+
+</details>
