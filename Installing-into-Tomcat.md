@@ -31,7 +31,7 @@ You can provide a release target with this script via argument. I.e.
 `update_cda.sh https://github.com/USACE/cwms-data-api/releases/download/2026.03.31/cwms-data-api-2026.03.31.war`  
 
 **(You MUST update to java11 for this to work)**
-Submit a "CWMS" ticket to IT for "WEB" team to enable Java11 for tomcat. 
+Submit a ticket to IT for "Unix WEB" team to enable Java11 for tomcat on your T7 (Provide hostname). 
 
 ```bash
 #!/bin/bash
