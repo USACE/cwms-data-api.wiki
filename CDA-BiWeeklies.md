@@ -766,3 +766,26 @@ Issues:
 - Talk about performance issues and if we have a suggested path for #1685
 
 </details>
+
+<details>
+<summary>
+05/04/2026 - Blob Discussion/ S3 + Docs Updates + Field Issues
+
+</summary>
+
+- Blob / S3 -> Peter to discuss this as a prio and have a workshop/session where community talks about path forward
+  - 
+- Doc updates: Ratings in the works but LOW priority. If a need for elevation, bring that up
+- next steps: Walk through and organize the endpoints PRIO of what needs docs
+- Issues in the Field:
+  - https://github.com/USACE/cwms-data-api/issues/1694 - Bumped to "needs followup"
+- Documentation 
+  - ENDPOINTS of interest
+    - Peter: what is the best user experience. A conflict in behavior. CWMS Db historically has a catalog endpoint (Views as well)
+  - Catalog -> How to improve (src)? https://github.com/USACE/cwms-data-api/issues/1717
+    - Docs on this?  How do we use this vs `getAll` for example. Takes some time to learn for devs.
+  - Locations
+  - Levels
+- Blobs not working in Dev. issue with WAF
+
+</details>
