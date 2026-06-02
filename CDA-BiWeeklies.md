@@ -816,12 +816,31 @@ Issues:
 </details>
 
 
+
 <details>
 <summary>
-06/01/2026 - POST rating
+06/01/2026 - Ratings / AI Usage / User Lists / Field Issues
 
 </summary>
+- AI Usage - See docs [here](https://github.com/USACE/cwms-data-api/blob/develop/AI_USAGE.md)
+- Ratings 
+  - POST a rating to Dev worked, issues with T7 for MVS posting. Will investigate.
+  - POST you must make sure to use rating-id getOne and then paste into POST. Do not use the "/ratings" (getall) - possible issue with office vs office-id key. Issue will be submitted
+  - SAJ/NAB had issues with rating posting, had to remove vertical datum in order to POST (XML Format)
+- If you update to latest CDA on T7, you will need to update your keys. 
+- User Lists - Mentioned work being done here
+- Location Kind ADR -> https://github.com/USACE/cwms-data-api/pull/1755
+- Questions
+  - > is there a document that explains location kinds and why you should use one over another? most of MVP's stuff is just SITE
+    - HEC Confluence has documentation on kinds, initially there was a freeform "Location Type". But once tables were added and were specific to the kind ("Project/etc") we needed a more constrained list (not user defined/ enforced by DB)
 
-- POST a rating to Dev
 
 </details>
+<details>
+<summary>
+06/15/2026 - Ratings ...
+
+</summary>
+- [Followup] Peter: Rating Vertical Datum Handling: Retrieval returns rating data in the stored database datum; should CDA/database services use the incoming vertical datum information to perform conversions before storage?
+
+</details
