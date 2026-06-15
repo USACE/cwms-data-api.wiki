@@ -841,6 +841,19 @@ Issues:
 06/15/2026 - Ratings ...
 
 </summary>
-- [Followup] Peter: Rating Vertical Datum Handling: Retrieval returns rating data in the stored database datum; should CDA/database services use the incoming vertical datum information to perform conversions before storage?
+- Ongoing Issues:
+  - Levels : https://github.com/USACE/cwms-data-api/issues/1663
+  - TimeSeries : Pseduo Irregular issues - https://github.com/USACE/cwms-data-api/issues/1745
+- [Followup] Peter: **Rating Vertical Datum Handling**: Retrieval returns rating data in the stored database datum; should CDA/database services use the incoming vertical datum information to perform conversions before storage?
+  - Issue : https://github.com/USACE/cwms-data-api/issues/1758
+- **Vertical Datum Payloads** - Should we treat vertical datum as describing what you are storing? 
+  - How should datum be handled on storing it? User specified? DB Decides based on(?) 
+  - Theresa: Depending on location how would a DB decide that? 
+  - Peter: Peter says there exists an algo that can handle the conversion from 29 to 88. If the conversion info exists (was calculated). 
+  - Russ: 
+    - You don't define the offsets from 29 to 88. It uses BERTCON and is automatically populated based upon LON in the database.
+  - Will have a follow-up meeting to ensure agreement and documentation is in place
+  - Continue conversation here: https://github.com/USACE/cwms-data-api/issues/1782
 
-</details
+- Reach out to Mike N if you would like to attend CDA dev calls
+</details>
