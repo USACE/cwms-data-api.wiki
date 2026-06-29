@@ -858,3 +858,29 @@ Issues:
   - PR for using groundwork water to add a login button to the existing swagger UI page : https://github.com/USACE/cwms-data-api/pull/1779
 - Reach out to Mike N if you would like to attend CDA dev calls
 </details>
+<details>
+<summary>
+06/29/2026 - Dev Updates
+
+</summary>
+
+- Regular Meeting updates
+  - taking a break? 3 Months? Starting in end of October
+  - Taking a 3 month break at the end of October. 
+  - Meetings will start again in February making sure that contractors will have access to chat and other features. 
+- Field Concerns:
+  - Test/Dev were down in CWBI, it was resolved
+  - Dev have improvements to TS endpoint to allow larger page-size
+  - **Pseudo Irregular vs LRTS**:
+    - Peter: Pseudo-regular existed before LRTS. 
+    - https://github.com/USACE/cwms-data-api/issues/1809
+  - 
+- Progress on Placeholder/javelin updates
+  - Possibly update T7s to support newer java and allow us to update CDA with latest javalin/java version (17)
+- Ability to search locations by aliases
+- 404 / Not found CDA UI
+  - goal to put the web UI at the root of CDA, and redirect ONLY 'cwms-data/' to the root. 
+  - everything after /cwms-data (like /timeseries) would be for only the API
+- Data Query Updates
+
+</details>
