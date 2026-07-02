@@ -884,3 +884,11 @@ Issues:
 - Data Query Updates
 
 </details>
+
+<summary>
+07/27/2026 - LRTS
+- How to ensure your TS is setup if it is LRTS so you will not have to rename it
+
+</summary>
+
+</details>
