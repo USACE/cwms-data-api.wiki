@@ -900,6 +900,7 @@ Issues:
   - /stream-location is a different table, to go back to SITE you would delete the STREAM LOCATION entry (with options to be specific on delete) 
   - Not 100% if work was added/done yet for the ability to create `location-kind` (i.e. not SITE) in the creation of a location (POST) but not the entry in the table (yet) : Term is "marker", marked as being this kind
 - Bump issues #1818 and #1802
+
 </summary>
 
 </details>
