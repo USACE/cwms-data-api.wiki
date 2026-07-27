@@ -889,7 +889,17 @@ Issues:
 <summary>
 07/27/2026 - LRTS
 - How to ensure your TS is setup if it is LRTS so you will not have to rename it
-
+  - PRTS to LRTS transition 
+    - is there a timeline for this implementation? are offices going to be required to switch? Pending HEC timeline/decision
+    - Local means the timeseries LRTS will follow a given location's timezone. Will want to make sure you have location TZ set in CWMSVue. 
+  - Should JSON tell if it's seconds or minutes? 
+  - Future potential to have a district show how they use LRTS (SWF)
+- Notes about PRTS / LRTS with the recent 1Mil PR
+- Converting SITE to STREAM LOCATION
+  - POST to /stream-location would ideally (or should) convert a base site over for you to that kind
+  - /stream-location is a different table, to go back to SITE you would delete the STREAM LOCATION entry (with options to be specific on delete) 
+  - Not 100% if work was added/done yet for the ability to create `location-kind` (i.e. not SITE) in the creation of a location (POST) but not the entry in the table (yet) : Term is "marker", marked as being this kind
+- Bump issues #1818 and #1802
 </summary>
 
 </details>
