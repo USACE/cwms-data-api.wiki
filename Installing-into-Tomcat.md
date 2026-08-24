@@ -33,6 +33,8 @@ You can provide a release target with this script via argument. I.e.
 **(You MUST update to java11 for this to work)**
 Submit a ticket to IT for "Unix WEB" team to enable Java11 for tomcat on your T7 (Provide hostname). 
 
+Update your CDA API keys if you were on a version older than May of 2026. 
+
 ```bash
 #!/bin/bash
 # Place script in /wm/<district>/wm_web/deploy_war/
